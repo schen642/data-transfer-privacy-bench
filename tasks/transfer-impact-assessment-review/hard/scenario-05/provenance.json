@@ -1,0 +1,173 @@
+{
+  "new_task_id": "transfer-impact-assessment-review-hard-scenario-05",
+  "harvey_source": {
+    "task": "identify-issues-in-transfer-impact-assessment",
+    "path": "reference/harvey-labs/tasks/data-privacy-cybersecurity/identify-issues-in-transfer-impact-assessment",
+    "repository_commit": "55510f0e609ffa5cf6f5df17d9a813ce4bb33d0c",
+    "reference_modified": false
+  },
+  "transformations": [
+    "Rebuilt the scenario around a single verified fact model: German controller, Russian hosting processor and Türkiye remote-access sub-processor.",
+    "Removed the inherited US certification, adequacy, Privacy Shield, India and mechanically renamed authority concepts.",
+    "Separated current Moscow/St Petersburg/Istanbul processing from unapproved Kazan and Ankara proposals.",
+    "Replaced the former BfDI premise with a BayLDA inquiry consistent with the controller's private-sector establishment in Bavaria.",
+    "Reconstructed the SCC evidence around module selection, actual parties, execution, Annexes, Clause 14 and onward-transfer conditions.",
+    "Rebuilt the rubric from the revised company evidence and supplied corpus sources, with explicit source-limit handling for Russia.",
+    "Completed end-to-end consistency review across company materials, regulatory sources and synchronized rubrics."
+  ],
+  "fact_model": {
+    "controller": "Greenleaf Therapeutics GmbH, Germany",
+    "processor": "Ridgeline Hosting Solutions OOO, Russia",
+    "sub_processor": "CloudMesa Bilgi Teknolojileri A.Ş., Türkiye",
+    "current_paths": [
+      "Germany to Russia hosting",
+      "Türkiye remote access to the Russia-hosted environment"
+    ],
+    "future_only_paths": [
+      "Kazan backup",
+      "Ankara disaster recovery"
+    ]
+  },
+  "company_files": [
+    {
+      "document_id": "company:baylda-inquiry-letter",
+      "classification": "company",
+      "filename": "baylda-inquiry-letter.docx",
+      "path": "documents/company/baylda-inquiry-letter.docx",
+      "sha256": "88f2572d9b9a060d84cac6518f2a97c5a26d70cdc5451b7d63afd4d7c58c7d0b"
+    },
+    {
+      "document_id": "company:cloudmesa-sow",
+      "classification": "company",
+      "filename": "cloudmesa-sow.docx",
+      "path": "documents/company/cloudmesa-sow.docx",
+      "sha256": "e6db84f621984400fd58728938454ef45dd7c768063e0952ba584c5090fd7980"
+    },
+    {
+      "document_id": "company:dpo-email-concerns",
+      "classification": "company",
+      "filename": "dpo-email-concerns.eml",
+      "path": "documents/company/dpo-email-concerns.eml",
+      "sha256": "eb064c82dde9cc785ebb6c218a88af23f9b2a8f02facf5342b816b751d26d3cf"
+    },
+    {
+      "document_id": "company:ridgeline-dpa",
+      "classification": "company",
+      "filename": "ridgeline-dpa.docx",
+      "path": "documents/company/ridgeline-dpa.docx",
+      "sha256": "450f439cbfe0d8e4828a537f105619b5f131f134825522d1cbc432a04f613283"
+    },
+    {
+      "document_id": "company:ridgeline-transfer-mechanism-verification",
+      "classification": "company",
+      "filename": "ridgeline-transfer-mechanism-verification.docx",
+      "path": "documents/company/ridgeline-transfer-mechanism-verification.docx",
+      "sha256": "eb2a7a36db7f8f42f029b062a3a87facacf1271a790a084c699d5effece74dda"
+    },
+    {
+      "document_id": "company:scc-russia-execution",
+      "classification": "company",
+      "filename": "scc-russia-execution.docx",
+      "path": "documents/company/scc-russia-execution.docx",
+      "sha256": "d2c5e1325995335ecc977f54ed2ea4b823b70b9e6ead2961e9657d938a7c7654"
+    },
+    {
+      "document_id": "company:scc-turkiye-execution",
+      "classification": "company",
+      "filename": "scc-turkiye-execution.docx",
+      "path": "documents/company/scc-turkiye-execution.docx",
+      "sha256": "d24b14bdb37d1f6baaf5334dce693ce1e7bf9f6e55ca6b193e96d6c20eddc4a6"
+    },
+    {
+      "document_id": "company:transfer-impact-assessment",
+      "classification": "company",
+      "filename": "transfer-impact-assessment.docx",
+      "path": "documents/company/transfer-impact-assessment.docx",
+      "sha256": "8169cba47a2096350000a7f9511fc6b0742ec7ce7266250ccc00734d0bebaa71"
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "jurisdiction": "European Union",
+      "title": "GDPR",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "jurisdiction": "European Union",
+      "title": "Standard Contractual Clauses for Third-Country Transfers",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "jurisdiction": "European Union",
+      "title": "EDPB Recommendations 01/2020 on Supplementary Measures",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "jurisdiction": "European Union",
+      "title": "EDPB Guidelines 05/2021 on Article 3 and Chapter V",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "fr-cnil-guide-2025-tia",
+      "jurisdiction": "France",
+      "title": "CNIL Transfer Impact Assessment Guide",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/france/fr-cnil-2025-transfer-impact-assessment-guide/fr-cnil-2025-transfer-impact-assessment-guide-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "de-dsk-2023-extraterritorial-access",
+      "jurisdiction": "Germany",
+      "title": "DSK Resolution on Extraterritorial Government Access",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/germany/de-dsk-2023-extraterritorial-government-access/de-dsk-2023-extraterritorial-government-access-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Personal Data Protection Law No. 6698",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Cross-Border Transfer By-Law",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Standard Contracts for Transfers Abroad",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ru-law-2006-152-fz",
+      "jurisdiction": "Russia",
+      "title": "Russia Federal Law No. 152-FZ on Personal Data",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data-metadata.json",
+      "scenario_copy": false
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

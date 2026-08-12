@@ -1,0 +1,35 @@
+{
+  "document_id": "ch-act-2020-235.1",
+  "jurisdiction": "Switzerland",
+  "official_title": "Legge federale sulla protezione dei dati (LPD)",
+  "short_title": "Swiss Federal Act on Data Protection",
+  "issuing_authorities": [
+    "Swiss Federal Assembly"
+  ],
+  "document_type": "federal_act",
+  "document_number": "SR 235.1",
+  "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/it",
+  "adoption_date": "2020-09-25",
+  "version_date": "2023-09-01",
+  "legal_status": "in_force",
+  "language": "it",
+  "version_type": "official_consolidated_text",
+  "is_current_consolidated_text": false,
+  "version_note": "Official Italian text with status date 1 September 2023; later amendments should be checked before current-law reliance.",
+  "scope_note": "Swiss federal data-protection statute, including disclosure of personal data abroad and controller/processor obligations.",
+  "benchmark_categories": [
+    "data_protection_law",
+    "cross_border_transfer_rules",
+    "adequacy",
+    "appropriate_safeguards"
+  ],
+  "source_components": [
+    "fedlex-data-admin-ch-eli-cc-2022-491-20230901-it-pdf-a.pdf"
+  ],
+  "local_path": "switzerland/ch-act-2020-federal-data-protection-act/ch-act-2020-fadp.pdf",
+  "extracted_text_path": "switzerland/ch-act-2020-federal-data-protection-act/ch-act-2020-fadp-extracted.md",
+  "page_count": 32,
+  "sha256": "ca414c93d3769ef2b21b08d596fd39166a759cb2cb3ff229eba1fa779f029d5e",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

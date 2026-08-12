@@ -1,0 +1,31 @@
+{
+  "document_id": "eu-edpb-gl-2021-05",
+  "jurisdiction": "European Union",
+  "official_title": "Guidelines 05/2021 on the Interplay between the application of Article 3 and the provisions on international transfers as per Chapter V of the GDPR",
+  "short_title": "EDPB Guidelines 05/2021 on Article 3 and Chapter V",
+  "issuing_authorities": [
+    "European Data Protection Board"
+  ],
+  "document_type": "guideline",
+  "document_number": "05/2021",
+  "official_url": "https://www.edpb.europa.eu/system/files/documents/2023-02/edpb_guidelines_05-2021_interplay_between_the_application_of_art3-chapter_v_of_the_gdpr_v2_en_0.pdf",
+  "initial_adoption_date": "2021-11-18",
+  "final_adoption_date": "2023-02-14",
+  "legal_status": "final",
+  "binding_effect": "non_binding_authoritative_guidance",
+  "language": "en",
+  "version_type": "final_version_2.0",
+  "scope_note": "Clarifies the three cumulative criteria for determining whether a processing operation constitutes a transfer of personal data to a third country or international organisation under Chapter V GDPR, and addresses safeguards for processing outside the EEA when no transfer occurs.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "transfer_identification",
+    "territorial_scope",
+    "chapter_v_applicability",
+    "remote_access"
+  ],
+  "local_path": "eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/original.pdf",
+  "extracted_text_path": "eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/extracted.md",
+  "page_count": 24,
+  "sha256": "ad8f627202ea9c4f12ce33093754db304a7a6f1611a771bb872489daacbda562",
+  "checked_at": "2026-08-07"
+}

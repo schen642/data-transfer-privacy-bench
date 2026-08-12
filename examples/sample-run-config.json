@@ -1,0 +1,6 @@
+{
+  "adapter": "examples.copy_first_docx_adapter:CopyFirstDocxAdapter",
+  "limit": 1,
+  "score": true,
+  "notes": "This sample config is for harness smoke testing only. Replace the adapter with your own agent integration for real runs."
+}

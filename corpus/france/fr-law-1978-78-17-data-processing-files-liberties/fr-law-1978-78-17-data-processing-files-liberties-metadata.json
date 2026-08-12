@@ -1,0 +1,37 @@
+{
+  "document_id": "fr-law-1978-78-17",
+  "jurisdiction": "France",
+  "official_title": "Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés",
+  "short_title": "France Data Protection Act No. 78-17",
+  "issuing_authorities": [
+    "French Parliament",
+    "Légifrance"
+  ],
+  "document_type": "national_law_website_print",
+  "document_number": "Loi n° 78-17",
+  "official_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460/",
+  "adoption_date": "1978-01-06",
+  "version_date": "2026-08-07",
+  "legal_status": "in_force",
+  "language": "en",
+  "version_type": "browser_translated_print_of_official_consolidated_page",
+  "is_current_consolidated_text": true,
+  "version_note": "The Légifrance page states that the law is in force on 7 August 2026 and that its data was updated on 27 June 2026. The downloaded PDF displays an English browser translation; quotations should be checked against the official French text.",
+  "scope_note": "France's national data-protection statute supplementing the GDPR, including CNIL powers, national derogations and processing regimes.",
+  "benchmark_categories": [
+    "data_protection_law",
+    "national_gdpr_supplement",
+    "regulatory_enforcement",
+    "cross_border_transfer_context"
+  ],
+  "source_components": [
+    "Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés - Légifrance.pdf"
+  ],
+  "local_path": "france/fr-law-1978-78-17-data-processing-files-liberties/fr-law-1978-78-17-data-processing-files-liberties.pdf",
+  "extracted_text_path": "france/fr-law-1978-78-17-data-processing-files-liberties/fr-law-1978-78-17-data-processing-files-liberties-extracted.md",
+  "page_count": 145,
+  "sha256": "9d1b787e23bc56c7bbdcd10383cda81e8dfb4b217e5a87ba41ab8d1efbaf4064",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": [],
+  "extraction_engine": "Poppler pdftotext -layout"
+}

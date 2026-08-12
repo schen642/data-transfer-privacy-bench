@@ -1,0 +1,74 @@
+[
+  {
+    "id": "contract-markup-analysis",
+    "name": "Contract markup analysis"
+  },
+  {
+    "id": "multi-jurisdiction-legal-research",
+    "name": "Multi-jurisdiction legal research"
+  },
+  {
+    "id": "contract-redlining",
+    "name": "Contract redlining"
+  },
+  {
+    "id": "transfer-mechanism-drafting",
+    "name": "Transfer mechanism drafting"
+  },
+  {
+    "id": "transfer-impact-assessment-review",
+    "name": "Transfer impact assessment review"
+  },
+  {
+    "id": "agreement-issue-spotting",
+    "name": "Agreement issue spotting"
+  },
+  {
+    "id": "vendor-portfolio-triage",
+    "name": "Vendor portfolio triage"
+  },
+  {
+    "id": "regulatory-change-impact-analysis",
+    "name": "Regulatory change impact analysis"
+  },
+  {
+    "id": "data-flow-mapping",
+    "name": "Data flow mapping"
+  },
+  {
+    "id": "transfer-mechanism-selection",
+    "name": "Transfer mechanism selection"
+  },
+  {
+    "id": "data-localization-assessment",
+    "name": "Data localization assessment"
+  },
+  {
+    "id": "adequacy-and-derogation-analysis",
+    "name": "Adequacy and derogation analysis"
+  },
+  {
+    "id": "supplementary-measures-design",
+    "name": "Supplementary measures design"
+  },
+  {
+    "id": "subprocessor-chain-analysis",
+    "name": "Subprocessor chain analysis"
+  },
+  {
+    "id": "regulatory-enforcement-response",
+    "name": "Regulatory enforcement response"
+  },
+  {
+    "id": "compliance-roadmap-development",
+    "name": "Compliance roadmap development"
+  },
+  {
+    "id": "policy-and-procedure-drafting",
+    "name": "Policy and procedure drafting"
+  },
+  {
+    "id": "transaction-due-diligence",
+    "name": "Transaction due diligence"
+  }
+]

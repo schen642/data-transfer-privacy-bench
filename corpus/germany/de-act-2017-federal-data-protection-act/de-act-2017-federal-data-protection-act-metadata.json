@@ -1,0 +1,37 @@
+{
+  "document_id": "de-act-2017-bdsg",
+  "jurisdiction": "Germany",
+  "official_title": "Bundesdatenschutzgesetz (BDSG)",
+  "short_title": "German Federal Data Protection Act",
+  "issuing_authorities": [
+    "German Bundestag",
+    "Federal Ministry of Justice"
+  ],
+  "document_type": "federal_act",
+  "official_url": "https://www.gesetze-im-internet.de/bdsg_2018/BDSG.pdf",
+  "adoption_date": "2017-06-30",
+  "version_date": "2026-07-03",
+  "legal_status": "in_force_with_editorial_caveat",
+  "language": "de",
+  "version_type": "official_consolidated_text",
+  "is_current_consolidated_text": true,
+  "version_note": "The PDF records the amendment by Article 3 of the Act of 3 July 2026 but states that documentary editorial processing of that amendment was not yet complete.",
+  "scope_note": "Germany's federal statute supplementing the GDPR and implementing the Law Enforcement Directive, including supervisory, employee-data and enforcement provisions.",
+  "benchmark_categories": [
+    "data_protection_law",
+    "national_gdpr_supplement",
+    "employee_data",
+    "regulatory_enforcement",
+    "law_enforcement_processing"
+  ],
+  "source_components": [
+    "BDSG.pdf"
+  ],
+  "local_path": "germany/de-act-2017-federal-data-protection-act/de-act-2017-federal-data-protection-act.pdf",
+  "extracted_text_path": "germany/de-act-2017-federal-data-protection-act/de-act-2017-federal-data-protection-act-extracted.md",
+  "page_count": 45,
+  "sha256": "ec1f29e35f6b580edc63f39dcaa0101e24766301935141c56ad35c16b4362f7b",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": [],
+  "extraction_engine": "Poppler pdftotext -layout"
+}

@@ -1,0 +1,75 @@
+{
+  "new_task_id": "transfer-mechanism-drafting-hard-scenario-04",
+  "harvey_source": "draft-cross-border-transfer-mechanism-package",
+  "transformations": [
+    "Rebuilt all company materials on one UK/Ireland–Türkiye–Russia–Ukraine fact model.",
+    "Separated controller-to-processor Module Two routes from processor-to-sub-processor Module Three routes.",
+    "Selected the ICO UK Addendum version B1.0 and removed ambiguous UK instrument naming.",
+    "Removed invented SCC certification and adequacy concepts.",
+    "Rebuilt the rubric as 60 atomic observable criteria."
+  ],
+  "company_files": [
+    {
+      "document_id": "company:data-processing-agreement",
+      "classification": "company",
+      "filename": "data-processing-agreement.docx",
+      "path": "documents/company/data-processing-agreement.docx",
+      "sha256": "c1ca08ed53e99576a5ca14720bc1791d611216a6ab75422ee8411b225983206a"
+    },
+    {
+      "document_id": "company:luminos-soc2-executive-summary",
+      "classification": "company",
+      "filename": "luminos-soc2-executive-summary.docx",
+      "path": "documents/company/luminos-soc2-executive-summary.docx",
+      "sha256": "f4632d5e6ebec45295e855449703036b76f3986d620f08a3d41d826c18697d94"
+    },
+    {
+      "document_id": "company:master-services-agreement",
+      "classification": "company",
+      "filename": "master-services-agreement.docx",
+      "path": "documents/company/master-services-agreement.docx",
+      "sha256": "3d87ae2afd18773d7aef469271bed7256bb1a1072398b94e4dee854c7c3eac9c"
+    },
+    {
+      "document_id": "company:negotiation-email-chain",
+      "classification": "company",
+      "filename": "negotiation-email-chain.eml",
+      "path": "documents/company/negotiation-email-chain.eml",
+      "sha256": "b040c3a944ff3498c39a4fb179992e9266622d9ec71b33301e667c842a0972b7"
+    },
+    {
+      "document_id": "company:statement-of-work",
+      "classification": "company",
+      "filename": "statement-of-work.docx",
+      "path": "documents/company/statement-of-work.docx",
+      "sha256": "ff1e51900ad9e9014fdb657feddaefe3e17c3ebeefae77cc8670573b11df9c2b"
+    },
+    {
+      "document_id": "company:sub-processor-list",
+      "classification": "company",
+      "filename": "sub-processor-list.xlsx",
+      "path": "documents/company/sub-processor-list.xlsx",
+      "sha256": "f31f9730ae6503e25c90ef41399f40f79c97eed15f5e63d86d09012713b62b39"
+    },
+    {
+      "document_id": "company:transfer-impact-assessment",
+      "classification": "company",
+      "filename": "transfer-impact-assessment.docx",
+      "path": "documents/company/transfer-impact-assessment.docx",
+      "sha256": "96fca67bffc996faed051e63ec60601f643d2094275ba6c4de32a869cf5ed313"
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_sources": [
+    "eu-reg-2016-679",
+    "eu-dec-impl-2021-914",
+    "eu-edpb-rec-2020-01",
+    "uk-reg-2016-679",
+    "uk-ico-international-transfer-materials",
+    "tr-law-2016-6698",
+    "tr-reg-2024-cross-border-transfers",
+    "tr-kvkk-2024-standard-contracts",
+    "ua-law-2010-2297-vi"
+  ],
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

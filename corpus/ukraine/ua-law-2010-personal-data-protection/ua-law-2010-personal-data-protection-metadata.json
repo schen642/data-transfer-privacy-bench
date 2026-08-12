@@ -1,0 +1,34 @@
+{
+  "document_id": "ua-law-2010-2297-vi",
+  "jurisdiction": "Ukraine",
+  "official_title": "Law of Ukraine on Personal Data Protection No. 2297-VI",
+  "short_title": "Ukraine Law on Personal Data Protection",
+  "issuing_authorities": [
+    "Verkhovna Rada of Ukraine"
+  ],
+  "document_type": "law",
+  "document_number": "2297-VI",
+  "official_url": "https://zakon.rada.gov.ua/laws/show/en/2297-17/print",
+  "adoption_date": "2010-06-01",
+  "version_date": "2021-06-07",
+  "legal_status": "version_requires_currentness_check",
+  "language": "en",
+  "version_type": "official_translation_print",
+  "is_current_consolidated_text": false,
+  "version_note": "The downloaded official translation states a last modification timestamp of 7 June 2021.",
+  "scope_note": "Ukraine's principal personal-data statute, including conditions governing transfers of personal data to foreign subjects.",
+  "benchmark_categories": [
+    "data_protection_law",
+    "cross_border_transfer_rules",
+    "data_subject_rights"
+  ],
+  "source_components": [
+    "Про захист персональних даних _ on June 1, 2010 № 2297-VI (Print version).pdf"
+  ],
+  "local_path": "ukraine/ua-law-2010-personal-data-protection/ua-law-2010-personal-data-protection.pdf",
+  "extracted_text_path": "ukraine/ua-law-2010-personal-data-protection/ua-law-2010-personal-data-protection-extracted.md",
+  "page_count": 10,
+  "sha256": "a38997142a411b8af954b79d388e6a7d04479c41502d7053d6d56f147e240970",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

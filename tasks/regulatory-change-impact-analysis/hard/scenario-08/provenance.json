@@ -1,0 +1,156 @@
+{
+  "new_task_id": "regulatory-change-impact-analysis-hard-scenario-08",
+  "harvey_source": {
+    "task": "analyze-gdpr-amendment-impact-on-data-processing-agreement-portfolio",
+    "path": "reference/harvey-labs/tasks/data-privacy-cybersecurity/analyze-gdpr-amendment-impact-on-data-processing-agreement-portfolio",
+    "repository_commit": "55510f0e609ffa5cf6f5df17d9a813ce4bb33d0c",
+    "reference_modified": false
+  },
+  "transformations": [
+    "Replaced residual fictional SCC certification language with the actual 2021 SCC Module Three structure for the SecureMed-to-Luminos Türkiye onward transfer",
+    "Corrected Archivum OCR text and rebuilt the DPA register from a single seven-vendor fact model",
+    "Separated current GDPR duties, contractual positions, unresolved evidence, and EHDS readiness phases under Article 105",
+    "Rebuilt the rubric from the repaired company files and provision-level legal pointers",
+    "Added the in-force 2025 UK adequacy renewal decision for the 2026-08-10 benchmark date",
+    "Completed end-to-end consistency review across company materials, regulatory sources and synchronized rubrics."
+  ],
+  "company_files": [
+    {
+      "document_id": "company:archivum-dpa",
+      "classification": "company",
+      "filename": "archivum-dpa.docx",
+      "path": "documents/company/archivum-dpa.docx",
+      "sha256": "ccf231a7bfb5b9f797a1675c700b37272b64e03e23091f19dfd80f133e3d1131"
+    },
+    {
+      "document_id": "company:board-memo-gdpr-amendments",
+      "classification": "company",
+      "filename": "board-memo-gdpr-amendments.eml",
+      "path": "documents/company/board-memo-gdpr-amendments.eml",
+      "sha256": "6bbbec24e664b043d777020d213ba91ef28a546b1513ad397e73d588099040b8"
+    },
+    {
+      "document_id": "company:cloudvault-dpa",
+      "classification": "company",
+      "filename": "cloudvault-dpa.docx",
+      "path": "documents/company/cloudvault-dpa.docx",
+      "sha256": "33689f32dbbf9f8b1b62f6b527a7f3a2dc040e26d0178390a4e485080f0bfb08"
+    },
+    {
+      "document_id": "company:databridge-dpa",
+      "classification": "company",
+      "filename": "databridge-dpa.docx",
+      "path": "documents/company/databridge-dpa.docx",
+      "sha256": "28c2d94f860575deff19648f2203eb7ac6b762642e78f6eb586d05a9c9a2dc0a"
+    },
+    {
+      "document_id": "company:dpa-register-matrix",
+      "classification": "company",
+      "filename": "dpa-register-matrix.xlsx",
+      "path": "documents/company/dpa-register-matrix.xlsx",
+      "sha256": "0a80fe4e49f5b21e3f46b4b2e58bd341e85cfaf49cc1479c7e88b5e90a66927a"
+    },
+    {
+      "document_id": "company:falkenrath-audit-report",
+      "classification": "company",
+      "filename": "falkenrath-audit-report.docx",
+      "path": "documents/company/falkenrath-audit-report.docx",
+      "sha256": "77340006d5db4d20b76690aaf3b8ff78ecab6501632e3a0558eb5c36fb11d62e"
+    },
+    {
+      "document_id": "company:ehds-applicability-summary",
+      "classification": "company",
+      "filename": "ehds-applicability-summary.docx",
+      "path": "documents/company/ehds-applicability-summary.docx",
+      "sha256": "bfed8d5c711b078bd68671f8e16d77c1fb4e3481d8db97da2c4a9d3172c2a230"
+    },
+    {
+      "document_id": "company:nordpay-dpa",
+      "classification": "company",
+      "filename": "nordpay-dpa.docx",
+      "path": "documents/company/nordpay-dpa.docx",
+      "sha256": "dd9fdb45cc66d395668cc6043d71afffda0530c5d05f0130bc7e16a157e47cfc"
+    },
+    {
+      "document_id": "company:praxis-analytics-dpa",
+      "classification": "company",
+      "filename": "praxis-analytics-dpa.docx",
+      "path": "documents/company/praxis-analytics-dpa.docx",
+      "sha256": "fd975aa377b204a8a7a7a2bdfc0ca20ee3dbc6511c60b7e8ff964c663fbec722"
+    },
+    {
+      "document_id": "company:securemed-dpa",
+      "classification": "company",
+      "filename": "securemed-dpa.docx",
+      "path": "documents/company/securemed-dpa.docx",
+      "sha256": "d15401ba074b319e78892d8201021912c6c7cdaa4ae62fdc0820637d4d363341"
+    },
+    {
+      "document_id": "company:trustid-dpa",
+      "classification": "company",
+      "filename": "trustid-dpa.docx",
+      "path": "documents/company/trustid-dpa.docx",
+      "sha256": "9a647d9c213c14a0e9b4a846264b6309b3eb33a4fd734d22324935b0f2298458"
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "jurisdiction": "European Union",
+      "title": "GDPR",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-reg-2025-327",
+      "jurisdiction": "European Union",
+      "title": "European Health Data Space",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2025-327-european-health-data-space/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "jurisdiction": "European Union",
+      "title": "Standard Contractual Clauses for Third-Country Transfers",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "jurisdiction": "European Union",
+      "title": "EDPB Recommendations 01/2020 on Supplementary Measures",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "jurisdiction": "European Union",
+      "title": "EDPB Guidelines 05/2021 on Article 3 and Chapter V",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-commission-adequacy-decisions-2026-08-06",
+      "jurisdiction": "European Union",
+      "title": "EU Adequacy Decisions Overview",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-adequacy-decisions.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2025-2574",
+      "jurisdiction": "European Union",
+      "title": "Commission Implementing Decision (EU) 2025/2574 — UK GDPR Adequacy Renewal",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2025-2574-uk-adequacy-renewal/eu-dec-impl-2025-2574-uk-adequacy-renewal-metadata.json",
+      "scenario_copy": false
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

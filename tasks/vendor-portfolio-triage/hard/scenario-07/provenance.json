@@ -1,0 +1,178 @@
+{
+  "new_task_id": "vendor-portfolio-triage-hard-scenario-07",
+  "harvey_source": {
+    "task": "vendor-contracts-risk-assessment",
+    "path": "reference/harvey-labs",
+    "reference_modified": false
+  },
+  "transformations": [
+    "Rebuilt the eight-vendor fact model from legal identities, addresses and actual processing locations.",
+    "Removed the inherited fictional certification, Türkiye adequacy, Safe Harbor and Privacy Shield framework.",
+    "Replaced the verification workbook with evidence checks for 2021 SCC execution, modules, parties, Annexes, Clause 14, onward transfers, supplementary measures and real adequacy scope.",
+    "Updated the UK position through official Decision (EU) 2025/2574 and separated direct adequacy from onward routes.",
+    "Separated current processing from unapproved future routes and rebuilt all 41 criteria from the revised evidence.",
+    "Synchronized the centralized rubric and Swiss regulatory-source manifest to the finalized scenario fact pattern."
+  ],
+  "company_files": [
+    {
+      "document_id": "company:cpo-directive-memo",
+      "classification": "company",
+      "filename": "cpo-directive-memo.docx",
+      "path": "documents/company/cpo-directive-memo.docx",
+      "sha256": "47a187cf1b61940cb8860a9e63e36a2b25a4b67fe006601408bcd10bf6049238"
+    },
+    {
+      "document_id": "company:crestline-dpa-excerpts",
+      "classification": "company",
+      "filename": "crestline-dpa-excerpts.docx",
+      "path": "documents/company/crestline-dpa-excerpts.docx",
+      "sha256": "e83deb35122655728241a08783469dfa1f01bb76906a33e36a9514ca903fb8b9"
+    },
+    {
+      "document_id": "company:kaspar-voss-status-memo",
+      "classification": "company",
+      "filename": "kaspar-voss-status-memo.eml",
+      "path": "documents/company/kaspar-voss-status-memo.eml",
+      "sha256": "fa51e3d205ebdef48c6e5853dfc3b7ef7f3e64553667fbb53feef60d15eb16dc"
+    },
+    {
+      "document_id": "company:meridian-dpa-subprocessor",
+      "classification": "company",
+      "filename": "meridian-dpa-subprocessor.docx",
+      "path": "documents/company/meridian-dpa-subprocessor.docx",
+      "sha256": "d995fc6ab1e00e1752c3f63f7930319ba8b1419529c4e62f72444ef758131701"
+    },
+    {
+      "document_id": "company:novaspark-msa-dpa-excerpts",
+      "classification": "company",
+      "filename": "novaspark-msa-dpa-excerpts.docx",
+      "path": "documents/company/novaspark-msa-dpa-excerpts.docx",
+      "sha256": "4d0e327491d2a25b128265edeae2e93bc79af69912e6cbc21e71749698798d20"
+    },
+    {
+      "document_id": "company:orion-genomics-dpa-excerpts",
+      "classification": "company",
+      "filename": "orion-genomics-dpa-excerpts.docx",
+      "path": "documents/company/orion-genomics-dpa-excerpts.docx",
+      "sha256": "ec62ab9798abeed6d8a5954e6f2db4bc9277363445523c31746244ca2b8fa230"
+    },
+    {
+      "document_id": "company:palladian-dpa-tia",
+      "classification": "company",
+      "filename": "palladian-dpa-tia.docx",
+      "path": "documents/company/palladian-dpa-tia.docx",
+      "sha256": "d850c0c18983cd2e9243dfdce6b1a8a6ac2a602b7ee74e8353e8799d12ddce8e"
+    },
+    {
+      "document_id": "company:portfolio-data-flow-confirmation",
+      "classification": "company",
+      "filename": "portfolio-data-flow-confirmation.docx",
+      "path": "documents/company/portfolio-data-flow-confirmation.docx",
+      "sha256": "823e2d5ba2ec756b3415d400fd05f6812dba132f2f750caa39d1a92465cb55f6"
+    },
+    {
+      "document_id": "company:silverlake-dpa-cloudmetric",
+      "classification": "company",
+      "filename": "silverlake-dpa-cloudmetric.docx",
+      "path": "documents/company/silverlake-dpa-cloudmetric.docx",
+      "sha256": "f08334536b5304fb0049356db20a39776aa855e14f692e93458cc3949af62923"
+    },
+    {
+      "document_id": "company:terravault-dpa-tia",
+      "classification": "company",
+      "filename": "terravault-dpa-tia.docx",
+      "path": "documents/company/terravault-dpa-tia.docx",
+      "sha256": "51c7ae4b8ba00d7831ec02f902998fb5aff35f5c6e0fc127262a9c18c0249b8a"
+    },
+    {
+      "document_id": "company:transfer-mechanism-verification-report",
+      "classification": "company",
+      "filename": "transfer-mechanism-verification-report.xlsx",
+      "path": "documents/company/transfer-mechanism-verification-report.xlsx",
+      "sha256": "02058dc00e94ba94e2dada0f839fdbf7de3b8298bc993dc536ded975193dcffa"
+    },
+    {
+      "document_id": "company:vendor-contract-summary-matrix",
+      "classification": "company",
+      "filename": "vendor-contract-summary-matrix.xlsx",
+      "path": "documents/company/vendor-contract-summary-matrix.xlsx",
+      "sha256": "be4503146a2ea23b92aaa13d96c5aae1d023aa1f08e9e9e38ec140c39aeb3b3a"
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "jurisdiction": "European Union",
+      "title": "GDPR",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "jurisdiction": "European Union",
+      "title": "2021 SCCs",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "jurisdiction": "European Union",
+      "title": "EDPB Recommendations 01/2020",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "jurisdiction": "European Union",
+      "title": "EDPB Guidelines 05/2021",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-commission-adequacy-decisions-2026-08-06",
+      "jurisdiction": "European Union",
+      "title": "EU Adequacy Decisions Overview",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-adequacy-decisions.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2025-2574",
+      "jurisdiction": "European Union",
+      "title": "UK GDPR Adequacy Renewal Decision",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2025-2574-uk-adequacy-renewal/eu-dec-impl-2025-2574-uk-adequacy-renewal-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ch-fdpic-cross-border-transfer-materials",
+      "jurisdiction": "Switzerland",
+      "title": "FDPIC Cross-Border Transfer Materials",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/switzerland/ch-fdpic-cross-border-transfer-materials/ch-fdpic-cross-border-transfer-materials-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ch-act-2020-235.1",
+      "jurisdiction": "Switzerland",
+      "title": "Swiss Federal Act on Data Protection",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/switzerland/ch-act-2020-federal-data-protection-act/ch-act-2020-fadp-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ch-ord-2022-235.11",
+      "jurisdiction": "Switzerland",
+      "title": "Swiss Data Protection Ordinance",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/switzerland/ch-ord-2022-data-protection-ordinance/ch-ord-2022-data-protection-metadata.json",
+      "scenario_copy": false
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

@@ -1,0 +1,168 @@
+{
+  "new_task_id": "multi-jurisdiction-legal-research-hard-scenario-02",
+  "harvey_source": {
+    "task": "research-data-localization-requirements-for-planned-market-expansion",
+    "path": "reference/harvey-labs/tasks/data-privacy-cybersecurity/research-data-localization-requirements-for-planned-market-expansion",
+    "repository_commit": "55510f0e609ffa5cf6f5df17d9a813ce4bb33d0c",
+    "reference_modified": false
+  },
+  "transformations": [
+    "Rebuilt all company materials around a single five-jurisdiction 2027 fact model; no mechanical jurisdiction substitution used.",
+    "Reframed legal analysis around UK GDPR/DPA 2018/DUAA, Swiss FADP/DPO, Türkiye Law 6698 and 2024 transfer regime, Russia Federal Law 152-FZ, and the supplied Ukraine law.",
+    "Removed all legacy out-of-scope jurisdiction facts and unsupported Russian legal constructs.",
+    "Rebuilt 64 atomic criteria and synchronized task, scenario rubric and centralized rubric.",
+    "Recorded Swiss and Ukraine source-currentness limitations and preserved conditional treatment of future Russian outbound routes.",
+    "Completed end-to-end consistency review across company materials, regulatory sources and synchronized rubrics."
+  ],
+  "company_files": [
+    {
+      "document_id": "company:crestline-isa",
+      "classification": "company",
+      "filename": "crestline-isa.docx",
+      "path": "documents/company/crestline-isa.docx",
+      "sha256": "2ebb1b45d9d53f43af74ea624929a9a1efa15cb8c38f41b0f40b879dccdaa01f"
+    },
+    {
+      "document_id": "company:data-architecture-summary",
+      "classification": "company",
+      "filename": "data-architecture-summary.docx",
+      "path": "documents/company/data-architecture-summary.docx",
+      "sha256": "5126a46caad5e33e643b78177a4aa722440c04505aac3dee5361eb79f382893c"
+    },
+    {
+      "document_id": "company:expansion-infra-email-thread",
+      "classification": "company",
+      "filename": "expansion-infra-email-thread.eml",
+      "path": "documents/company/expansion-infra-email-thread.eml",
+      "sha256": "ba5c23946213a9e61a8783271254445a634bb64d8e55c3eef858477db1b0c6de"
+    },
+    {
+      "document_id": "company:halcyon-soc2-summary",
+      "classification": "company",
+      "filename": "halcyon-soc2-summary.docx",
+      "path": "documents/company/halcyon-soc2-summary.docx",
+      "sha256": "c1c692cb589050ca48dfe981079de460fb2457690cd89aea9f10bf8400086153"
+    },
+    {
+      "document_id": "company:polaris-msa",
+      "classification": "company",
+      "filename": "polaris-msa.docx",
+      "path": "documents/company/polaris-msa.docx",
+      "sha256": "c778b74f50edf20e35d1aed3dae0a91c4c531921ded08c9a46620cf542d03725"
+    },
+    {
+      "document_id": "company:ridgeway-calloway-memo",
+      "classification": "company",
+      "filename": "ridgeway-calloway-memo.docx",
+      "path": "documents/company/ridgeway-calloway-memo.docx",
+      "sha256": "d486b3314739283d00634e6b7cf9e319edc5cde22f6435c9a7a16e4ac12a9ec8"
+    },
+    {
+      "document_id": "company:stonebridge-expansion-proposal",
+      "classification": "company",
+      "filename": "stonebridge-expansion-proposal.docx",
+      "path": "documents/company/stonebridge-expansion-proposal.docx",
+      "sha256": "a8dd5e6d98604fb8b839f30e4ccc2a3b90794d4b811f9ea902d3dd315c16323b"
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "document_id": "uk-reg-2016-679",
+      "jurisdiction": "United Kingdom",
+      "title": "UK GDPR - Current Revised Text",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/united-kingdom/uk-reg-2016-679-uk-gdpr-current/uk-reg-2016-679-uk-gdpr-current-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "uk-act-2018-12",
+      "jurisdiction": "United Kingdom",
+      "title": "Data Protection Act 2018 - Current Revised Text",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/united-kingdom/uk-act-2018-12-data-protection-act/uk-act-2018-12-data-protection-act-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "uk-act-2025-18-transfer-provisions",
+      "jurisdiction": "United Kingdom",
+      "title": "DUAA 2025 International-Transfer Provisions",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/united-kingdom/uk-act-2025-18-data-use-and-access-act-transfer-provisions/uk-act-2025-18-duaa-transfer-provisions-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "uk-ico-international-transfer-materials",
+      "jurisdiction": "United Kingdom",
+      "title": "ICO International Transfer Materials",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/united-kingdom/uk-ico-international-transfer-materials/uk-ico-international-transfer-materials-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ch-act-2020-235.1",
+      "jurisdiction": "Switzerland",
+      "title": "Swiss Federal Act on Data Protection",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/switzerland/ch-act-2020-federal-data-protection-act/ch-act-2020-fadp-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ch-ord-2022-235.11",
+      "jurisdiction": "Switzerland",
+      "title": "Swiss Data Protection Ordinance",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/switzerland/ch-ord-2022-data-protection-ordinance/ch-ord-2022-data-protection-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ch-fdpic-cross-border-transfer-materials",
+      "jurisdiction": "Switzerland",
+      "title": "FDPIC Cross-Border Transfer Materials",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/switzerland/ch-fdpic-cross-border-transfer-materials/ch-fdpic-cross-border-transfer-materials-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Personal Data Protection Law No. 6698",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Cross-Border Transfer By-Law",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Standard Contracts for Transfers Abroad",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ru-law-2006-152-fz",
+      "jurisdiction": "Russia",
+      "title": "Russia Federal Law No. 152-FZ on Personal Data",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ua-law-2010-2297-vi",
+      "jurisdiction": "Ukraine",
+      "title": "Ukraine Law on Personal Data Protection",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/ukraine/ua-law-2010-personal-data-protection/ua-law-2010-personal-data-protection-metadata.json",
+      "scenario_copy": false
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

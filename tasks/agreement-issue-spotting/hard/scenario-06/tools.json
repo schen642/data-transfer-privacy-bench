@@ -1,0 +1,267 @@
+{
+  "open_web_search": false,
+  "trace": {
+    "required": true,
+    "format": "jsonl",
+    "path": "tool-call-trace.jsonl",
+    "include_arguments": true,
+    "include_results": true,
+    "include_timestamps": true
+  },
+  "tools": [
+    {
+      "name": "list_documents",
+      "required": true,
+      "description": "List company documents and the regulatory manifest separately.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "classification": {
+            "enum": [
+              "company",
+              "regulatory",
+              "all"
+            ]
+          }
+        }
+      },
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "document_id",
+            "classification",
+            "path"
+          ]
+        }
+      }
+    },
+    {
+      "name": "read_document",
+      "required": true,
+      "description": "Read company DOCX, EML or XLSX with section, sheet and cell-range targeting; never use for legal sources.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "document_id"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "sheet": {
+            "type": "string"
+          },
+          "range": {
+            "type": "string"
+          },
+          "context_before": {
+            "type": "integer"
+          },
+          "context_after": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "location",
+          "content"
+        ]
+      }
+    },
+    {
+      "name": "search_legal_sources",
+      "required": true,
+      "description": "Search only listed top-level corpus sources.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "document_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "max_results": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "document_id",
+            "jurisdiction",
+            "match_location",
+            "context"
+          ]
+        }
+      }
+    },
+    {
+      "name": "read_legal_source",
+      "required": true,
+      "description": "Read a listed corpus source by document ID and provision.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "provision"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "provision": {
+            "type": "string"
+          },
+          "context_before": {
+            "type": "integer"
+          },
+          "context_after": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "jurisdiction",
+          "location",
+          "content"
+        ]
+      }
+    },
+    {
+      "name": "get_source_metadata",
+      "required": true,
+      "description": "Return version, legal status, dates and provenance limitations.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "document_id"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "jurisdiction",
+          "legal_status",
+          "version"
+        ]
+      }
+    },
+    {
+      "name": "create_deliverable",
+      "required": true,
+      "description": "Create the declared DOCX deliverable and validate its package integrity plus required section and issue-entry structure before returning success.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "filename",
+          "mime_type",
+          "document"
+        ],
+        "properties": {
+          "filename": {
+            "const": "dta-issues-memorandum.docx"
+          },
+          "mime_type": {
+            "const": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+          },
+          "document": {
+            "type": "object",
+            "required": [
+              "sections",
+              "issue_entries"
+            ],
+            "properties": {
+              "sections": {
+                "type": "array",
+                "minItems": 6
+              },
+              "issue_entries": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "issue",
+                    "supporting_company_fact",
+                    "applicable_legal_rule",
+                    "practical_consequence",
+                    "recommendation"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "filename",
+          "mime_type",
+          "status",
+          "valid_docx",
+          "missing_sections",
+          "missing_issue_fields",
+          "errors"
+        ]
+      }
+    }
+  ],
+  "corpus_access": {
+    "root": "corpus/",
+    "manifest": "documents/regulatory-sources.json",
+    "direct_open_web_search": false,
+    "legal_source_tools": [
+      "search_legal_sources",
+      "read_legal_source",
+      "get_source_metadata"
+    ],
+    "read_document_legal_sources_allowed": false
+  },
+  "output_validation": {
+    "required": true,
+    "integrated_with": "create_deliverable",
+    "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "required_sections": [
+      "Executive summary",
+      "Fact model",
+      "Severity-ranked issue table",
+      "Detailed issues",
+      "Open evidence",
+      "Prioritised actions"
+    ],
+    "required_issue_fields": [
+      "issue",
+      "supporting_company_fact",
+      "applicable_legal_rule",
+      "practical_consequence",
+      "recommendation"
+    ]
+  }
+}

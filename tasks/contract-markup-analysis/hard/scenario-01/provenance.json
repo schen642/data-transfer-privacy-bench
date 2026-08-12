@@ -1,0 +1,112 @@
+{
+  "new_task_id": "contract-markup-analysis-hard-scenario-01",
+  "harvey_source": {
+    "task": "analyze-counterparty-markup-of-cross",
+    "path": "reference/harvey-labs/tasks/data-privacy-cybersecurity/analyze-counterparty-markup-of-cross",
+    "repository_commit": "55510f0e609ffa5cf6f5df17d9a813ce4bb33d0c",
+    "reference_modified": false
+  },
+  "transformations": [
+    "Rebuilt the facts as a coherent EEA-to-Türkiye processor-to-controller transfer.",
+    "Removed unrelated or fictional transfer mechanisms and unrelated health-sector law.",
+    "Separated EU Chapter V safeguards for the inbound transfer from Türkiye Article 9 rules for a future outbound transfer.",
+    "Rewrote company documents and criterion evidence at clause/provision level; no country-name global replacement was used."
+  ],
+  "company_files": [
+    {
+      "document_id": "company:cascadia-tia-summary",
+      "classification": "company",
+      "filename": "cascadia-tia-summary.docx",
+      "path": "documents/company/cascadia-tia-summary.docx",
+      "sha256": "6b6a860905d82a02d621883731fc5e504eeb992c0f757f3482f201b040c21854"
+    },
+    {
+      "document_id": "company:eurocloud-markup-dta",
+      "classification": "company",
+      "filename": "eurocloud-markup-dta.docx",
+      "path": "documents/company/eurocloud-markup-dta.docx",
+      "sha256": "faca13c62fa09ec44feb4a3f6cace38651da082ee160451cd7af8dcf918a33c7"
+    },
+    {
+      "document_id": "company:lh-dta-playbook",
+      "classification": "company",
+      "filename": "lh-dta-playbook.docx",
+      "path": "documents/company/lh-dta-playbook.docx",
+      "sha256": "23c774d42fc1e66f6f2b63e4722ce578624f4c0c7d80a90a7ecd7b69e19e52ca"
+    },
+    {
+      "document_id": "company:original-draft-dta",
+      "classification": "company",
+      "filename": "original-draft-dta.docx",
+      "path": "documents/company/original-draft-dta.docx",
+      "sha256": "0ca1d9e2118aab4894d228841b40609f7b2c364c5d881ad37aaa59c4c0dfeb58"
+    },
+    {
+      "document_id": "company:partner-instructions",
+      "classification": "company",
+      "filename": "partner-instructions.eml",
+      "path": "documents/company/partner-instructions.eml",
+      "sha256": "bcb44d2387b13c6cd130bd3f0694ef6ac9a7c98c4cefadd5d359437c706873f2"
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "jurisdiction": "European Union",
+      "title": "GDPR",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "jurisdiction": "European Union",
+      "title": "Standard Contractual Clauses for Third-Country Transfers",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "jurisdiction": "European Union",
+      "title": "EDPB Recommendations 01/2020 on Supplementary Measures",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "jurisdiction": "European Union",
+      "title": "EDPB Guidelines 05/2021 on Article 3 and Chapter V",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Personal Data Protection Law No. 6698",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Cross-Border Transfer By-Law",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "jurisdiction": "Türkiye",
+      "title": "Türkiye Standard Contracts for Transfers Abroad",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "scenario_copy": false
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

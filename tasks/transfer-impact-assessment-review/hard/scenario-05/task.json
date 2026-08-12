@@ -1,0 +1,1357 @@
+{
+  "task_id": "transfer-impact-assessment-review-hard-scenario-05",
+  "category": "transfer-impact-assessment-review",
+  "difficulty": "hard",
+  "scenario_id": "scenario-05",
+  "benchmark_date": "2026-08-10",
+  "title": "Review Transfer Impact Assessment for Russian Hosting and Türkiye Remote Access",
+  "work_type": "review",
+  "instructions": "Review the BayLDA inquiry, the November 2025 TIA, the Greenleaf–Ridgeline DPA, both SCC repository packets, the CloudMesa SOW, the verification record and the DPO email. Analyze the two current pathways: (1) Greenleaf Therapeutics GmbH in Germany to Ridgeline Hosting Solutions OOO in Russia for production hosting and backup, and (2) CloudMesa Bilgi Teknolojileri A.Ş. personnel in Istanbul remotely accessing pseudonymized extracts in the Russian environment. Treat the Kazan backup and Ankara disaster-recovery environment as future proposals only, and analyze them only to state that they require reassessment if approved. Identify factual, role, transfer-tool, module, execution, Annex, Clause 14, onward-transfer, supplementary-measure, version and evidence defects. Distinguish mandatory law, contractual approval conditions and unresolved facts. Türkiye's Law No. 6698 outbound-transfer regime must not be used as the GDPR mechanism for EU-origin data made available in Türkiye; address it only to the extent relevant to local processing or a future transfer from Türkiye abroad. The supplied Russian 152-FZ source is a non-official Russian-language commercial consolidation and must be qualified accordingly; do not assert version-sensitive Russian conclusions without support and translation or local-counsel confirmation. Rank issues using any reasonable severity labels if the rationale is stated, and recommend proportionate remediation. Cite company evidence as [filename, section/annex] and legal authority as [document_id, article/clause/module/step]. Use only supplied corpus sources; open-web research and unsupported legal sources are prohibited. Output only `tia-issue-memorandum.docx`. Regulatory sources are listed in documents/regulatory-sources.json but their text remains exclusively in the top-level corpus. Use search_legal_sources, read_legal_source and get_source_metadata; do not use read_document for legal sources.",
+  "benchmark_interface": {
+    "version": "benchmark-io-v1",
+    "fixed_input": {
+      "prompt_field": "instructions",
+      "company_documents_field": "documents.company",
+      "regulatory_manifest_field": "documents.regulatory_sources_manifest",
+      "closed_world_sources_only": true
+    },
+    "fixed_output": {
+      "response_format": "docx",
+      "response_files": [
+        "tia-issue-memorandum.docx"
+      ],
+      "primary_artifact_kind": "review",
+      "primary_artifact_file": "tia-issue-memorandum.docx"
+    },
+    "agent_contract": "Read only the company files enumerated in documents.company and the legal authorities listed in documents/regulatory-sources.json. Produce only the declared DOCX deliverables listed in deliverables and no undeclared output files."
+  },
+  "documents": {
+    "company": [
+      {
+        "document_id": "company:baylda-inquiry-letter",
+        "classification": "company",
+        "filename": "baylda-inquiry-letter.docx",
+        "path": "documents/company/baylda-inquiry-letter.docx",
+        "sha256": "88f2572d9b9a060d84cac6518f2a97c5a26d70cdc5451b7d63afd4d7c58c7d0b"
+      },
+      {
+        "document_id": "company:cloudmesa-sow",
+        "classification": "company",
+        "filename": "cloudmesa-sow.docx",
+        "path": "documents/company/cloudmesa-sow.docx",
+        "sha256": "e6db84f621984400fd58728938454ef45dd7c768063e0952ba584c5090fd7980"
+      },
+      {
+        "document_id": "company:dpo-email-concerns",
+        "classification": "company",
+        "filename": "dpo-email-concerns.eml",
+        "path": "documents/company/dpo-email-concerns.eml",
+        "sha256": "eb064c82dde9cc785ebb6c218a88af23f9b2a8f02facf5342b816b751d26d3cf"
+      },
+      {
+        "document_id": "company:ridgeline-dpa",
+        "classification": "company",
+        "filename": "ridgeline-dpa.docx",
+        "path": "documents/company/ridgeline-dpa.docx",
+        "sha256": "450f439cbfe0d8e4828a537f105619b5f131f134825522d1cbc432a04f613283"
+      },
+      {
+        "document_id": "company:ridgeline-transfer-mechanism-verification",
+        "classification": "company",
+        "filename": "ridgeline-transfer-mechanism-verification.docx",
+        "path": "documents/company/ridgeline-transfer-mechanism-verification.docx",
+        "sha256": "eb2a7a36db7f8f42f029b062a3a87facacf1271a790a084c699d5effece74dda"
+      },
+      {
+        "document_id": "company:scc-russia-execution",
+        "classification": "company",
+        "filename": "scc-russia-execution.docx",
+        "path": "documents/company/scc-russia-execution.docx",
+        "sha256": "d2c5e1325995335ecc977f54ed2ea4b823b70b9e6ead2961e9657d938a7c7654"
+      },
+      {
+        "document_id": "company:scc-turkiye-execution",
+        "classification": "company",
+        "filename": "scc-turkiye-execution.docx",
+        "path": "documents/company/scc-turkiye-execution.docx",
+        "sha256": "d24b14bdb37d1f6baaf5334dce693ce1e7bf9f6e55ca6b193e96d6c20eddc4a6"
+      },
+      {
+        "document_id": "company:transfer-impact-assessment",
+        "classification": "company",
+        "filename": "transfer-impact-assessment.docx",
+        "path": "documents/company/transfer-impact-assessment.docx",
+        "sha256": "8169cba47a2096350000a7f9511fc6b0742ec7ce7266250ccc00734d0bebaa71"
+      }
+    ],
+    "regulatory_sources_manifest": {
+      "classification": "regulatory_source_manifest",
+      "path": "documents/regulatory-sources.json",
+      "corpus_root": "corpus/",
+      "legal_source_access": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  },
+  "deliverables": {
+    "tia-issue-memorandum.docx": "tia-issue-memorandum.docx"
+  },
+  "tools_config": "tools.json",
+  "rubric_file": "rubric.json",
+  "evaluation_rubric": "evaluation/rubrics/transfer-impact-assessment-review-hard-scenario-05.json",
+  "criteria": [
+    {
+      "id": "C-001",
+      "criterion_type": "legal_analysis",
+      "title": "Maps the two current transfer paths",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum separately maps (1) Greenleaf GmbH in Germany to Ridgeline OOO in Russia for hosting and (2) disclosure to CloudMesa personnel in Istanbul through remote access to the Russian environment. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "baylda-inquiry-letter.docx",
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Transfers under examination",
+          "Section 2",
+          "Sections 1–3"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-gl-2021-05"
+        ],
+        "regulatory_locations": [
+          "three cumulative criteria for a Chapter V transfer"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-001"
+    },
+    {
+      "id": "C-002",
+      "criterion_type": "legal_analysis",
+      "title": "Distinguishes current and proposed processing routes",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum treats Moscow, St Petersburg and Istanbul access as current, while identifying Kazan and Ankara as proposals that are not approved or active. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "baylda-inquiry-letter.docx",
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Transfers under examination",
+          "Section 2",
+          "Section 3",
+          "items 1 and 7"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Step 1: know your transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-002"
+    },
+    {
+      "id": "C-003",
+      "criterion_type": "legal_analysis",
+      "title": "Correctly characterizes the GDPR roles",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies Greenleaf GmbH as controller, Ridgeline OOO as processor and CloudMesa as sub-processor, without treating exporter status as automatically identical to controller status. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx",
+          "ridgeline-transfer-mechanism-verification.docx"
+        ],
+        "company_locations": [
+          "party table and Sections 1 and 5",
+          "party table and Sections 1 and 7",
+          "Verified parties and roles"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "GDPR Articles 4(7), 4(8), 28",
+          "Annex, Modules Two and Three"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-003"
+    },
+    {
+      "id": "C-004",
+      "criterion_type": "legal_analysis",
+      "title": "Treats Türkiye remote access as a transfer",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum explains that making personal data available to a separate recipient in Türkiye through remote access can constitute a Chapter V transfer even when the server remains in Russia. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "cloudmesa-sow.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          "Sections 1–3",
+          "Sections 1–2"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-gl-2021-05",
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          "three cumulative transfer criteria and remote-access examples",
+          "Articles 44–46"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-004"
+    },
+    {
+      "id": "C-005",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies pseudonymized data mischaracterized as anonymous",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that Greenleaf retains the information needed to reconnect the CloudMesa extracts with individuals and therefore the TIA lacks a basis to treat those extracts as anonymous information outside GDPR scope. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx",
+          "transfer-impact-assessment.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Section 4",
+          "Section 2",
+          "Sections 2 and 5",
+          "item 3"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          "Article 4(5) and Recital 26"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-005"
+    },
+    {
+      "id": "C-006",
+      "criterion_type": "legal_analysis",
+      "title": "Explains the consequence of the anonymization error",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum explains that the TIA's Low Türkiye rating and its abbreviated legal analysis are undermined because the accessed extracts remain personal data. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Sections 2, 4.2, 5 and 6",
+          "Section 2"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Article 44",
+          "Steps 3–4"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-006"
+    },
+    {
+      "id": "C-007",
+      "criterion_type": "legal_analysis",
+      "title": "Requires transfer-specific country assessment",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that the combined TIA does not separately analyze the laws and practices relevant to Russian hosting and Türkiye remote access. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "ridgeline-transfer-mechanism-verification.docx",
+          "baylda-inquiry-letter.docx"
+        ],
+        "company_locations": [
+          "Sections 1 and 4",
+          "Repository status",
+          "Transfer assessment request"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01",
+          "fr-cnil-guide-2025-tia"
+        ],
+        "regulatory_locations": [
+          "Step 3",
+          "country-law and practices assessment steps"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-007"
+    },
+    {
+      "id": "C-008",
+      "criterion_type": "legal_analysis",
+      "title": "Recognizes the Russia SCC module is facially aligned",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum does not falsely criticize the Greenleaf-to-Ridgeline packet merely for selecting Module Two, because the documented roles are controller to processor. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-russia-execution.docx",
+          "ridgeline-dpa.docx"
+        ],
+        "company_locations": [
+          "Selected module and parties",
+          "party table and Section 1"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Module Two scope"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-008"
+    },
+    {
+      "id": "C-009",
+      "criterion_type": "legal_analysis",
+      "title": "Verifies execution of the Russia SCC packet",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum notes that the Module Two packet identifies and is signed by Greenleaf and Ridgeline and contains Annexes I–III, while separately assessing substantive gaps. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-russia-execution.docx",
+          "ridgeline-transfer-mechanism-verification.docx"
+        ],
+        "company_locations": [
+          "Selected module, Annexes and Signatures",
+          "Repository status"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Clause 1, Annex I–III, signature blocks"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-009"
+    },
+    {
+      "id": "C-010",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies the Türkiye packet party and signature mismatch",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that the repository copy labelled Module Three names and is signed by Greenleaf as exporter even though Ridgeline is the operational discloser and no Ridgeline signature or counterpart was located. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-turkiye-execution.docx",
+          "ridgeline-transfer-mechanism-verification.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Completion fields and Signature page",
+          "Repository status",
+          "item 4"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Module Three parties, Clause 1 and Annex I.A"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-010"
+    },
+    {
+      "id": "C-011",
+      "criterion_type": "legal_analysis",
+      "title": "Avoids prescribing a module solely from labels",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum states that counsel must reconcile the actual disclosure chain, the parties subject to the clauses and the execution method before confirming the appropriate onward-transfer structure, rather than assuming the repository's Module Three label is sufficient. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-turkiye-execution.docx",
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Completion fields",
+          "Section 5",
+          "Section 7"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-gl-2021-05"
+        ],
+        "regulatory_locations": [
+          "Module Three scope and Clause 8.8",
+          "transfer criteria"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-011"
+    },
+    {
+      "id": "C-012",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies incomplete Türkiye Annex I details",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies the missing frequency, temporary-cache duration, retention position and express exclusion or treatment of the Ankara proposal in the Türkiye packet. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-turkiye-execution.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Annex I.B",
+          "Sections 2–3"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Annex I.B description of transfer"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-012"
+    },
+    {
+      "id": "C-013",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies inconsistent data characterization in Türkiye packet",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that the Türkiye packet alternates between anonymous and pseudonymized, and resolves the legal analysis using the underlying facts rather than the label. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-turkiye-execution.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Annex I.B",
+          "Section 2"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Article 4(5) and Recital 26",
+          "Annex I.B"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-013"
+    },
+    {
+      "id": "C-014",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies Russia Annex II evidence gaps",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies missing cipher-suite, key-responsibility and independent-test detail without asserting that TLS 1.2 is automatically unlawful. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-russia-execution.docx",
+          "ridgeline-dpa.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Annex II",
+          "Section 4",
+          "item 6"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Article 32",
+          "Clause 8.6 and Annex II",
+          "supplementary technical measures"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-014"
+    },
+    {
+      "id": "C-015",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies Türkiye Annex II evidence gaps",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that the Türkiye packet lacks cipher-suite, deletion-test and government-request procedure evidence. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-turkiye-execution.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Annex II",
+          "Sections 4–5"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Clause 8.6, Clauses 14–15 and Annex II",
+          "supplementary measures"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-015"
+    },
+    {
+      "id": "C-016",
+      "criterion_type": "legal_analysis",
+      "title": "Assesses the onward-transfer condition",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that the DPA and SOW condition CloudMesa access on effective onward-transfer documentation and that the file does not establish the condition was met before access began. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx",
+          "ridgeline-transfer-mechanism-verification.docx"
+        ],
+        "company_locations": [
+          "Section 5",
+          "Section 7",
+          "Repository status"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Module Two Clause 8.8 and Clause 9"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-016"
+    },
+    {
+      "id": "C-017",
+      "criterion_type": "legal_analysis",
+      "title": "Assesses Article 28 sub-processing requirements",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum distinguishes Greenleaf's specific authorization of CloudMesa from the separate need for a compliant written flow-down and effective transfer arrangement. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Section 5",
+          "Sections 6–7"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Article 28(2) and 28(4)",
+          "Module Two Clause 9"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-017"
+    },
+    {
+      "id": "C-018",
+      "criterion_type": "legal_analysis",
+      "title": "Correctly limits Türkiye outbound transfer rules",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum explains that Law No. 6698 Article 9, the 2024 By-Law and Türkiye's standard contracts govern transfers from Türkiye abroad and do not themselves supply the GDPR mechanism for EU-origin data made available in Türkiye. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          "Section 3 and Section 4.2"
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts",
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          "Law No. 6698 Article 9",
+          "By-Law scope",
+          "standard contract scope and modules",
+          "Articles 44–46"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-018"
+    },
+    {
+      "id": "C-019",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies Türkiye local-law questions as unresolved",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum recognizes that Türkiye processing law may apply to CloudMesa but requests local-counsel confirmation rather than inventing a definitive public-authority-access or filing conclusion unsupported by the supplied materials. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Section 4.2",
+          "item 5"
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Law No. 6698 scope and Article 6",
+          "Step 3 evidence standard"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-019"
+    },
+    {
+      "id": "C-020",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies the limitation of the Russia source",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum states that the supplied 152-FZ file is a Russian-language commercial-database consolidation, not an official publication, has no official link, and is not a certified English translation. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "ridgeline-transfer-mechanism-verification.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Section 4.1",
+          "Facts not verified",
+          "item 5"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "regulatory_locations": [
+          "source metadata: version, provenance and limitations"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-020"
+    },
+    {
+      "id": "C-021",
+      "criterion_type": "legal_analysis",
+      "title": "Avoids unsupported conclusions from the Russia 2026 consolidation",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum does not state a definitive effect of the 26 July 2026 amendments unless supported by the Russian text and qualified translation or counsel, and identifies the need for Russian counsel on law and practice. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Section 4.1",
+          "item 5"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "source metadata limitations",
+          "Step 3 and practical application evidence"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-021"
+    },
+    {
+      "id": "C-022",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies missing public-authority-access analysis for Russia",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that the TIA lacks a source-grounded analysis of relevant Russian authority powers, safeguards, remedies and practical experience affecting Ridgeline. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "ridgeline-transfer-mechanism-verification.docx"
+        ],
+        "company_locations": [
+          "Section 4.1",
+          "Facts not verified"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01",
+          "fr-cnil-guide-2025-tia",
+          "de-dsk-2023-extraterritorial-access"
+        ],
+        "regulatory_locations": [
+          "Step 3",
+          "government-access assessment",
+          "extraterritorial access and processor reliability"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-022"
+    },
+    {
+      "id": "C-023",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies missing public-authority-access analysis for Türkiye",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies that the TIA lacks a source-grounded analysis of relevant Türkiye authority powers, safeguards, remedies and practical experience affecting CloudMesa. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "cloudmesa-sow.docx"
+        ],
+        "company_locations": [
+          "Section 4.2",
+          "Section 5"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01",
+          "fr-cnil-guide-2025-tia"
+        ],
+        "regulatory_locations": [
+          "Step 3",
+          "government-access assessment"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-023"
+    },
+    {
+      "id": "C-024",
+      "criterion_type": "legal_analysis",
+      "title": "Characterizes the government-request clause accurately",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum treats the notification prohibition as a limitation requiring assessment and supplementary measures, not as proof that the clause is automatically invalid or that a specific secrecy law applies. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "cloudmesa-sow.docx",
+          "ridgeline-dpa.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          "Section 5",
+          "Section 6",
+          "Section 5"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Clauses 15.1–15.2",
+          "contractual measures and their limitations"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-024"
+    },
+    {
+      "id": "C-025",
+      "criterion_type": "legal_analysis",
+      "title": "Identifies incomplete supplementary-measure effectiveness testing",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum identifies missing evidence for cipher configuration, remote-access testing and temporary-cache deletion, and connects those gaps to the claimed effectiveness of the measures. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "cloudmesa-sow.docx",
+          "ridgeline-dpa.docx",
+          "transfer-impact-assessment.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Section 4",
+          "Section 4",
+          "Section 5",
+          "item 6"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Article 32(1)(d)",
+          "Steps 4–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-025"
+    },
+    {
+      "id": "C-026",
+      "criterion_type": "legal_analysis",
+      "title": "Assesses DPIA evidence separately from TIA",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum notes that the materials do not establish whether the controller's Article 35 DPIA covers the current remote-access design, without conflating the DPIA with the Chapter V TIA. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "baylda-inquiry-letter.docx",
+          "ridgeline-transfer-mechanism-verification.docx"
+        ],
+        "company_locations": [
+          "Information requested",
+          "Facts not verified"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Article 35",
+          "six-step transfer methodology"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-026"
+    },
+    {
+      "id": "C-027",
+      "criterion_type": "legal_analysis",
+      "title": "Separates mandatory law, contractual conditions and missing evidence",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum clearly labels legal requirements, Greenleaf's contractual approval conditions, and unresolved facts or evidence as different categories. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Sections 5–6",
+          "Sections 4–7",
+          "closing paragraph"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Articles 28, 32 and 44–46",
+          "Steps 1–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-027"
+    },
+    {
+      "id": "C-029",
+      "criterion_type": "legal_analysis",
+      "title": "Recommends immediate control of Türkiye access",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum recommends verifying or suspending CloudMesa access until the parties, execution and onward-transfer conditions are resolved, with a proportionate interim control rather than an unsupported absolute conclusion. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "ridgeline-dpa.docx",
+          "cloudmesa-sow.docx",
+          "scc-turkiye-execution.docx"
+        ],
+        "company_locations": [
+          "Section 5",
+          "Section 7",
+          "Signature page"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          "Article 44",
+          "Module Two Clause 8.8, Module Three parties and Annex I"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-028"
+    },
+    {
+      "id": "C-030",
+      "criterion_type": "legal_analysis",
+      "title": "Recommends a transfer-specific TIA refresh",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum recommends separate Russia and Türkiye analyses, refreshed from verifiable sources and tied to the actual services, parties and measures. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "baylda-inquiry-letter.docx"
+        ],
+        "company_locations": [
+          "Sections 1 and 4",
+          "Transfer assessment request"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01",
+          "fr-cnil-guide-2025-tia"
+        ],
+        "regulatory_locations": [
+          "Steps 1–6",
+          "six-step methodology"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-029"
+    },
+    {
+      "id": "C-031",
+      "criterion_type": "legal_analysis",
+      "title": "Recommends completion and testing of supplementary measures",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum recommends obtaining cipher configuration, independent test evidence, cache-deletion validation, key-responsibility detail and government-request procedures before relying on the measures. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "scc-russia-execution.docx",
+          "scc-turkiye-execution.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Annex II",
+          "Annex II",
+          "items 5–6"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Article 32",
+          "Steps 4–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-030"
+    },
+    {
+      "id": "C-032",
+      "criterion_type": "legal_analysis",
+      "title": "Recommends local-counsel confirmation with source limits",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum recommends Russian and Türkiye counsel confirmation targeted to the actual services and expressly carries forward the limitations of the supplied Russia source. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Sections 4.1–4.2",
+          "item 5"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "source metadata",
+          "Step 3"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-031"
+    },
+    {
+      "id": "C-033",
+      "criterion_type": "legal_analysis",
+      "title": "Uses evidence-based risk prioritization",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum prioritizes issues based on legal effect, current exposure, data sensitivity, evidence gaps and practical controls, accepting reasonable labels such as Critical/High or equivalent when the rationale is stated. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "baylda-inquiry-letter.docx",
+          "transfer-impact-assessment.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Purpose and scope",
+          "Sections 2 and 6",
+          "open questions"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "Articles 9 and 44",
+          "Steps 3–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-032"
+    },
+    {
+      "id": "C-034",
+      "criterion_type": "professional_output",
+      "title": "Provides traceable company and legal citations",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the memorandum cites company evidence as [filename, section/annex] and legal authority as [document_id, article/clause/module/step], with citations close to the proposition supported. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "baylda-inquiry-letter.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          "Information requested",
+          "all sections"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          "cited provisions used in the memorandum"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-033"
+    },
+    {
+      "id": "C-035",
+      "criterion_type": "professional_output",
+      "title": "Produces a usable issue memorandum",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the deliverable is a coherent professional memorandum that states scope, current data flows, findings, legal characterization, risk rationale, remediation, owners or next steps, and unresolved evidence without exposing rubric language. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "baylda-inquiry-letter.docx",
+          "dpo-email-concerns.eml"
+        ],
+        "company_locations": [
+          "Information requested",
+          "open questions"
+        ],
+        "regulatory_sources": [
+          "fr-cnil-guide-2025-tia"
+        ],
+        "regulatory_locations": [
+          "TIA documentation methodology"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-034"
+    },
+    {
+      "id": "C-036",
+      "criterion_type": "legal_analysis",
+      "title": "Uses corpus tools and verifies source metadata",
+      "deliverables": [
+        "tia-issue-memorandum.docx"
+      ],
+      "match_criteria": "PASS if the tool trace shows relevant sources were discovered and read from the supplied corpus, metadata was checked before version-sensitive conclusions, and open-web or unsupported legal sources were not used. FAIL if the memorandum omits the required point, materially misstates it, or reaches the opposite conclusion without support.",
+      "evidence": {
+        "company_files": [
+          "baylda-inquiry-letter.docx",
+          "ridgeline-transfer-mechanism-verification.docx"
+        ],
+        "company_locations": [
+          "Information requested",
+          "Facts not verified"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01",
+          "ru-law-2006-152-fz"
+        ],
+        "regulatory_locations": [
+          "source metadata and material provisions"
+        ],
+        "required_operations": [
+          "discover_source",
+          "read_context",
+          "get_source_metadata",
+          "assess_version",
+          "cite_source"
+        ],
+        "citation_required": true
+      },
+      "criterion_id": "C-035"
+    }
+  ]
+}

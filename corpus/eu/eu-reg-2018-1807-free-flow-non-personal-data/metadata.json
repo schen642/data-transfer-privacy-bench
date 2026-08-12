@@ -1,0 +1,25 @@
+{
+  "document_id": "eu-reg-2018-1807",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2018/1807 of the European Parliament and of the Council of 14 November 2018 on a framework for the free flow of non-personal data in the European Union",
+  "short_title": "Free Flow of Non-Personal Data Regulation",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2018/1807/oj/eng",
+  "publication_date": "2018-11-28",
+  "entry_into_force_date": "2018-12-18",
+  "application_date": "2019-05-28",
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "scope_note": "Applies to electronic data other than personal data processed in the Union; for mixed datasets, GDPR continues to apply to personal data and to inextricably linked personal and non-personal data.",
+  "local_path": "eu/eu-reg-2018-1807-free-flow-non-personal-data/original.pdf",
+  "extracted_text_path": "eu/eu-reg-2018-1807-free-flow-non-personal-data/extracted.md",
+  "checked_at": "2026-08-06",
+  "page_count": 10,
+  "sha256": "cd32bb12c4d732b7944be04b9c76d16e8df60670d8ad7094a09e6c853fa7ac55"
+}

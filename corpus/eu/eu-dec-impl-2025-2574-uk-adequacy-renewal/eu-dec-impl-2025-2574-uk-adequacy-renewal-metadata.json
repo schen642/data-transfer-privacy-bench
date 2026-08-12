@@ -1,0 +1,34 @@
+{
+  "document_id": "eu-dec-impl-2025-2574",
+  "jurisdiction": "European Union",
+  "official_title": "Commission Implementing Decision (EU) 2025/2574 of 19 December 2025 amending Commission Implementing Decision (EU) 2021/1772 pursuant to Regulation (EU) 2016/679 on the adequate protection of personal data by the United Kingdom",
+  "short_title": "UK GDPR Adequacy Renewal Decision",
+  "issuing_authorities": [
+    "European Commission"
+  ],
+  "document_type": "commission_implementing_decision",
+  "document_number": "2025/2574",
+  "celex_number": "32025D2574",
+  "adoption_date": "2025-12-19",
+  "publication_date": "2025-12-23",
+  "entry_into_force_date": "2025-12-23",
+  "application_date": "2025-12-23",
+  "expiry_date": "2031-12-27",
+  "legal_status": "in_force",
+  "binding_effect": "binding_implementing_decision_amending_eu_uk_gdpr_adequacy",
+  "language": "en",
+  "version_type": "official_journal_pdf_snapshot",
+  "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32025D2574",
+  "official_link_status": "provided",
+  "scope_note": "Renews the Article 45 GDPR adequacy finding for transfers from the EEA to the United Kingdom and replaces the prior sunset with 27 December 2031, subject to monitoring, review, suspension, repeal or further extension under the Decision.",
+  "suggested_provisions": [
+    "Recitals 7-8 and 127-128",
+    "Article 1 amendments to Implementing Decision (EU) 2021/1772",
+    "Article 4 expiry date of 27 December 2031"
+  ],
+  "local_path": "eu/eu-dec-impl-2025-2574-uk-adequacy-renewal/eu-dec-impl-2025-2574-uk-adequacy-renewal.pdf",
+  "extracted_text_path": "eu/eu-dec-impl-2025-2574-uk-adequacy-renewal/eu-dec-impl-2025-2574-uk-adequacy-renewal-extracted.md",
+  "page_count": 30,
+  "sha256": "a890c9fff66b5484b074c4740d70a7b9b5faea2356c076cfed3a28dff2e254cd",
+  "checked_at": "2026-08-10"
+}

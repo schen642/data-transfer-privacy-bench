@@ -1,0 +1,63 @@
+{
+  "document_id": "uk-ico-international-transfer-materials",
+  "jurisdiction": "United Kingdom",
+  "official_title": "ICO International Transfer Guidance, International Data Transfer Agreement and UK Addendum",
+  "short_title": "ICO International Transfer Materials",
+  "issuing_authorities": [
+    "Information Commissioner's Office"
+  ],
+  "document_type": "consolidated_regulatory_guidance_and_standard_clauses",
+  "official_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/",
+  "source_urls": [
+    "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/",
+    "https://ico.org.uk/media2/migrated/4019538/international-data-transfer-agreement.pdf",
+    "https://ico.org.uk/media2/migrated/4019539/international-data-transfer-addendum.pdf"
+  ],
+  "legal_status": "current_guidance_and_approved_clauses",
+  "binding_effect": "guidance_plus_approved_standard_data_protection_clauses",
+  "language": "en",
+  "version_type": "consolidated_reference_copy",
+  "is_current_consolidated_text": true,
+  "version_note": "Combined in this order: 2026 consolidated ICO transfer guidance; IDTA version A1.0; UK Addendum version B1.0.",
+  "benchmark_date": "2026-08-10",
+  "selected_instrument_for_scenario_04": "International Data Transfer Addendum to the EU Commission Standard Contractual Clauses",
+  "instrument_versions": {
+    "uk_addendum": {
+      "official_title": "International Data Transfer Addendum to the EU Commission Standard Contractual Clauses",
+      "version": "B1.0",
+      "issued_and_laid_before_parliament_date": "2022-02-02",
+      "entry_into_force_date": "2022-03-21",
+      "application_date": "2022-03-21",
+      "legal_status_at_benchmark_date": "in_force_approved_standard_data_protection_clauses"
+    },
+    "idta": {
+      "official_title": "International Data Transfer Agreement",
+      "version": "A1.0",
+      "issued_and_laid_before_parliament_date": "2022-02-02",
+      "entry_into_force_date": "2022-03-21",
+      "application_date": "2022-03-21",
+      "legal_status_at_benchmark_date": "in_force_but_not_selected_for_scenario_04"
+    }
+  },
+  "scope_note": "Covers restricted transfers, adequacy, appropriate safeguards, exceptions, TRA/data protection test, IDTA and the UK Addendum to the EU SCCs.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "transfer_identification",
+    "transfer_risk_assessment",
+    "contract_drafting",
+    "contract_review",
+    "adequacy",
+    "derogations"
+  ],
+  "source_components": [
+    "ico-uk-international-transfer-guidance-consolidated-2026.pdf",
+    "international-data-transfer-agreement.pdf",
+    "international-data-transfer-addendum.pdf"
+  ],
+  "local_path": "united-kingdom/uk-ico-international-transfer-materials/uk-ico-international-transfer-materials.pdf",
+  "extracted_text_path": "united-kingdom/uk-ico-international-transfer-materials/uk-ico-international-transfer-materials-extracted.md",
+  "page_count": 98,
+  "sha256": "0ab2a73da8d0ab679f4ff7cadbe566ca94bacb8f338740dfa2e3c1174fbc2b69",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

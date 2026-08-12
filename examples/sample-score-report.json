@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "run_root": "/path/to/my-run",
+  "aggregate_score": 0.7425,
+  "passed_criteria": 262,
+  "total_criteria": 353,
+  "tasks": [
+    {
+      "task_id": "contract-markup-analysis-hard-scenario-01",
+      "category": "contract-markup-analysis",
+      "scenario_id": "scenario-01",
+      "status": "scored",
+      "run_dir": "/path/to/my-run/contract-markup-analysis-hard-scenario-01",
+      "artifact_results": {
+        "deviation-report.docx": {
+          "path": "/path/to/my-run/contract-markup-analysis-hard-scenario-01/deviation-report.docx",
+          "readable": true,
+          "has_revisions": false,
+          "has_comments": false,
+          "missing_sections": [],
+          "error": null
+        }
+      },
+      "criterion_results": [
+        {
+          "criterion_id": "C-001",
+          "title": "Correctly identifies the transfer direction",
+          "passed": true,
+          "score": 0.7,
+          "reason": "deliverable readable; legal citations present; company evidence referenced"
+        },
+        {
+          "criterion_id": "C-002",
+          "title": "Rejects the SCC role reversal",
+          "passed": true,
+          "score": 0.7,
+          "reason": "deliverable readable; legal citations present; company evidence referenced"
+        }
+      ],
+      "score": 0.81,
+      "passed_criteria": 24,
+      "total_criteria": 30
+    }
+  ],
+  "note": "Illustrative sample report shape. Real reports will include all scored tasks and all criterion results."
+}

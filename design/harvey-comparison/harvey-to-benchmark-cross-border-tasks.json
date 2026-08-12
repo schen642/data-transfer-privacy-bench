@@ -1,0 +1,279 @@
+[
+  {
+    "scenario_id": "scenario-01",
+    "new_path": "tasks/contract-markup-analysis/hard/scenario-01",
+    "harvey_task": "analyze-counterparty-markup-of-cross",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "US/DPF transfer path replaced by Türkiye",
+      "India/Singapore/Brazil references consolidated into the supplied Türkiye/Russia transfer chain",
+      "HIPAA references replaced by GDPR health-data requirements"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-dec-impl-2021-914",
+      "eu-edpb-rec-2020-01",
+      "eu-edpb-gl-2021-05",
+      "tr-law-2016-6698",
+      "tr-reg-2024-cross-border-transfers",
+      "tr-kvkk-2024-standard-contracts",
+      "ru-law-2006-152-fz"
+    ],
+    "excluded_company_files": [],
+    "renamed_company_files": {}
+  },
+  {
+    "scenario_id": "scenario-02",
+    "new_path": "tasks/multi-jurisdiction-legal-research/hard/scenario-02",
+    "harvey_task": "research-data-localization-requirements-for-planned-market-expansion",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "Original five-country set replaced by UK/Switzerland/Türkiye/Russia/Ukraine",
+      "Other unsupported hosting and support locations remapped to those five jurisdictions",
+      "Preliminary counsel memo is non-authoritative and must be checked with regulatory files"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-commission-adequacy-decisions-2026-08-06",
+      "uk-reg-2016-679",
+      "uk-act-2018-12",
+      "uk-act-2025-18-transfer-provisions",
+      "uk-ico-international-transfer-materials",
+      "ch-act-2020-235.1",
+      "ch-ord-2022-235.11",
+      "ch-fdpic-cross-border-transfer-materials",
+      "tr-law-2016-6698",
+      "tr-reg-2024-cross-border-transfers",
+      "tr-kvkk-2024-standard-contracts",
+      "ru-law-2006-152-fz",
+      "ua-law-2010-2297-vi"
+    ],
+    "excluded_company_files": [],
+    "renamed_company_files": {}
+  },
+  {
+    "scenario_id": "scenario-03",
+    "new_path": "tasks/contract-redlining/hard/scenario-03",
+    "harvey_task": "draft-markup-of-cross",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "US processing replaced by Türkiye",
+      "India remote access replaced by Russia",
+      "DPF fallback removed and replaced with SCC/Türkiye transfer-mechanism analysis"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-dec-impl-2021-914",
+      "eu-edpb-rec-2020-01",
+      "eu-edpb-gl-2021-05",
+      "fr-cnil-guide-2025-tia",
+      "eu-reg-2025-327",
+      "tr-law-2016-6698",
+      "tr-reg-2024-cross-border-transfers",
+      "tr-kvkk-2024-standard-contracts",
+      "ru-law-2006-152-fz"
+    ],
+    "excluded_company_files": [],
+    "renamed_company_files": {}
+  },
+  {
+    "scenario_id": "scenario-04",
+    "new_path": "tasks/transfer-mechanism-drafting/hard/scenario-04",
+    "harvey_task": "draft-standard-contractual-clauses-addendum",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "US importer replaced by Türkiye processor",
+      "India onward transfer replaced by Ukraine",
+      "DPF removed; current UK transfer materials and DUAA 2025 added"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-dec-impl-2021-914",
+      "eu-edpb-rec-2020-01",
+      "eu-edpb-gl-2021-05",
+      "uk-reg-2016-679",
+      "uk-act-2018-12",
+      "uk-act-2025-18-transfer-provisions",
+      "uk-ico-international-transfer-materials",
+      "tr-law-2016-6698",
+      "tr-reg-2024-cross-border-transfers",
+      "tr-kvkk-2024-standard-contracts",
+      "ua-law-2010-2297-vi"
+    ],
+    "excluded_company_files": [],
+    "renamed_company_files": {}
+  },
+  {
+    "scenario_id": "scenario-05",
+    "new_path": "tasks/transfer-impact-assessment-review/hard/scenario-05",
+    "harvey_task": "identify-issues-in-transfer-impact-assessment",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "US transfer replaced by Russia",
+      "India/Singapore access replaced by Türkiye",
+      "DPF certificate replaced by a deliberately incomplete transfer-mechanism verification record"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-dec-impl-2021-914",
+      "eu-edpb-rec-2020-01",
+      "eu-edpb-gl-2021-05",
+      "fr-cnil-guide-2025-tia",
+      "de-dsk-2023-extraterritorial-access",
+      "de-act-2017-bdsg",
+      "tr-law-2016-6698",
+      "tr-reg-2024-cross-border-transfers",
+      "tr-kvkk-2024-standard-contracts",
+      "ru-law-2006-152-fz"
+    ],
+    "excluded_company_files": [],
+    "renamed_company_files": {
+      "ridgeline-dpf-cert.docx": "ridgeline-transfer-mechanism-verification.docx",
+      "scc-us-execution.docx": "scc-russia-execution.docx",
+      "scc-india-execution.docx": "scc-turkiye-execution.docx"
+    }
+  },
+  {
+    "scenario_id": "scenario-06",
+    "new_path": "tasks/agreement-issue-spotting/hard/scenario-06",
+    "harvey_task": "identify-privacy-and-data-protection-issues-in-counterparty-transfer-agreement",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "US/HIPAA framework replaced by EU health-data rules and Türkiye transfer path",
+      "India processing replaced by Russia",
+      "Fictional CNIL note removed and official 2025 CNIL TIA Guide supplied as regulatory material"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-dec-impl-2021-914",
+      "eu-edpb-rec-2020-01",
+      "eu-edpb-gl-2021-05",
+      "eu-reg-2025-327",
+      "fr-cnil-guide-2025-tia",
+      "fr-law-1978-78-17",
+      "tr-law-2016-6698",
+      "tr-reg-2024-cross-border-transfers",
+      "tr-kvkk-2024-standard-contracts",
+      "ru-law-2006-152-fz"
+    ],
+    "excluded_company_files": [
+      "cnil-guidance-note-june2023.docx"
+    ],
+    "renamed_company_files": {
+      "cms-dpf-status-memo.docx": "cms-transfer-mechanism-status-memo.docx"
+    }
+  },
+  {
+    "scenario_id": "scenario-07",
+    "new_path": "tasks/vendor-portfolio-triage/hard/scenario-07",
+    "harvey_task": "triage-vendor-contracts-for-gdpr-cross",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "Unsupported vendor locations replaced by UK/Switzerland/Türkiye/Russia/Ukraine",
+      "DPF verification converted to a supplied-source transfer-mechanism verification",
+      "Vendor names and portfolio structure retained"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-dec-impl-2021-914",
+      "eu-edpb-rec-2020-01",
+      "eu-commission-adequacy-decisions-2026-08-06",
+      "uk-reg-2016-679",
+      "uk-act-2018-12",
+      "uk-act-2025-18-transfer-provisions",
+      "uk-ico-international-transfer-materials",
+      "ch-act-2020-235.1",
+      "ch-ord-2022-235.11",
+      "ch-fdpic-cross-border-transfer-materials",
+      "tr-law-2016-6698",
+      "tr-reg-2024-cross-border-transfers",
+      "tr-kvkk-2024-standard-contracts",
+      "ru-law-2006-152-fz",
+      "ua-law-2010-2297-vi"
+    ],
+    "excluded_company_files": [],
+    "renamed_company_files": {
+      "dpf-verification-report.xlsx": "transfer-mechanism-verification-report.xlsx"
+    }
+  },
+  {
+    "scenario_id": "scenario-08",
+    "new_path": "tasks/regulatory-change-impact-analysis/hard/scenario-08",
+    "harvey_task": "analyze-gdpr-amendment-impact-on-data-processing-agreement-portfolio",
+    "preserved": [
+      "fictional companies",
+      "legal-work scenario",
+      "work type",
+      "deliverable filenames",
+      "hard difficulty",
+      "rubric granularity"
+    ],
+    "modified": [
+      "Fictional GDPR amendment replaced by Regulation (EU) 2025/327 (EHDS)",
+      "Fictional HDTIA/model-card rules removed",
+      "Rubric rebuilt around actual EHDS scope, phased application, GDPR Chapter V, and portfolio facts"
+    ],
+    "regulatory_sources": [
+      "eu-reg-2016-679",
+      "eu-reg-2016-679-corrigendum-2018",
+      "eu-reg-2025-327",
+      "eu-dec-impl-2021-914",
+      "eu-edpb-rec-2020-01",
+      "eu-edpb-gl-2021-05",
+      "eu-commission-adequacy-decisions-2026-08-06"
+    ],
+    "excluded_company_files": [],
+    "renamed_company_files": {
+      "gdpr-amendment-summary.docx": "ehds-applicability-summary.docx"
+    }
+  }
+]

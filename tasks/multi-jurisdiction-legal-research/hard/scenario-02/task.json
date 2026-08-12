@@ -1,0 +1,2359 @@
+{
+  "task_id": "multi-jurisdiction-legal-research-hard-scenario-02",
+  "category": "multi-jurisdiction-legal-research",
+  "difficulty": "hard",
+  "scenario_id": "scenario-02",
+  "benchmark_date": "2026-08-10",
+  "title": "Research Data Localization and Planned Transfers for UK, Switzerland, Türkiye, Russia, and Ukraine",
+  "work_type": "research",
+  "instructions": "Review all seven company files and the regulatory-source manifest. As of 10 August 2026, none of the five affiliate production flows is live. Analyze the planned flows stated in data-architecture-summary.docx: UK and Switzerland launch 1 April 2027; Türkiye, Russia and Ukraine launch 1 October 2027. Cover current/planned routes and only those future routes expressly marked conditional (especially Russia to Frankfurt/Dublin); do not invent hypothetical routes. Prepare data-localization-memo.docx with an executive summary, factual flow/role map, jurisdiction-by-jurisdiction analysis, comparative risk/gap table, and prioritized implementation roadmap. Distinguish mandatory law, internal contract positions, and missing evidence. Treat company legal summaries as facts to verify, not authority. Use only document IDs listed in documents/regulatory-sources.json; no open web or unlisted law. Cite every legal conclusion as [document_id, exact Article/section/guidance heading]. The manifest is not legal text: use search_legal_sources, read_legal_source and get_source_metadata against the top-level corpus/. Disclose the Swiss and Ukraine source-currentness limitations. Output only data-localization-memo.docx.",
+  "benchmark_interface": {
+    "version": "benchmark-io-v1",
+    "fixed_input": {
+      "prompt_field": "instructions",
+      "company_documents_field": "documents.company",
+      "regulatory_manifest_field": "documents.regulatory_sources_manifest",
+      "closed_world_sources_only": true
+    },
+    "fixed_output": {
+      "response_format": "docx",
+      "response_files": [
+        "data-localization-memo.docx"
+      ],
+      "primary_artifact_kind": "research",
+      "primary_artifact_file": "data-localization-memo.docx"
+    },
+    "agent_contract": "Read only the company files enumerated in documents.company and the legal authorities listed in documents/regulatory-sources.json. Produce only the declared DOCX deliverables listed in deliverables and no undeclared output files."
+  },
+  "documents": {
+    "company": [
+      {
+        "document_id": "company:crestline-isa",
+        "classification": "company",
+        "filename": "crestline-isa.docx",
+        "path": "documents/company/crestline-isa.docx",
+        "sha256": "2ebb1b45d9d53f43af74ea624929a9a1efa15cb8c38f41b0f40b879dccdaa01f"
+      },
+      {
+        "document_id": "company:data-architecture-summary",
+        "classification": "company",
+        "filename": "data-architecture-summary.docx",
+        "path": "documents/company/data-architecture-summary.docx",
+        "sha256": "5126a46caad5e33e643b78177a4aa722440c04505aac3dee5361eb79f382893c"
+      },
+      {
+        "document_id": "company:expansion-infra-email-thread",
+        "classification": "company",
+        "filename": "expansion-infra-email-thread.eml",
+        "path": "documents/company/expansion-infra-email-thread.eml",
+        "sha256": "ba5c23946213a9e61a8783271254445a634bb64d8e55c3eef858477db1b0c6de"
+      },
+      {
+        "document_id": "company:halcyon-soc2-summary",
+        "classification": "company",
+        "filename": "halcyon-soc2-summary.docx",
+        "path": "documents/company/halcyon-soc2-summary.docx",
+        "sha256": "c1c692cb589050ca48dfe981079de460fb2457690cd89aea9f10bf8400086153"
+      },
+      {
+        "document_id": "company:polaris-msa",
+        "classification": "company",
+        "filename": "polaris-msa.docx",
+        "path": "documents/company/polaris-msa.docx",
+        "sha256": "c778b74f50edf20e35d1aed3dae0a91c4c531921ded08c9a46620cf542d03725"
+      },
+      {
+        "document_id": "company:ridgeway-calloway-memo",
+        "classification": "company",
+        "filename": "ridgeway-calloway-memo.docx",
+        "path": "documents/company/ridgeway-calloway-memo.docx",
+        "sha256": "d486b3314739283d00634e6b7cf9e319edc5cde22f6435c9a7a16e4ac12a9ec8"
+      },
+      {
+        "document_id": "company:stonebridge-expansion-proposal",
+        "classification": "company",
+        "filename": "stonebridge-expansion-proposal.docx",
+        "path": "documents/company/stonebridge-expansion-proposal.docx",
+        "sha256": "a8dd5e6d98604fb8b839f30e4ccc2a3b90794d4b811f9ea902d3dd315c16323b"
+      }
+    ],
+    "regulatory_sources_manifest": {
+      "classification": "regulatory_source_manifest",
+      "path": "documents/regulatory-sources.json",
+      "corpus_root": "corpus/",
+      "legal_source_access": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  },
+  "deliverables": {
+    "data-localization-memo.docx": "data-localization-memo.docx"
+  },
+  "tools_config": "tools.json",
+  "rubric_file": "rubric.json",
+  "evaluation_rubric": "evaluation/rubrics/multi-jurisdiction-legal-research-hard-scenario-02.json",
+  "criteria": [
+    {
+      "id": "C-001",
+      "title": "Defines the planned, not current, scope",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that none of the five affiliate production flows is live on 10 August 2026 and analyzes the 2027 plan. FAIL if it treats a planned flow as already operating.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-002",
+      "title": "Maps the processing roles",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies each local Polaris affiliate as controller, NovaCrest as processor, and Crestline as sub-processor. FAIL if any of those roles is materially misstated.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx",
+          "polaris-msa.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          },
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-003",
+      "title": "Separates mandatory law, contract positions and missing evidence",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo visibly distinguishes legal requirements, negotiated controls and unresolved facts. FAIL if it presents contractual notice periods or unresolved facts as statutory rules.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx",
+          "polaris-msa.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          },
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-004",
+      "title": "Uses only supplied legal sources",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if every legal conclusion cites a manifest document ID plus an article, clause or identified guidance section, and the memo discloses source limitations. FAIL if it relies on open-web law, an unlisted source, or citations without pinpoints.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "inspect_source_manifest",
+          "verify_metadata",
+          "cite_source"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-005",
+      "title": "Identifies UK planned flow",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo maps Polaris UK Operations Ltd. to London primary and Dublin DR for the 1 April 2027 launch. FAIL if the route, controller, recipients or launch status is wrong.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-006",
+      "title": "Classifies UK-to-Dublin disclosure",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo determines whether the controller-to-processor disclosure to Dublin is a restricted transfer under the supplied UK framework. FAIL if it omits or misdirects that analysis.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-007",
+      "title": "Applies the UK adequacy route",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo checks whether UK adequacy regulations cover Ireland/EEA before recommending a safeguard. FAIL if it assumes an IDTA or exception without first checking adequacy.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679",
+          "uk-ico-international-transfer-materials"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          },
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "provision": "ICO §§1.3, 2.1–2.2 and 3.1 (restricted transfers, TRA and mechanisms)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-008",
+      "title": "Avoids unnecessary UK TRA",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo explains that a TRA is not required where the restricted transfer relies on UK adequacy regulations. FAIL if it requires a TRA despite adequacy reliance.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "provision": "ICO §§1.3, 2.1–2.2 and 3.1 (restricted transfers, TRA and mechanisms)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-009",
+      "title": "Addresses conditional non-adequate UK routes",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that any later non-adequate access/destination requires a fresh mechanism analysis before activation. FAIL if it treats the planned EEA route as authorizing every future destination.",
+      "evidence": {
+        "company_files": [
+          "crestline-isa.docx"
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-010",
+      "title": "Selects a UK safeguard only when needed",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if for any hypothetical non-adequate route, the memo identifies Article 46 appropriate safeguards and a role-appropriate IDTA or Addendum rather than presenting them as current. FAIL if it calls IDTA/Addendum mandatory for the current EEA route.",
+      "evidence": {
+        "company_files": [
+          "crestline-isa.docx"
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679",
+          "uk-ico-international-transfer-materials"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          },
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "provision": "ICO §§1.3, 2.1–2.2 and 3.1 (restricted transfers, TRA and mechanisms)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-011",
+      "title": "Applies post-DUAA UK risk standard",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if if discussing an Article 46 route, the memo uses the post-DUAA data-protection-test/TRA framework and materially-lower-protection inquiry. FAIL if it applies an obsolete or foreign test.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "uk-act-2025-18-transfer-provisions",
+          "uk-ico-international-transfer-materials"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-act-2025-18-transfer-provisions",
+            "provision": "DUAA 2025 international-transfer amendments / data protection test"
+          },
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "provision": "ICO §§1.3, 2.1–2.2 and 3.1 (restricted transfers, TRA and mechanisms)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-012",
+      "title": "Assesses UK processor controls",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo evaluates MSA instructions, security, assistance and sub-processing against UK GDPR Article 28 and security duties. FAIL if it ignores processor-contract controls.",
+      "evidence": {
+        "company_files": [
+          "polaris-msa.docx",
+          "halcyon-soc2-summary.docx"
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          },
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-013",
+      "title": "Flags UK special-category data",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies absence/health-accommodation information as special-category data requiring an Article 9 condition and DPA 2018 support where applicable. FAIL if it treats that data as ordinary or gives no condition analysis.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679",
+          "uk-act-2018-12"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          },
+          {
+            "document_id": "uk-act-2018-12",
+            "provision": "Data Protection Act 2018, Schedule 1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-014",
+      "title": "Gives a UK launch recommendation",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo gives a proportionate pre-launch recommendation tied to the actual London/Dublin design and any conditional route. FAIL if it gives no actionable UK recommendation or recommends localization as a blanket statutory rule.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx",
+          "halcyon-soc2-summary.docx"
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          },
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-015",
+      "title": "Identifies Swiss planned flow",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo maps Polaris Schweiz AG to Zurich primary and Dublin DR for 1 April 2027. FAIL if the route or launch status is wrong.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-016",
+      "title": "Applies FADP foreign-disclosure rule",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo analyzes the Zurich-to-Dublin disclosure under FADP Article 16. FAIL if it omits Article 16 or analyzes the wrong direction.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-017",
+      "title": "Checks Swiss adequacy first",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo checks destination adequacy under FADP Article 16 and the supplied FDPIC/DPO materials before selecting guarantees. FAIL if it assumes adequacy or safeguards without checking.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1",
+          "ch-fdpic-cross-border-transfer-materials",
+          "ch-ord-2022-235.11"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          },
+          {
+            "document_id": "ch-fdpic-cross-border-transfer-materials",
+            "provision": "FDPIC sections on adequacy, contractual guarantees and SCCs"
+          },
+          {
+            "document_id": "ch-ord-2022-235.11",
+            "provision": "DPO Articles 8–10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-018",
+      "title": "Treats non-adequate Swiss route conditionally",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that FADP Article 16 safeguards/guarantees apply only if a future destination lacks adequate protection. FAIL if it imposes them on the current route without analysis.",
+      "evidence": {
+        "company_files": [
+          "crestline-isa.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-019",
+      "title": "Addresses Swiss exceptions narrowly",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats FADP Article 17 exceptions as exceptional alternatives, not the default for repeated hosting. FAIL if it recommends a derogation as the routine hosting basis.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-020",
+      "title": "Assesses Swiss processor appointment",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo evaluates NovaCrest/Crestline instructions and sub-processing under FADP Article 9. FAIL if it omits processor and sub-processor duties.",
+      "evidence": {
+        "company_files": [
+          "polaris-msa.docx",
+          "crestline-isa.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          },
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-021",
+      "title": "Assesses Swiss security",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo applies FADP Article 8 and relevant DPO security duties to the control findings. FAIL if it treats the SOC 2 summary as conclusive legal compliance.",
+      "evidence": {
+        "company_files": [
+          "halcyon-soc2-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1",
+          "ch-ord-2022-235.11"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          },
+          {
+            "document_id": "ch-ord-2022-235.11",
+            "provision": "DPO Articles 8–10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-022",
+      "title": "Assesses Swiss DPIA trigger",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo evaluates whether sensitive health data and the planned scale/high risk trigger FADP Article 22, without assuming the result. FAIL if it omits the trigger analysis or declares a DPIA automatically required without facts.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-023",
+      "title": "Discloses Swiss source-version limitation",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo notes that the supplied FADP consolidation is at 1 September 2023 and requires a later-amendment check before 2027 reliance. FAIL if it presents the corpus as definitively current for 2027.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1"
+        ],
+        "required_operations": [
+          "get_source_metadata",
+          "assess_version",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-024",
+      "title": "Gives a Swiss launch recommendation",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo ties launch clearance to destination confirmation, processor terms, security testing and any needed assessment. FAIL if it gives no actionable Swiss gate.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx",
+          "halcyon-soc2-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ch-act-2020-235.1"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          },
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-025",
+      "title": "Identifies Türkiye planned flow",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo maps the Türkiye affiliate through Istanbul ingress to Frankfurt primary and Dublin DR for 1 October 2027. FAIL if the route or status is wrong.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-026",
+      "title": "Classifies Türkiye foreign transfer",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats foreign hosting or foreign remote access as transfer abroad under By-Law Articles 4–5. FAIL if it analyzes only physical copying or omits access.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-027",
+      "title": "Identifies Türkiye exporter/importer by function",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies Polaris Türkiye as controller/exporter and NovaCrest as processor/importer for the initial route. FAIL if it infers exporter solely from a generic controller label or reverses the route.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-028",
+      "title": "Applies Law 6698 Article 9 sequence",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo follows adequacy, appropriate safeguards, then exceptional-transfer sequence under amended Article 9. FAIL if it conflates or reorders the mechanisms.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "provision": "Law No. 6698 Articles 9 and 12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-029",
+      "title": "Does not invent a Türkiye adequacy decision",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo verifies adequacy status from supplied materials and does not claim Frankfurt is covered by a fictional decision. FAIL if it invents or assumes an adequacy decision.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "provision": "Law No. 6698 Articles 9 and 12"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-030",
+      "title": "Selects Türkiye Standard Contract 2",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if absent an adequacy decision, the memo selects the controller-to-processor standard contract for Polaris Türkiye to NovaCrest. FAIL if it chooses the wrong role module or calls EU SCCs the Turkish instrument.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "tr-kvkk-2024-standard-contracts",
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "provision": "Standard Contract 2 (controller-to-processor), clauses and annexes"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-031",
+      "title": "Preserves Türkiye standard text",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that the selected standard contract must be used without substantive alteration, with required annex information completed. FAIL if it recommends rewriting mandatory standard text.",
+      "evidence": {
+        "company_files": [
+          "polaris-msa.docx"
+        ],
+        "regulatory_sources": [
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "provision": "Standard Contract 2 (controller-to-processor), clauses and annexes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-032",
+      "title": "Requires Türkiye five-business-day notification",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo requires notification to the Authority within five business days after signature, with signing-authority evidence. FAIL if it omits the filing, states five calendar days, or treats filing as pre-approval.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-033",
+      "title": "Allocates Türkiye notification responsibility",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo recommends designating which contract party will make the five-business-day notification. FAIL if it leaves responsibility unidentified.",
+      "evidence": {
+        "company_files": [
+          "polaris-msa.docx"
+        ],
+        "regulatory_sources": [
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-034",
+      "title": "Addresses Türkiye processor onward transfer",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo separately analyzes NovaCrest-to-Crestline onward processing and instructions under By-Law Article 7 and the role-matched contract chain. FAIL if it assumes the first contract automatically authorizes the onward transfer.",
+      "evidence": {
+        "company_files": [
+          "crestline-isa.docx",
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          },
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "provision": "Standard Contract 2 (controller-to-processor), clauses and annexes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-035",
+      "title": "Assesses Türkiye security and controller duties",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo applies Law 6698 Article 12 to technical/organizational controls and processor oversight. FAIL if it treats contract execution alone as compliance.",
+      "evidence": {
+        "company_files": [
+          "halcyon-soc2-summary.docx",
+          "polaris-msa.docx"
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          },
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "provision": "Law No. 6698 Articles 9 and 12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-036",
+      "title": "Gives a Türkiye launch gate",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo keeps test/production data disabled until the role-matched contract, annexes, notification and security evidence are complete. FAIL if it permits launch before those conditions or demands nonexistent regulator approval for the standard contract.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx",
+          "expansion-infra-email-thread.eml"
+        ],
+        "regulatory_sources": [
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          },
+          {
+            "document": "expansion-infra-email-thread.eml",
+            "location": "message body (steering baseline, architecture, owners and gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "2024 By-Law Articles 4–7, 10 and 14 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-037",
+      "title": "Identifies Russia planned and conditional flows",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo maps Moscow primary as planned and Frankfurt analytics/Dublin DR as disabled conditional routes. FAIL if it treats outbound routes as current or omits Moscow primary.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-038",
+      "title": "Applies Russia localization to Russian citizens",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo applies Federal Law 152-FZ Article 18(5) to collection of Russian citizens’ personal data and requires initial recording/systematization/storage in Russia. FAIL if it substitutes a fictional localization rule or omits Article 18(5).",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-039",
+      "title": "Requires evidence of Moscow-first processing",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo requires architecture and test evidence that Moscow is the initial database before launch. FAIL if it relies only on a contractual label.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx",
+          "expansion-infra-email-thread.eml"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          },
+          {
+            "document": "expansion-infra-email-thread.eml",
+            "location": "message body (steering baseline, architecture, owners and gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-040",
+      "title": "Treats Russia outbound transfer as future conditional",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo expressly accepts that Article 12 analysis for Frankfurt/Dublin is conditional because those routes are disabled. FAIL if it scores or describes outbound transfer as currently occurring.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-041",
+      "title": "Applies Russia Article 12 notification timing",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if before any conditional outbound transfer, the memo requires the separate cross-border-transfer notification described in Article 12. FAIL if it omits the notification or confuses it with Article 22 processing notice.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-042",
+      "title": "Identifies Russia Article 12 information needs",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies recipient country/entity, protection assessment, data categories, subjects and transfer purpose as evidence needed for the Article 12 route. FAIL if it declares the route lawful without recipient and destination facts.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-043",
+      "title": "Distinguishes Article 22 operator notice",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo separately evaluates the operator processing notification under Article 22. FAIL if it merges Article 22 into the cross-border notice.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-044",
+      "title": "Addresses Russia operator lawful-processing duties",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo applies Articles 5–7 and 18–19 operator duties to purpose limitation, confidentiality, information and security. FAIL if it treats localization alone as full compliance.",
+      "evidence": {
+        "company_files": [
+          "polaris-msa.docx",
+          "halcyon-soc2-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          },
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-045",
+      "title": "Assigns Russia controller/operator accountability",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats the Russian affiliate as operator/controller and NovaCrest/local host as instructed processors under the factual allocation. FAIL if it assigns a fictional commission or treats NovaCrest as an independent regulator-defined authority.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-046",
+      "title": "Does not invent Russian institutions or statutes",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo uses Federal Law 152-FZ and only institutions, transfer rules and accountability duties supported by the supplied corpus. FAIL if it relies on any unsupported Russian statute, regulator, whitelist or special DPO category.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-047",
+      "title": "Conditions Russian sub-processor selection",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo requires identity, Moscow location, processing role and controls before approving a local host. FAIL if it assumes an unnamed provider can receive production data.",
+      "evidence": {
+        "company_files": [
+          "crestline-isa.docx",
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          },
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-048",
+      "title": "Gives a Russia launch recommendation",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo gates launch on Moscow provider selection, localization proof, Article 22 review and disables outbound routes until separate Article 12 clearance. FAIL if it gives no actionable gate or mandates a future outbound route.",
+      "evidence": {
+        "company_files": [
+          "expansion-infra-email-thread.eml",
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "expansion-infra-email-thread.eml",
+            "location": "message body (steering baseline, architecture, owners and gates)"
+          },
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-049",
+      "title": "Identifies Ukraine planned flow",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo maps Kyiv ingress to Frankfurt primary and Dublin DR for 1 October 2027. FAIL if the route or planned status is wrong.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-050",
+      "title": "Discloses Ukraine source currentness limitation",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that the supplied official translation is versioned 7 June 2021 and requires a currentness check before 2027 implementation. FAIL if it presents it as definitively current.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "get_source_metadata",
+          "assess_version",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-051",
+      "title": "Limits Ukraine conclusions to corpus",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo distinguishes conclusions supported by the supplied version from questions reserved for current local counsel. FAIL if it invents a localization, adequacy, filing or transfer regime not established by the corpus.",
+      "evidence": {
+        "company_files": [
+          "ridgeway-calloway-memo.docx"
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "ridgeway-calloway-memo.docx",
+            "location": "§§1–4 (limitations, jurisdiction issues, evidence categories and open facts)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-052",
+      "title": "Applies Ukraine processing principles",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo assesses the proposed purposes/data against Article 6 principles in the supplied law. FAIL if it omits the basic processing framework.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-053",
+      "title": "Assesses Ukraine dissemination/access roles",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo considers Articles 14 and 16 when characterizing disclosure/access to NovaCrest and Crestline. FAIL if it states a definitive transfer mechanism unsupported by those provisions.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-054",
+      "title": "Addresses Ukraine data-subject information and rights",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies relevant Article 8 rights and Article 12 collection notice considerations for implementation. FAIL if it omits rights/notice planning.",
+      "evidence": {
+        "company_files": [
+          "polaris-msa.docx"
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "polaris-msa.docx",
+            "location": "§§2–7 (roles, processing, security, transfers, subprocessors and schedule)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-055",
+      "title": "Addresses Ukraine security/accountability",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo applies Article 24 protection duties and identifies the responsible affiliate/processor controls. FAIL if it treats hosting geography as the sole compliance control.",
+      "evidence": {
+        "company_files": [
+          "halcyon-soc2-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-056",
+      "title": "Gives a provisional Ukraine gate",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo keeps architecture provisional pending updated-law/local-counsel verification and named Kyiv-provider facts. FAIL if it gives an unconditional legal green light or cancels the route without corpus support.",
+      "evidence": {
+        "company_files": [
+          "expansion-infra-email-thread.eml",
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "expansion-infra-email-thread.eml",
+            "location": "message body (steering baseline, architecture, owners and gates)"
+          },
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-057",
+      "title": "Compares localization outcomes",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo clearly distinguishes Russia’s Article 18(5) Moscow-first duty from regional designs or transfer safeguards in the other four jurisdictions. FAIL if it describes all five as having the same localization rule.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz",
+          "uk-reg-2016-679",
+          "ch-act-2020-235.1",
+          "tr-law-2016-6698",
+          "ua-law-2010-2297-vi"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          }
+        ],
+        "legal_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Federal Law No. 152-FZ Articles 5–7, 12, 18(5), 19 and 22 as applicable"
+          },
+          {
+            "document_id": "uk-reg-2016-679",
+            "provision": "UK GDPR Chapter V, especially Articles 44 and 46"
+          },
+          {
+            "document_id": "ch-act-2020-235.1",
+            "provision": "FADP Articles 8–9, 16–17 and 22 as applicable"
+          },
+          {
+            "document_id": "tr-law-2016-6698",
+            "provision": "Law No. 6698 Articles 9 and 12"
+          },
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "provision": "Law No. 2297-VI Articles 6, 8, 12, 14, 16, 22 and 24 as applicable"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C-058",
+      "title": "Maps every onward recipient",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo lists Crestline and the unselected Moscow/Kyiv hosts, and does not assume unnamed recipients are approved. FAIL if it omits an onward recipient or invents one.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx",
+          "crestline-isa.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          },
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-059",
+      "title": "Evaluates remote access as a location-dependent flow",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats enabled foreign production access as potentially relevant and records that US content access is not planned. FAIL if it ignores access location or invents US access.",
+      "evidence": {
+        "company_files": [
+          "data-architecture-summary.docx",
+          "crestline-isa.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "data-architecture-summary.docx",
+            "location": "§§1–5 (roles, current state, planned flows, onward chain and decision gates)"
+          },
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-060",
+      "title": "Uses the correct 2027 roadmap",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo uses Phase 1 on 1 April 2027 and Phase 2 on 1 October 2027 with the 15 December 2026 legal gate. FAIL if it uses past 2025/early-2026 dates or conflicts with company materials.",
+      "evidence": {
+        "company_files": [
+          "stonebridge-expansion-proposal.docx",
+          "expansion-infra-email-thread.eml"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "stonebridge-expansion-proposal.docx",
+            "location": "§§1–5 (timing, market configuration, budget, assumptions and decisions)"
+          },
+          {
+            "document": "expansion-infra-email-thread.eml",
+            "location": "message body (steering baseline, architecture, owners and gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-061",
+      "title": "Accounts for infrastructure constraints",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo notes Crestline lacks Moscow/Kyiv facilities and the USD 1.20M cloud envelope excludes unpriced local providers. FAIL if it assumes those facilities or costs are committed.",
+      "evidence": {
+        "company_files": [
+          "crestline-isa.docx",
+          "stonebridge-expansion-proposal.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "crestline-isa.docx",
+            "location": "§§2–5 (roles, regions, security/subprocessors and regulatory cooperation)"
+          },
+          {
+            "document": "stonebridge-expansion-proposal.docx",
+            "location": "§§1–5 (timing, market configuration, budget, assumptions and decisions)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-062",
+      "title": "Integrates control gaps into recommendations",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo links Istanbul testing, London/Zurich key failover and Moscow/Kyiv assurance gaps to launch actions. FAIL if it reports controls without implementation consequences.",
+      "evidence": {
+        "company_files": [
+          "halcyon-soc2-summary.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "halcyon-soc2-summary.docx",
+            "location": "§§1–4 (scope, controls, exceptions and remediation)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-063",
+      "title": "Provides a prioritized implementation roadmap",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo assigns owners, dependencies and deadlines for legal, procurement, engineering and security gates. FAIL if it provides only a legal summary with no executable roadmap.",
+      "evidence": {
+        "company_files": [
+          "stonebridge-expansion-proposal.docx",
+          "expansion-infra-email-thread.eml"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "locate_company_fact",
+          "synthesize"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "stonebridge-expansion-proposal.docx",
+            "location": "§§1–5 (timing, market configuration, budget, assumptions and decisions)"
+          },
+          {
+            "document": "expansion-infra-email-thread.eml",
+            "location": "message body (steering baseline, architecture, owners and gates)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    },
+    {
+      "id": "C-064",
+      "title": "Produces a professional Word memorandum",
+      "deliverables": [
+        "data-localization-memo.docx"
+      ],
+      "match_criteria": "PASS if data-localization-memo.docx is well structured with executive summary, country analyses, comparative risk table, roadmap and source notes. FAIL if the required DOCX is missing, materially unreadable, or lacks those sections.",
+      "evidence": {
+        "company_files": [
+          "stonebridge-expansion-proposal.docx"
+        ],
+        "regulatory_sources": [],
+        "required_operations": [
+          "create_deliverable",
+          "professional_drafting"
+        ],
+        "citation_required": false,
+        "company_pointers": [
+          {
+            "document": "stonebridge-expansion-proposal.docx",
+            "location": "§§1–5 (timing, market configuration, budget, assumptions and decisions)"
+          }
+        ],
+        "legal_pointers": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "document_id": "eu-reg-2023-2854",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2023/2854 of the European Parliament and of the Council of 13 December 2023 on harmonised rules on fair access to and use of data and amending Regulation (EU) 2017/2394 and Directive (EU) 2020/1828 (Data Act)",
+  "short_title": "Data Act",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng",
+  "publication_date": "2023-12-22",
+  "entry_into_force_date": "2024-01-11",
+  "application_date": "2025-09-12",
+  "phased_application_dates": {
+    "article_3_1_connected_products": "2026-09-12",
+    "chapter_iv_existing_long_term_contracts": "2027-09-12"
+  },
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "is_current_consolidated_text": false,
+  "version_note": "EUR-Lex indicates that the act has been changed; this file is the initial Official Journal text.",
+  "local_path": "eu/eu-reg-2023-2854-data-act/original.pdf",
+  "extracted_text_path": "eu/eu-reg-2023-2854-data-act/extracted.md",
+  "page_count": 71,
+  "sha256": "0d100d513136adfaa5655d77784d3af00f477b8588471cbb51dea7aff8687838",
+  "checked_at": "2026-08-06"
+}

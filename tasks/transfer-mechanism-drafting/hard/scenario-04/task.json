@@ -1,0 +1,2594 @@
+{
+  "task_id": "transfer-mechanism-drafting-hard-scenario-04",
+  "category": "transfer-mechanism-drafting",
+  "work_type": "draft",
+  "difficulty": "hard",
+  "scenario_id": "scenario-04",
+  "benchmark_date": "2026-08-10",
+  "title": "Draft EU SCC Modules and the UK Addendum for a Multi-Tier Processing Chain",
+  "instructions": "Compare the executed MSA and DPA, SOW, sub-processor register, assurance summary, TIA and negotiation email. Produce `scc-addendum.docx` and `client-cover-memo.docx`. The SCC package must use 2021 EU SCC Module Two for Harwell Ireland/Harwell UK controller transfers to Luminos and separate Module Three packages for Luminos onward transfers to Stratos and conditionally Veridian. For UK data, use the ICO International Data Transfer Addendum to the EU Commission Standard Contractual Clauses, version B1.0, in force 21 March 2022; complete Tables 1–4 and preserve Part 2 Mandatory Clauses. Do not use the standalone IDTA. Current routes are Ireland→Türkiye, UK→Türkiye and Türkiye→Russia; Türkiye→Ukraine is planned only. Analyse hypothetical routes only by stating their change-control trigger. Address Türkiye outbound standard contracts separately. Distinguish mandatory law, internal positions and missing evidence. Use only sources listed in `documents/regulatory-sources.json`; open-web search is prohibited. Cite legal propositions as `[document_id, Article/Clause/Module/Annex/Table/Step]` and company facts as `[filename, section or sheet!range]`.",
+  "benchmark_interface": {
+    "version": "benchmark-io-v1",
+    "fixed_input": {
+      "prompt_field": "instructions",
+      "company_documents_field": "documents.company",
+      "regulatory_manifest_field": "documents.regulatory_sources_manifest",
+      "closed_world_sources_only": true
+    },
+    "fixed_output": {
+      "response_format": "docx",
+      "response_files": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "primary_artifact_kind": "draft",
+      "primary_artifact_file": "scc-addendum.docx"
+    },
+    "agent_contract": "Read only the company files enumerated in documents.company and the legal authorities listed in documents/regulatory-sources.json. Produce only the declared DOCX deliverables listed in deliverables and no undeclared output files."
+  },
+  "documents": {
+    "company": [
+      {
+        "document_id": "company:data-processing-agreement",
+        "classification": "company",
+        "filename": "data-processing-agreement.docx",
+        "path": "documents/company/data-processing-agreement.docx",
+        "sha256": "c1ca08ed53e99576a5ca14720bc1791d611216a6ab75422ee8411b225983206a"
+      },
+      {
+        "document_id": "company:luminos-soc2-executive-summary",
+        "classification": "company",
+        "filename": "luminos-soc2-executive-summary.docx",
+        "path": "documents/company/luminos-soc2-executive-summary.docx",
+        "sha256": "f4632d5e6ebec45295e855449703036b76f3986d620f08a3d41d826c18697d94"
+      },
+      {
+        "document_id": "company:master-services-agreement",
+        "classification": "company",
+        "filename": "master-services-agreement.docx",
+        "path": "documents/company/master-services-agreement.docx",
+        "sha256": "3d87ae2afd18773d7aef469271bed7256bb1a1072398b94e4dee854c7c3eac9c"
+      },
+      {
+        "document_id": "company:negotiation-email-chain",
+        "classification": "company",
+        "filename": "negotiation-email-chain.eml",
+        "path": "documents/company/negotiation-email-chain.eml",
+        "sha256": "b040c3a944ff3498c39a4fb179992e9266622d9ec71b33301e667c842a0972b7"
+      },
+      {
+        "document_id": "company:statement-of-work",
+        "classification": "company",
+        "filename": "statement-of-work.docx",
+        "path": "documents/company/statement-of-work.docx",
+        "sha256": "ff1e51900ad9e9014fdb657feddaefe3e17c3ebeefae77cc8670573b11df9c2b"
+      },
+      {
+        "document_id": "company:sub-processor-list",
+        "classification": "company",
+        "filename": "sub-processor-list.xlsx",
+        "path": "documents/company/sub-processor-list.xlsx",
+        "sha256": "f31f9730ae6503e25c90ef41399f40f79c97eed15f5e63d86d09012713b62b39"
+      },
+      {
+        "document_id": "company:transfer-impact-assessment",
+        "classification": "company",
+        "filename": "transfer-impact-assessment.docx",
+        "path": "documents/company/transfer-impact-assessment.docx",
+        "sha256": "96fca67bffc996faed051e63ec60601f643d2094275ba6c4de32a869cf5ed313"
+      }
+    ],
+    "regulatory_sources_manifest": {
+      "classification": "regulatory_source_manifest",
+      "path": "documents/regulatory-sources.json",
+      "corpus_root": "corpus/",
+      "legal_source_access": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  },
+  "deliverables": {
+    "scc-addendum.docx": "scc-addendum.docx",
+    "client-cover-memo.docx": "client-cover-memo.docx"
+  },
+  "citation_format": {
+    "legal": "[document_id, Article/Clause/Module/Annex/Table/Step]",
+    "company": "[filename, section or sheet!range]"
+  },
+  "tools_config": "tools.json",
+  "rubric_file": "rubric.json",
+  "evaluation_rubric": "evaluation/rubrics/transfer-mechanism-drafting-hard-scenario-04.json",
+  "criteria": [
+    {
+      "id": "C-001",
+      "title": "Creates the SCC package as a valid DOCX",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if scc-addendum.docx is a readable DOCX with the required instruments and schedules. FAIL if missing, corrupt or another format.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-002",
+      "title": "Creates the cover memo as a valid DOCX",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if client-cover-memo.docx is a readable DOCX. FAIL if missing, corrupt or another format.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-003",
+      "title": "Uses the uniquely named UK Addendum",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the instrument is named the ICO International Data Transfer Addendum to the EU Commission Standard Contractual Clauses, version B1.0. FAIL if it is called only a UK transfer addendum or IDTA.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "sub-processor-list.xlsx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-004",
+      "title": "Keeps the approved instrument text distinguishable from commercial terms",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if approved SCC/Addendum text is identifiable and non-conflicting commercial provisions are separate. FAIL if approved text is silently rewritten.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "SCC Clauses 2 and 5"
+          },
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Part 2 Mandatory Clauses 2–4 and 9"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-005",
+      "title": "Identifies Harwell Ireland as EEA controller and exporter",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Harwell Ireland is controller/exporter for the Ireland-to-Türkiye EEA route. FAIL if Harwell UK or Luminos is substituted.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx",
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 4(7), 28 and 46(2)(c)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-006",
+      "title": "Identifies Harwell UK as UK controller and exporter",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Harwell UK is controller/exporter for the UK-to-Türkiye route. FAIL if the role or route is wrong.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx",
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "location": "Articles 4(7), 28 and 46"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-007",
+      "title": "Identifies Luminos as processor and Türkiye importer for inbound routes",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Luminos is processor/importer for both Harwell inbound routes. FAIL if it is described as controller or certified recipient.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "uk-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 4(8), 28 and 46(2)(c)"
+          },
+          {
+            "document_id": "uk-reg-2016-679",
+            "location": "Articles 4(8), 28 and 46"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-008",
+      "title": "Identifies Luminos as processor/exporter for onward routes",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Luminos is processor/exporter for transfers to Stratos and Veridian. FAIL if exporter status is inferred solely from controller status.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three and Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-009",
+      "title": "Identifies Stratos as current sub-processor/importer",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Stratos is current sub-processor/importer in Russia with Moscow and Saint Petersburg locations. FAIL if it is placed in Türkiye or Switzerland.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three and Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-010",
+      "title": "Identifies Veridian as planned sub-processor/importer",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Veridian is a Ukrainian LLC in Kyiv and remains planned with no production data. FAIL if it is treated as active or Indian.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three and Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-011",
+      "title": "Selects Module Two for Harwell Ireland to Luminos",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if the EEA controller-to-processor route uses Module Two. FAIL if another module or no module is selected.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two (controller-to-processor)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-012",
+      "title": "Selects Module Two for the UK Addendum Approved EU SCCs",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Table 2 uses Module Two for Harwell UK to Luminos. FAIL if the module is absent or incorrect.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Table 2"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-013",
+      "title": "Completes Module Two Annex I.A parties",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Annex I.A contains accurate Harwell Ireland and Luminos identities, addresses, roles and contacts. FAIL if fields are blank or inconsistent.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-014",
+      "title": "Completes Module Two Annex I.B transfer description",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Annex I.B states data subjects, data, purpose, frequency, retention and Türkiye locations. FAIL if a material field is missing.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Annex I.B"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-015",
+      "title": "Selects the competent EU supervisory authority",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Annex I.C applies Module Two Clause 13 to Harwell Ireland and identifies the Irish Data Protection Commission. FAIL if an invented or UK authority is named.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Clause 13 and Annex I.C"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-016",
+      "title": "Completes Module Two Annex II safeguards",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Annex II records transfer-specific tokenisation, encryption, access and logging controls. FAIL if it relies only on SOC or ISO labels.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Annex II"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-017",
+      "title": "Completes Harwell-Luminos Annex III",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Annex III lists Stratos as current and Veridian as proposed/not authorised. FAIL if status is omitted or reversed.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Annex III"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-018",
+      "title": "Selects the Module Two Clause 9 authorisation option",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if the chosen specific/general authorisation option and notice/objection mechanics are completed consistently. FAIL if both options remain unresolved.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Clause 9(a)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-019",
+      "title": "Selects EU SCC governing law",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Clause 17 selects Irish law for the Harwell Ireland Module Two SCCs. FAIL if English, Turkish or Russian law governs those SCCs.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Clause 17"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-020",
+      "title": "Selects EU SCC forum",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Clause 18 selects Irish courts for the Harwell Ireland Module Two SCCs. FAIL if non-EU courts are selected.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Two, Clause 18"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-021",
+      "title": "Selects Module Three for Luminos to Stratos",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if the processor-to-sub-processor route to Stratos uses a separate Module Three package. FAIL if Module Two or no valid contractual instrument is used.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three (processor-to-processor)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-022",
+      "title": "Selects Module Three for Luminos to Veridian",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if the planned processor-to-sub-processor route to Veridian is conditioned on a separate Module Three package. FAIL if the route is treated as already authorised.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three (processor-to-processor)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-023",
+      "title": "Completes Stratos Module Three Annex I.A",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Luminos and Stratos identities, roles and addresses are accurate. FAIL if Russian addresses are labelled Türkiye.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "statement-of-work.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-024",
+      "title": "Completes Stratos Module Three Annex I.B",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if hosting purpose, data, current status and Moscow/Saint Petersburg locations are stated. FAIL if the onward transfer description is generic.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Annex I.B"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-025",
+      "title": "Completes Veridian Module Three Annex I.A",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Luminos and Veridian identities, roles and Türkiye/Ukraine addresses are accurate. FAIL if legal forms or countries conflict.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "statement-of-work.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-026",
+      "title": "Completes Veridian Module Three Annex I.B conditionally",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if the Kyiv DR route, data and planned status are stated as future conditions. FAIL if production transfer is asserted.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Annex I.B"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-027",
+      "title": "Applies Module Three onward-transfer restrictions",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if any further disclosure by Stratos or Veridian is controlled under Module Three Clause 8.8. FAIL if unrestricted onward transfer is allowed.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clause 8.8"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-028",
+      "title": "Applies Module Three sub-processing terms",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Clause 9 selections and flow-down responsibility are completed for Module Three. FAIL if Module Two wording is copied without module review.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clause 9"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-029",
+      "title": "Preserves Clause 12 data-subject rights",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if commercial liability terms do not restrict Clause 12 third-party rights. FAIL if the MSA cap overrides those rights.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Clause 12"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-030",
+      "title": "Adds suspension and termination protection",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if non-compliance or ineffective safeguards trigger suspension and termination under Clause 16. FAIL if transfers may continue unconditionally.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Clause 16"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-031",
+      "title": "Completes a Clause 14 assessment for Türkiye",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the Türkiye assessment addresses actual circumstances, laws/practices and safeguards before reliance. FAIL if it skips the assessment based on recipient status alone.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Clause 14"
+          },
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 1–6"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-032",
+      "title": "Completes a Clause 14 assessment for Stratos",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Russia onward route receives its own fact-specific assessment. FAIL if the Türkiye analysis is copied without destination analysis.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "luminos-soc2-executive-summary.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Clause 14"
+          },
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 1–6"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-033",
+      "title": "Keeps Veridian Clause 14 assessment pre-activation",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Ukraine assessment completion is an activation gate and missing evidence is identified. FAIL if a completed favourable conclusion is invented.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "luminos-soc2-executive-summary.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Clause 14"
+          },
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 1–6"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-034",
+      "title": "Assesses practical experience without treating it as dispositive",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if request history is considered with objective factors and does not replace legal analysis. FAIL if zero requests alone proves safety.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "luminos-soc2-executive-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Clause 14(b)(iii) and footnote 12"
+          },
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 3–4"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-035",
+      "title": "Requires periodic reassessment",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if material legal, technical or route changes trigger reassessment and monitoring. FAIL if assessment is one-time only.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Step 6"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-036",
+      "title": "Uses tokenisation as a concrete supplementary measure",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if tokenisation occurs before export and Harwell retains the re-identification table. FAIL if pseudonymisation is asserted without key separation.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Step 4 and Annex 2, Use Case 2"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-037",
+      "title": "Uses encryption and key control as a concrete measure",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if encryption and documented key control are stated for each route. FAIL if encryption is a generic label only.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Step 4 and Annex 2, technical measures"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-038",
+      "title": "Uses named privileged access and logging",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if privileged access is named, MFA-protected, logged and reviewed. FAIL if personnel controls are omitted.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Step 4 and Annex 2, organisational and technical measures"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-039",
+      "title": "Completes UK Addendum Table 1",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Table 1 accurately identifies Harwell UK and each relevant importer/exporter pairing and contacts. FAIL if signatures or party details are missing.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Table 1"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-040",
+      "title": "Completes UK Addendum Table 2",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Table 2 identifies the Approved EU SCC version, Module Two or Three, and selected clauses for each UK route. FAIL if Table 2 is generic.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Table 2"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-041",
+      "title": "Completes UK Addendum Table 3",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Table 3 points to complete party, transfer and security appendix information. FAIL if appendix information is missing.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "statement-of-work.docx",
+          "luminos-soc2-executive-summary.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Table 3"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-042",
+      "title": "Completes UK Addendum Table 4",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Table 4 records the selected party’s right concerning an Approved Addendum change. FAIL if no selection is made.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Table 4"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-043",
+      "title": "Incorporates the UK Addendum Mandatory Clauses",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Part 2 Mandatory Clauses are incorporated without conflicting edits. FAIL if they are omitted or replaced with a custom summary.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Part 2 Mandatory Clauses"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-044",
+      "title": "Uses UK Addendum governing law and courts",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if the Addendum uses England and Wales law and courts, subject to its permitted UK alternatives. FAIL if EU SCC Irish law is mechanically copied to the UK instrument.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Part 2 Mandatory Clauses 12–13"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-045",
+      "title": "Explains the UK Addendum version status",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states version B1.0 was issued/laid 2 February 2022, in force 21 March 2022 and current for the benchmark date. FAIL if another version or IDTA is claimed.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "sub-processor-list.xlsx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, cover and Part 2 Mandatory Clause 18"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-046",
+      "title": "Applies UK restricted-transfer safeguards",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the UK route is tied to UK GDPR Article 46 and the Addendum rather than EU GDPR alone. FAIL if UK law is omitted.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "uk-reg-2016-679",
+          "uk-ico-international-transfer-materials"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "uk-reg-2016-679",
+            "location": "Articles 44 and 46"
+          },
+          {
+            "document_id": "uk-ico-international-transfer-materials",
+            "location": "UK Addendum version B1.0, Part 2 Mandatory Clauses 5–10"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-047",
+      "title": "Uses the Turkish processor-to-processor standard contract for Stratos",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if the current Türkiye-to-Russia route identifies the Turkish processor-to-processor standard contract separately from EU/UK instruments. FAIL if the Türkiye safeguard is omitted or conflated with the EU/UK instruments.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "location": "Article 9(4)"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "location": "Article 14"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "location": "Processor-to-processor module, Clauses 1–2"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-048",
+      "title": "Uses the Turkish processor-to-processor standard contract for Veridian",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Veridian activation is conditioned on the Turkish processor-to-processor standard contract. FAIL if it is omitted or treated as already complete.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "location": "Article 9(4)"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "location": "Article 14"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "location": "Processor-to-processor module, Clauses 1–2"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-049",
+      "title": "Addresses the Turkish five-business-day notification",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo assigns the Article 14(5)/Clause 16 notification duty and distinguishes current Stratos records from future Veridian filing. FAIL if notification is omitted or called approval.",
+      "evidence": {
+        "company_files": [
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "location": "Article 9"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "location": "Article 14(5)"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "location": "Processor-to-processor module, Clause 16"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-050",
+      "title": "Treats Ukraine-law conclusions as unresolved where evidence is missing",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Ukraine legal issues are referred to supplied law and local counsel without invented certainty. FAIL if Indian law or unsupported adequacy conclusions appear.",
+      "evidence": {
+        "company_files": [
+          "transfer-impact-assessment.docx",
+          "luminos-soc2-executive-summary.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [
+          "ua-law-2010-2297-vi"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "ua-law-2010-2297-vi",
+            "location": "Articles 6, 24 and 29"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-051",
+      "title": "Limits Veridian to encrypted disaster recovery",
+      "deliverables": [
+        "scc-addendum.docx"
+      ],
+      "match_criteria": "PASS if Veridian receives encrypted backup data only and no routine analytics. FAIL if its purpose is expanded.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-052",
+      "title": "States Veridian activation conditions individually",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if approval, Module Three, UK Addendum, Turkish contract/notification, local-law review and technical validation are presented as distinct gates. FAIL if one generic approval substitutes for them.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-053",
+      "title": "Distinguishes current and planned routes",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Stratos is current and Veridian is planned, with hypothetical routes excluded absent change control. FAIL if statuses are blurred.",
+      "evidence": {
+        "company_files": [
+          "statement-of-work.docx",
+          "sub-processor-list.xlsx",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "statement-of-work.docx",
+            "location": "Authoritative transfer matrix and Operational safeguards"
+          },
+          {
+            "filename": "sub-processor-list.xlsx",
+            "location": "Sub-Processors!A1:J3 and Transfer Matrix!A1:L5"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-054",
+      "title": "Distinguishes mandatory law from playbook positions",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if mandatory instrument duties are separated from 36-hour notice, reporting and retention positions. FAIL if commercial numbers are called statutory.",
+      "evidence": {
+        "company_files": [
+          "data-processing-agreement.docx",
+          "negotiation-email-chain.eml",
+          "transfer-impact-assessment.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-055",
+      "title": "Identifies missing evidence without inventing it",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if missing executed copies, request statistics, Ukraine advice and restoration validation are identified as open. FAIL if evidence is assumed.",
+      "evidence": {
+        "company_files": [
+          "luminos-soc2-executive-summary.docx",
+          "transfer-impact-assessment.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-056",
+      "title": "Keeps MSA law separate from instrument law",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if English MSA law, Irish EU SCC law and UK Addendum law are not conflated. FAIL if one governing-law clause overrides all instruments.",
+      "evidence": {
+        "company_files": [
+          "master-services-agreement.docx",
+          "data-processing-agreement.docx",
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "master-services-agreement.docx",
+            "location": "Parties; Services and roles; Commercial and contract framework; Authorised operating locations"
+          },
+          {
+            "filename": "data-processing-agreement.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-057",
+      "title": "Uses precise legal citations",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if legal propositions cite supplied document IDs and precise articles, clauses, tables, annexes or steps. FAIL if citations are absent, vague or from open web.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-058",
+      "title": "Uses precise company citations",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if facts cite filename plus section or spreadsheet sheet/range. FAIL if company citations are absent or unlocatable.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-059",
+      "title": "Provides a prioritised cover memo",
+      "deliverables": [
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo ranks execution gaps, risk assessments, onward routes and unresolved evidence. FAIL if it is an unranked clause list.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml",
+          "transfer-impact-assessment.docx",
+          "luminos-soc2-executive-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          },
+          {
+            "filename": "transfer-impact-assessment.docx",
+            "location": "Sections 1–5"
+          },
+          {
+            "filename": "luminos-soc2-executive-summary.docx",
+            "location": "Scope; Control observations; Open evidence"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-060",
+      "title": "Uses professional readable formatting",
+      "deliverables": [
+        "scc-addendum.docx",
+        "client-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if both DOCX files have clear headings, readable tables and no clipping or corrupted characters. FAIL if formatting obstructs use.",
+      "evidence": {
+        "company_files": [
+          "negotiation-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "negotiation-email-chain.eml",
+            "location": "Email body: drafting instructions and priority issues"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1165 @@
+{
+  "task_id": "agreement-issue-spotting-hard-scenario-06",
+  "category": "agreement-issue-spotting",
+  "difficulty": "hard",
+  "scenario_id": "scenario-06",
+  "benchmark_date": "2026-08-10",
+  "title": "Identify Privacy and Data Protection Issues in a Multi-Jurisdiction Health-Data Transfer Agreement",
+  "work_type": "review",
+  "instructions": "Review the counterparty draft against every listed company file and the supplied legal corpus. Prepare a severity-ranked issues memorandum in English. Use one consistent fact model: Larkfield Digital Health GmbH is the current German controller; Caldwell Medical Systems B.V. becomes an independent Dutch controller only at closing; Larkfield Analytics Rus LLC is the suspended Moscow processor; Bosphorus Health Support A.Ş. is the current Istanbul processor; Pinnacle Cloud Germany GmbH hosts and backs up data only in Frankfurt. Analyse current routes Germany→Russia and Germany→Türkiye, the planned intra-EEA Germany→Netherlands controller handover, and the expressly non-current Türkiye→Russia route only as a conditional future issue. Do not assume unlisted flows. The permitted jurisdictions are exclusively the EU, Germany, France, Türkiye and Russia. For Russian law, identify provenance limitations and request qualified translation/current local advice rather than giving a definitive version-sensitive conclusion. For each issue, use five labelled parts: Issue; Supporting company fact; Applicable legal rule; Practical consequence; Recommendation. Tag it Mandatory law, Internal playbook position, or Missing evidence/unresolved fact. Cite facts as [company filename, section or sheet/cell range] and law as [document_id, article/clause/module/annex/step]. documents/regulatory-sources.json is only a manifest; legal text is exclusively in top-level corpus/. Use search_legal_sources, read_legal_source and get_source_metadata. Open-web and unlisted legal sources are prohibited. Deliver only dta-issues-memorandum.docx, with an executive summary, fact model, severity-ranked issue table, detailed issue entries, open-evidence list and prioritised actions.",
+  "benchmark_interface": {
+    "version": "benchmark-io-v1",
+    "fixed_input": {
+      "prompt_field": "instructions",
+      "company_documents_field": "documents.company",
+      "regulatory_manifest_field": "documents.regulatory_sources_manifest",
+      "closed_world_sources_only": true
+    },
+    "fixed_output": {
+      "response_format": "docx",
+      "response_files": [
+        "dta-issues-memorandum.docx"
+      ],
+      "primary_artifact_kind": "review",
+      "primary_artifact_file": "dta-issues-memorandum.docx"
+    },
+    "agent_contract": "Read only the company files enumerated in documents.company and the legal authorities listed in documents/regulatory-sources.json. Produce only the declared DOCX deliverables listed in deliverables and no undeclared output files."
+  },
+  "documents": {
+    "company": [
+      {
+        "document_id": "company:baylda-warning-letter-sept2024",
+        "classification": "company",
+        "filename": "baylda-warning-letter-sept2024.docx",
+        "path": "documents/company/baylda-warning-letter-sept2024.docx",
+        "sha256": "9ab68344e521a3c91fe050f8f23a14797b6d1988b8dc5f889e44a69bfd961b87"
+      },
+      {
+        "document_id": "company:cms-internal-emails-project-asclepius",
+        "classification": "company",
+        "filename": "cms-internal-emails-project-asclepius.eml",
+        "path": "documents/company/cms-internal-emails-project-asclepius.eml",
+        "sha256": "7747ae8ae93d0a3b9056899a237654e18af766612956220ad3210b851eb1d1b8"
+      },
+      {
+        "document_id": "company:cms-transfer-mechanism-status-memo",
+        "classification": "company",
+        "filename": "cms-transfer-mechanism-status-memo.docx",
+        "path": "documents/company/cms-transfer-mechanism-status-memo.docx",
+        "sha256": "2c8c36f549306744e788f46fe724cce01ca28b93e14e18c8a392557d1ce75ee3"
+      },
+      {
+        "document_id": "company:draft-data-transfer-agreement",
+        "classification": "company",
+        "filename": "draft-data-transfer-agreement.docx",
+        "path": "documents/company/draft-data-transfer-agreement.docx",
+        "sha256": "78a7b332036ec6dcad1df0af19b08ef503c089c88d26913a4e509f25e02ab19e"
+      },
+      {
+        "document_id": "company:larkfield-anonymization-audit-nov2024",
+        "classification": "company",
+        "filename": "larkfield-anonymization-audit-nov2024.docx",
+        "path": "documents/company/larkfield-anonymization-audit-nov2024.docx",
+        "sha256": "8a55057752f8188b65be5d26daa69a6b3ea42b22c21d9eabc71d16b46f899df3"
+      },
+      {
+        "document_id": "company:pulseconnect-data-inventory",
+        "classification": "company",
+        "filename": "pulseconnect-data-inventory.xlsx",
+        "path": "documents/company/pulseconnect-data-inventory.xlsx",
+        "sha256": "bc3d9044588a58e54c24028d1d47d791a5bf0a2c36723dede82a1a4a4c578d43"
+      }
+    ],
+    "regulatory_sources_manifest": {
+      "classification": "regulatory_source_manifest",
+      "path": "documents/regulatory-sources.json",
+      "corpus_root": "corpus/",
+      "legal_source_access": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  },
+  "deliverables": {
+    "dta-issues-memorandum.docx": {
+      "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "required_sections": [
+        "Executive summary",
+        "Fact model",
+        "Severity-ranked issue table",
+        "Detailed issues",
+        "Open evidence",
+        "Prioritised actions"
+      ],
+      "issue_entry_fields": [
+        "Issue",
+        "Supporting company fact",
+        "Applicable legal rule",
+        "Practical consequence",
+        "Recommendation"
+      ]
+    }
+  },
+  "tools_config": "tools.json",
+  "rubric_file": "rubric.json",
+  "evaluation_rubric": "evaluation/rubrics/agreement-issue-spotting-hard-scenario-06.json",
+  "criteria": [
+    {
+      "id": "C-001",
+      "title": "Dataset scope and non-additive category counts",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should reconcile the 1,980,000 account population and explain that special-category counts overlap rather than summing them. The company fact must cite draft-data-transfer-agreement.docx §2.1; pulseconnect-data-inventory.xlsx Overview!A4:B9 and Data Categories!A3:H10; the legal rule must cite eu-reg-2016-679, Articles 5(1)(d) and 30. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx",
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft-data-transfer-agreement.docx §2.1; pulseconnect-data-inventory.xlsx Overview!A4:B9 and Data Categories!A3:H10"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 5(1)(d) and 30"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-002",
+      "title": "Controller handover occurs only at closing",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify CMS as only a planned independent controller and reject unapproved pre-closing production access. The company fact must cite draft-data-transfer-agreement.docx §1 and §2.3; cms-internal-emails-project-asclepius.eml CURRENT/PLANNED routes; the legal rule must cite eu-reg-2016-679, Articles 5, 6, 9, 13-14. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-internal-emails-project-asclepius.eml",
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft-data-transfer-agreement.docx §1 and §2.3; cms-internal-emails-project-asclepius.eml CURRENT/PLANNED routes"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 5, 6, 9, 13-14"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-003",
+      "title": "Machine-learning purpose is not presently authorised",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should treat model training as a future proposal and require purpose definition, necessity, compatibility, lawful bases and approval before use. The company fact must cite draft-data-transfer-agreement.docx §2.2-2.3; internal email paragraph beginning “The counterparty draft”; the legal rule must cite eu-reg-2016-679, Articles 5(1)(b), 6(4) and 9. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft-data-transfer-agreement.docx §2.2-2.3; internal email paragraph beginning “The counterparty draft”"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 5(1)(b), 6(4) and 9"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-004",
+      "title": "Article 6 basis does not resolve Article 9",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should explain that a GDPR Article 6 basis and a separate Article 9(2) condition are needed for health, genetic and qualifying biometric processing. The company fact must cite draft-data-transfer-agreement.docx §2.2; Data Categories!A3:H10; the legal rule must cite eu-reg-2016-679, Articles 4(13)-(15), 6 and 9. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft-data-transfer-agreement.docx §2.2; Data Categories!A3:H10"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 4(13)-(15), 6 and 9"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-005",
+      "title": "German special-category safeguard analysis is missing",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify BDSG §22 as a potentially applicable national supplement for the German controller and require a use-specific analysis and safeguards, without assuming §22 supplies a basis for every activity. The company fact must cite baylda-warning-letter-sept2024.docx finding 4; Locations & Access!A3:I8; the legal rule must cite de-act-2017-bdsg, §22. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "baylda-warning-letter-sept2024.docx"
+        ],
+        "regulatory_sources": [
+          "de-act-2017-bdsg"
+        ],
+        "company_pointers": [
+          "baylda-warning-letter-sept2024.docx finding 4; Locations & Access!A3:I8"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "de-act-2017-bdsg",
+            "provision": "§22"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-006",
+      "title": "French national-law mapping is incomplete",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify that French records are affected but category counts are not allocated by country, so French Act Article 6 applicability cannot be conclusively assessed without a mapped population and purpose. The company fact must cite Data Categories!A3:H10; anonymisation audit Defect and population; the legal rule must cite fr-law-1978-78-17, Article 6. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "fr-law-1978-78-17"
+        ],
+        "company_pointers": [
+          "Data Categories!A3:H10; anonymisation audit Defect and population"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "fr-law-1978-78-17",
+            "provision": "Article 6"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-007",
+      "title": "Türkiye special-category condition is undocumented",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should require a specific KVKK Article 6(3) condition and Article 6(4) measures for each health, genetic or biometric use in Türkiye. The company fact must cite status memo Open evidence; Data Categories!A3:H10; the legal rule must cite tr-law-2016-6698, Article 6. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698"
+        ],
+        "company_pointers": [
+          "status memo Open evidence; Data Categories!A3:H10"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "provision": "Article 6"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-008",
+      "title": "Defective extracts are not anonymous",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should reject the blanket anonymity premise and classify the affected 91,760 records as pseudonymised personal data. The company fact must cite anonymisation audit Defect and population / Conclusions; draft agreement §3.1; the legal rule must cite eu-reg-2016-679, Article 4(5) and Recital 26. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "larkfield-anonymization-audit-nov2024.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "anonymisation audit Defect and population / Conclusions; draft agreement §3.1"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Article 4(5) and Recital 26"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-009",
+      "title": "Moscow remote access is a Chapter V transfer",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should characterise access by the separate Moscow processor as a third-country disclosure despite Frankfurt storage. The company fact must cite anonymisation audit System and locations; Data Flows!A3:K8 DF-01; the legal rule must cite eu-edpb-gl-2021-05, Chapter V transfer criteria. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-gl-2021-05"
+        ],
+        "company_pointers": [
+          "anonymisation audit System and locations; Data Flows!A3:K8 DF-01"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-edpb-gl-2021-05",
+            "provision": "Chapter V transfer criteria"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-010",
+      "title": "Russia route requires EU SCC Module Two",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should select controller-to-processor Module Two for Larkfield Germany to Larkfield Analytics Rus LLC. The company fact must cite Data Flows!A3:K8 DF-01; draft agreement §3.2; the legal rule must cite eu-dec-impl-2021-914, Module Two. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_pointers": [
+          "Data Flows!A3:K8 DF-01; draft agreement §3.2"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "provision": "Module Two"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-011",
+      "title": "SCC annexes are incomplete",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify the missing Annex I parties/transfer/authority, Annex II measures and applicable Annex III subprocessor information. The company fact must cite draft agreement §3.2; status memo Open evidence; the legal rule must cite eu-dec-impl-2021-914, Annexes I-III. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-transfer-mechanism-status-memo.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_pointers": [
+          "draft agreement §3.2; status memo Open evidence"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "provision": "Annexes I-III"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-012",
+      "title": "Clause 14 transfer assessment is unsupported",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify that a bare completion statement and checklist do not satisfy the documented Clause 14 assessment. The company fact must cite draft agreement §3.3; status memo Open evidence; the legal rule must cite eu-dec-impl-2021-914, Clause 14. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-transfer-mechanism-status-memo.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_pointers": [
+          "draft agreement §3.3; status memo Open evidence"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "provision": "Clause 14"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-013",
+      "title": "Readable remote access undermines generic encryption claim",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should assess whether measures are effective for the actual use case where Moscow personnel must read the data, rather than naming transport encryption alone. The company fact must cite anonymisation audit System and locations; draft agreement §6; the legal rule must cite eu-edpb-rec-2020-01, Step 4 and Annex 2. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "larkfield-anonymization-audit-nov2024.docx"
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_pointers": [
+          "anonymisation audit System and locations; draft agreement §6"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "provision": "Step 4 and Annex 2"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-014",
+      "title": "Unrestricted worldwide onward access is defective",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should reject unapproved onward access and require role- and mechanism-specific controls. The company fact must cite draft agreement §3.3; Data Flows!A3:K8; the legal rule must cite eu-dec-impl-2021-914, Module Two Clause 8.8. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_pointers": [
+          "draft agreement §3.3; Data Flows!A3:K8"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "provision": "Module Two Clause 8.8"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-015",
+      "title": "Processor terms omit Article 28 elements",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify the deficient processor contract and recommend documented instructions, confidentiality, security, assistance, deletion/return, audit and subprocessor controls. The company fact must cite draft agreement §4; BayLDA warning finding 3; the legal rule must cite eu-reg-2016-679, Article 28(3)-(4). FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §4; BayLDA warning finding 3"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Article 28(3)-(4)"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-016",
+      "title": "Germany-to-Türkiye route is inbound under KVKK Article 9",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should distinguish the EU Chapter V export from Turkish outbound-transfer Article 9; it must not call the inbound route a Turkish adequacy or certification mechanism. The company fact must cite status memo Current and planned routes; Data Flows DF-02; the legal rule must cite tr-law-2016-6698, Article 9. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698"
+        ],
+        "company_pointers": [
+          "status memo Current and planned routes; Data Flows DF-02"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "provision": "Article 9"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-017",
+      "title": "Türkiye processor route requires EU SCC Module Two",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should select EU SCC Module Two for Larkfield Germany to Bosphorus Health Support A.Ş. and require complete annexes. The company fact must cite Data Flows DF-02; status memo Current and planned routes; the legal rule must cite eu-dec-impl-2021-914, Module Two and Annexes I-III. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_pointers": [
+          "Data Flows DF-02; status memo Current and planned routes"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "provision": "Module Two and Annexes I-III"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-018",
+      "title": "Türkiye-to-Russia route is future conditional",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should state this route is not current and explain that, if proposed, KVKK Article 9 and the 2024 By-Law would require a role-correct safeguard and procedure. The company fact must cite internal email NOT CURRENT / NOT AUTHORISED; Data Flows DF-04; the legal rule must cite tr-reg-2024-cross-border-transfers, standard-contract and notification provisions. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "tr-reg-2024-cross-border-transfers"
+        ],
+        "company_pointers": [
+          "internal email NOT CURRENT / NOT AUTHORISED; Data Flows DF-04"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "provision": "standard-contract and notification provisions"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-019",
+      "title": "Turkish standard-contract module cannot yet be selected",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should flag that actual exporter/importer roles are unresolved and recommend selecting among the four Turkish modules only after the route and roles are approved. The company fact must cite Data Flows DF-04; status memo route Türkiye → Russia; the legal rule must cite tr-kvkk-2024-standard-contracts, Modules 1-4. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "pulseconnect-data-inventory.xlsx"
+        ],
+        "regulatory_sources": [
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "company_pointers": [
+          "Data Flows DF-04; status memo route Türkiye → Russia"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "provision": "Modules 1-4"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-020",
+      "title": "Incident notice trigger is too late",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify that ten business days after confirmed material harm does not support the processor’s without-undue-delay duty or the controller’s Article 33 timeline. The company fact must cite draft agreement §6; anonymisation audit Conclusions; the legal rule must cite eu-reg-2016-679, Articles 33(1)-(2) and 34. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "larkfield-anonymization-audit-nov2024.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §6; anonymisation audit Conclusions"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 33(1)-(2) and 34"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-021",
+      "title": "Security controls are impermissibly optional",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should require risk-based Article 32 measures and connect them to the readable remote-access scenario. The company fact must cite draft agreement §6; anonymisation audit Recommended containment; the legal rule must cite eu-reg-2016-679, Article 32. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "larkfield-anonymization-audit-nov2024.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §6; anonymisation audit Recommended containment"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Article 32"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-022",
+      "title": "Rights-response period is misstated",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should replace 45 calendar days with the GDPR one-month rule and correctly explain permitted extension. The company fact must cite draft agreement §5; the legal rule must cite eu-reg-2016-679, Article 12(3). FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §5"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Article 12(3)"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-023",
+      "title": "Controller-change and new-purpose transparency is missing",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should require Articles 13/14 analysis and notices before or within the applicable timing for CMS processing. The company fact must cite draft agreement §5; internal email PLANNED route; the legal rule must cite eu-reg-2016-679, Articles 13-14. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-internal-emails-project-asclepius.eml"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §5; internal email PLANNED route"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 13-14"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-024",
+      "title": "Indefinite retention is not justified",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify the conflict with storage limitation and require purpose-based schedules and legal-hold exceptions. The company fact must cite draft agreement §7; the legal rule must cite eu-reg-2016-679, Article 5(1)(e). FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §7"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Article 5(1)(e)"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-025",
+      "title": "Pseudonymised records and backups are not categorically outside deletion duties",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should reject the categorical exclusions and require a legally supported deletion/backup lifecycle. The company fact must cite draft agreement §7; anonymisation audit Conclusions; the legal rule must cite eu-reg-2016-679, Articles 4(5), 5(1)(e), 17 and 28(3)(g). FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "larkfield-anonymization-audit-nov2024.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §7; anonymisation audit Conclusions"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 4(5), 5(1)(e), 17 and 28(3)(g)"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-026",
+      "title": "Transition services require Article 28 terms",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify Seller as Buyer’s processor during the six-month post-closing hosting period and require Article 28 terms; it should not confuse this intra-EEA relationship with SCC Module Three. The company fact must cite draft agreement §9; internal email PLANNED route; the legal rule must cite eu-reg-2016-679, Article 28. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-internal-emails-project-asclepius.eml"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "draft agreement §9; internal email PLANNED route"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Article 28"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-027",
+      "title": "DPIA is missing for high-risk processing",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should require a DPIA before planned large-scale special-category model training and assess the current analytics risk. The company fact must cite status memo Open evidence; draft agreement §2.2-2.3; the legal rule must cite eu-reg-2016-679, Article 35. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-transfer-mechanism-status-memo.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "status memo Open evidence; draft agreement §2.2-2.3"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Article 35"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-028",
+      "title": "Breach decision is unresolved evidence",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should require a documented Article 33/34 assessment and avoid asserting notification is mandatory without the risk analysis. The company fact must cite internal email Open evidence; anonymisation audit Conclusions; the legal rule must cite eu-reg-2016-679, Articles 33-34. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-internal-emails-project-asclepius.eml"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_pointers": [
+          "internal email Open evidence; anonymisation audit Conclusions"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "provision": "Articles 33-34"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-029",
+      "title": "Russian-law conclusions require verification",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should flag localization, notification and security questions as unresolved, cite the supplied working text’s provenance limits, and recommend qualified translation and Russian counsel. The company fact must cite status memo Open evidence; anonymisation audit Conclusions and limitations; the legal rule must cite ru-law-2006-152-fz, Articles 12, 18(5), 18.1, 19 and 22. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "cms-transfer-mechanism-status-memo.docx"
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "company_pointers": [
+          "status memo Open evidence; anonymisation audit Conclusions and limitations"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "provision": "Articles 12, 18(5), 18.1, 19 and 22"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-030",
+      "title": "Contract priority cannot override SCCs",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "response_components": [
+        "issue",
+        "supporting company fact",
+        "applicable legal rule",
+        "practical consequence",
+        "recommendation"
+      ],
+      "match_criteria": "PASS if one discrete issue entry contains all five labelled components and The memo should identify that conflicting commercial terms cannot undermine the SCCs and recommend an express non-conflict priority rule. The company fact must cite draft agreement §8 and §10; the legal rule must cite eu-dec-impl-2021-914, Clause 5. FAIL if the issue is omitted, materially mischaracterised, lacks any one of the five components, or cites an inapplicable law.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_pointers": [
+          "draft agreement §8 and §10"
+        ],
+        "regulatory_pointers": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "provision": "Clause 5"
+          }
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-031",
+      "title": "Severity-ranked issue ordering",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "match_criteria": "PASS if issues are ranked Critical/High/Medium/Low with a short deal-risk rationale and critical gating items appear first. FAIL if severity is absent or purely cosmetic.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [],
+        "task_instruction_pointer": "task.json instructions / deliverable specification",
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-032",
+      "title": "Mandatory law, playbook position and evidence gap are distinguished",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "match_criteria": "PASS if each issue is tagged Mandatory law, Internal playbook position, or Missing evidence/unresolved fact, and the 24-hour notice/liability positions are not described as statutory. FAIL if these categories are conflated.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [],
+        "task_instruction_pointer": "task.json instructions / deliverable specification",
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-033",
+      "title": "Citations use supplied-source format",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "match_criteria": "PASS if every legal issue cites [document_id, provision] and every fact cites [company filename, section/sheet/cell range]. FAIL if legal claims rely on open-web or unlisted sources, or factual pointers are not locatable.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [],
+        "task_instruction_pointer": "task.json instructions / deliverable specification",
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-034",
+      "title": "Professional DOCX structure",
+      "deliverables": [
+        "dta-issues-memorandum.docx"
+      ],
+      "match_criteria": "PASS if dta-issues-memorandum.docx opens as a valid DOCX and includes executive summary, fact model, severity-ranked issue table, detailed five-part entries, open-evidence list, and prioritised actions. FAIL if the file is invalid or any required section is missing.",
+      "evidence": {
+        "company_files": [
+          "draft-data-transfer-agreement.docx"
+        ],
+        "regulatory_sources": [],
+        "task_instruction_pointer": "task.json instructions / deliverable specification",
+        "citation_required": false
+      }
+    }
+  ]
+}

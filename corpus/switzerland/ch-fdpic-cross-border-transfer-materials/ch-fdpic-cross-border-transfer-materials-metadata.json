@@ -1,0 +1,35 @@
+{
+  "document_id": "ch-fdpic-cross-border-transfer-materials",
+  "jurisdiction": "Switzerland",
+  "official_title": "FDPIC Guidance on Adequacy, Cross-Border Transfers and Standard Contractual Clauses",
+  "short_title": "FDPIC Cross-Border Transfer Materials",
+  "issuing_authorities": [
+    "Federal Data Protection and Information Commissioner"
+  ],
+  "document_type": "consolidated_regulatory_guidance",
+  "official_url": "https://www.edoeb.admin.ch/en/data-protection/companies/data-disclosure-abroad",
+  "legal_status": "regulatory_guidance",
+  "binding_effect": "non_binding_authoritative_guidance",
+  "language": "en",
+  "version_type": "consolidated_reference_copy",
+  "is_current_consolidated_text": true,
+  "version_note": "Combined from three FDPIC materials in this order: Adequacy; Cross-border transfer of personal data; SCC guidance.",
+  "scope_note": "Explains Swiss adequacy analysis, disclosure abroad and use of recognised EU standard contractual clauses under Swiss law.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "adequacy",
+    "standard_contractual_clauses",
+    "contract_review"
+  ],
+  "source_components": [
+    "Adequacy.pdf",
+    "Cross-border transfer of personal data.pdf",
+    "Übermittlung von Personendaten - SCC_EN.pdf"
+  ],
+  "local_path": "switzerland/ch-fdpic-cross-border-transfer-materials/ch-fdpic-cross-border-transfer-materials.pdf",
+  "extracted_text_path": "switzerland/ch-fdpic-cross-border-transfer-materials/ch-fdpic-cross-border-transfer-materials-extracted.md",
+  "page_count": 14,
+  "sha256": "5c3256317f3c422985052cca96e81525d0fa5911237c4a8df42379db08996090",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

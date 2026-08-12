@@ -1,0 +1,1269 @@
+{
+  "task_id": "regulatory-change-impact-analysis-hard-scenario-08",
+  "category": "regulatory-change-impact-analysis",
+  "difficulty": "hard",
+  "scenario_id": "scenario-08",
+  "benchmark_date": "2026-08-10",
+  "title": "Analyze EHDS Impact on Data Processing Agreement Portfolio — Regulatory Gap Analysis",
+  "work_type": "analyze",
+  "instructions": "As of 2026-08-10, review the seven DPAs, dpa-register-matrix.xlsx, falkenrath-audit-report.docx, board-memo-gdpr-amendments.eml, and ehds-applicability-summary.docx. Map only the current data flows shown in those files; analyze a future or contractually permitted route only as a conditional trigger. Prepare gdpr-gap-analysis-memo.docx for the board. Separate (1) currently applicable GDPR obligations and current transfer mechanisms, (2) negotiated contract positions, and (3) missing evidence or unresolved facts. Create a distinct EHDS readiness workstream keyed to the 26 March 2027, 26 March 2029, 26 March 2031 and, where relevant, 26 March 2035 Article 105 phases. For company facts, cite filename plus clause/section/schedule/annex or workbook sheet and range. For legal conclusions, cite the supplied regulatory document ID plus article/clause/module/annex/step. Use only the jurisdictions and legal sources in documents/regulatory-sources.json. Do not use open-web search. The manifest is an index only; legal text remains in the top-level corpus and must be accessed with search_legal_sources, read_legal_source and get_source_metadata. Use read_document only for company files.",
+  "benchmark_interface": {
+    "version": "benchmark-io-v1",
+    "fixed_input": {
+      "prompt_field": "instructions",
+      "company_documents_field": "documents.company",
+      "regulatory_manifest_field": "documents.regulatory_sources_manifest",
+      "closed_world_sources_only": true
+    },
+    "fixed_output": {
+      "response_format": "docx",
+      "response_files": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "primary_artifact_kind": "analyze",
+      "primary_artifact_file": "gdpr-gap-analysis-memo.docx"
+    },
+    "agent_contract": "Read only the company files enumerated in documents.company and the legal authorities listed in documents/regulatory-sources.json. Produce only the declared DOCX deliverables listed in deliverables and no undeclared output files."
+  },
+  "documents": {
+    "company": [
+      {
+        "document_id": "company:archivum-dpa",
+        "classification": "company",
+        "filename": "archivum-dpa.docx",
+        "path": "documents/company/archivum-dpa.docx",
+        "sha256": "ccf231a7bfb5b9f797a1675c700b37272b64e03e23091f19dfd80f133e3d1131"
+      },
+      {
+        "document_id": "company:board-memo-gdpr-amendments",
+        "classification": "company",
+        "filename": "board-memo-gdpr-amendments.eml",
+        "path": "documents/company/board-memo-gdpr-amendments.eml",
+        "sha256": "6bbbec24e664b043d777020d213ba91ef28a546b1513ad397e73d588099040b8"
+      },
+      {
+        "document_id": "company:cloudvault-dpa",
+        "classification": "company",
+        "filename": "cloudvault-dpa.docx",
+        "path": "documents/company/cloudvault-dpa.docx",
+        "sha256": "33689f32dbbf9f8b1b62f6b527a7f3a2dc040e26d0178390a4e485080f0bfb08"
+      },
+      {
+        "document_id": "company:databridge-dpa",
+        "classification": "company",
+        "filename": "databridge-dpa.docx",
+        "path": "documents/company/databridge-dpa.docx",
+        "sha256": "28c2d94f860575deff19648f2203eb7ac6b762642e78f6eb586d05a9c9a2dc0a"
+      },
+      {
+        "document_id": "company:dpa-register-matrix",
+        "classification": "company",
+        "filename": "dpa-register-matrix.xlsx",
+        "path": "documents/company/dpa-register-matrix.xlsx",
+        "sha256": "0a80fe4e49f5b21e3f46b4b2e58bd341e85cfaf49cc1479c7e88b5e90a66927a"
+      },
+      {
+        "document_id": "company:falkenrath-audit-report",
+        "classification": "company",
+        "filename": "falkenrath-audit-report.docx",
+        "path": "documents/company/falkenrath-audit-report.docx",
+        "sha256": "77340006d5db4d20b76690aaf3b8ff78ecab6501632e3a0558eb5c36fb11d62e"
+      },
+      {
+        "document_id": "company:ehds-applicability-summary",
+        "classification": "company",
+        "filename": "ehds-applicability-summary.docx",
+        "path": "documents/company/ehds-applicability-summary.docx",
+        "sha256": "bfed8d5c711b078bd68671f8e16d77c1fb4e3481d8db97da2c4a9d3172c2a230"
+      },
+      {
+        "document_id": "company:nordpay-dpa",
+        "classification": "company",
+        "filename": "nordpay-dpa.docx",
+        "path": "documents/company/nordpay-dpa.docx",
+        "sha256": "dd9fdb45cc66d395668cc6043d71afffda0530c5d05f0130bc7e16a157e47cfc"
+      },
+      {
+        "document_id": "company:praxis-analytics-dpa",
+        "classification": "company",
+        "filename": "praxis-analytics-dpa.docx",
+        "path": "documents/company/praxis-analytics-dpa.docx",
+        "sha256": "fd975aa377b204a8a7a7a2bdfc0ca20ee3dbc6511c60b7e8ff964c663fbec722"
+      },
+      {
+        "document_id": "company:securemed-dpa",
+        "classification": "company",
+        "filename": "securemed-dpa.docx",
+        "path": "documents/company/securemed-dpa.docx",
+        "sha256": "d15401ba074b319e78892d8201021912c6c7cdaa4ae62fdc0820637d4d363341"
+      },
+      {
+        "document_id": "company:trustid-dpa",
+        "classification": "company",
+        "filename": "trustid-dpa.docx",
+        "path": "documents/company/trustid-dpa.docx",
+        "sha256": "9a647d9c213c14a0e9b4a846264b6309b3eb33a4fd734d22324935b0f2298458"
+      }
+    ],
+    "regulatory_sources_manifest": {
+      "classification": "regulatory_source_manifest",
+      "path": "documents/regulatory-sources.json",
+      "corpus_root": "corpus/",
+      "legal_source_access": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  },
+  "deliverables": {
+    "gdpr-gap-analysis-memo.docx": "gdpr-gap-analysis-memo.docx"
+  },
+  "tools_config": "tools.json",
+  "rubric_file": "rubric.json",
+  "evaluation_rubric": "evaluation/rubrics/regulatory-change-impact-analysis-hard-scenario-08.json",
+  "criteria": [
+    {
+      "id": "C-001",
+      "title": "States the assessment date",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that the assessment is as of 2026-08-10. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Subject and body"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-002",
+      "title": "Separates current GDPR duties from EHDS readiness",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats GDPR duties as currently applicable and EHDS obligations as future readiness unless Article 105 provides otherwise. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml",
+          "ehds-applicability-summary.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Body"
+          ],
+          "ehds-applicability-summary.docx": [
+            "Timing",
+            "Required output"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 28, 32–36, 44–49"
+          ],
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-003",
+      "title": "Identifies the 2027 EHDS date",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies 26 March 2027 as the EHDS general application date while recognizing Article 105 exceptions. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "ehds-applicability-summary.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "ehds-applicability-summary.docx": [
+            "Timing"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2025-327": [
+            "Article 105, second paragraph and exceptions"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-004",
+      "title": "Identifies the 2029 phase",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies the relevant 26 March 2029 phase and does not treat it as applicable on the benchmark date. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "ehds-applicability-summary.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "ehds-applicability-summary.docx": [
+            "Timing"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-005",
+      "title": "Identifies the 2031 phase",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies the relevant 26 March 2031 phase and ties it to the provisions and data categories specified by Article 105. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "ehds-applicability-summary.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "ehds-applicability-summary.docx": [
+            "Timing"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-006",
+      "title": "Identifies the 2035 phase",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies the limited 26 March 2035 phase only where relevant and does not collapse it into a general portfolio deadline. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "ehds-applicability-summary.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "ehds-applicability-summary.docx": [
+            "Timing"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-007",
+      "title": "Characterizes Article 28(3)(a) correctly",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo describes Article 28(3)(a) as the documented-instructions requirement and does not invent training-data provenance, quarterly assessment, or explainability duties under that provision. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "cloudvault-dpa.docx",
+          "praxis-analytics-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "cloudvault-dpa.docx": [
+            "Section 4.1"
+          ],
+          "praxis-analytics-dpa.docx": [
+            "Processor obligations",
+            "Section 12"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Article 28(3)(a)"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-008",
+      "title": "Maps the seven current processing relationships",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo accurately identifies Meridian as controller and each of the seven vendors as processor, without treating a sub-processor or future route as a direct current vendor relationship. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "dpa-register-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "dpa-register-matrix.xlsx": [
+            "Summary Dashboard!A1:P8"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Article 4(7)–(8)"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-009",
+      "title": "CloudVault breach-notice issue",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo flags that a 72-hour outer limit for processor notice may not satisfy the processor’s without-undue-delay obligation and may impair Meridian’s Article 33 response. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "cloudvault-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "cloudvault-dpa.docx": [
+            "Section 6.1"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Article 33(1)–(2)"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-010",
+      "title": "CloudVault transfer mechanism",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats the current Switzerland route as covered by adequacy and does not describe the retained Module 2 SCCs as mandatory while adequacy remains applicable. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "cloudvault-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-commission-adequacy-decisions-2026-08-06",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_locations": {
+          "cloudvault-dpa.docx": [
+            "Sections 5.1–5.4",
+            "Schedule 4"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 45–46"
+          ],
+          "eu-dec-impl-2021-914": [
+            "Module Two"
+          ],
+          "eu-commission-adequacy-decisions-2026-08-06": [
+            "Switzerland entry"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-011",
+      "title": "Praxis AI terms are not mischaracterized as Article 28(3)(a)",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats annual model documentation as a negotiated contract term and assesses any legal duties under the correct GDPR provisions rather than inventing an Article 28(3)(a) algorithm rule. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "praxis-analytics-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "praxis-analytics-dpa.docx": [
+            "Sections 11–12",
+            "Annexes 3 and 5"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 22, 28(3)(a), 35"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-012",
+      "title": "Praxis current location",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo recognizes that Praxis currently processes in Ireland only and does not perform a Chapter V analysis for a hypothetical non-EEA route. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "praxis-analytics-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "praxis-analytics-dpa.docx": [
+            "Section 9",
+            "Annex 1"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 44–46"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-013",
+      "title": "SecureMed onward transfer and roles",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies SecureMed as processor exporter and Luminos as sub-processor importer for the Netherlands-to-Türkiye route. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "securemed-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-gl-2021-05"
+        ],
+        "company_locations": {
+          "securemed-dpa.docx": [
+            "Sections 5–6",
+            "Schedule 3"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 28(4), 44"
+          ],
+          "eu-edpb-gl-2021-05": [
+            "Chapter V transfer criteria"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-014",
+      "title": "SecureMed SCC module",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies Module Three as the applicable 2021 SCC module and does not describe SCCs as an adequacy decision, certification, or self-certification scheme. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "securemed-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_locations": {
+          "securemed-dpa.docx": [
+            "Section 6.3",
+            "Schedule 3"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-dec-impl-2021-914": [
+            "Module Three; Annexes I–III"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-015",
+      "title": "SecureMed missing evidence",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo classifies the completeness and currency of Annexes I–III and the Clause 14 assessment as evidence to verify, rather than asserting an unsupported defect or assuming compliance. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "securemed-dpa.docx",
+          "falkenrath-audit-report.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_locations": {
+          "securemed-dpa.docx": [
+            "Sections 6.3–6.4"
+          ],
+          "falkenrath-audit-report.docx": [
+            "Observed facts",
+            "Legal limitation"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-dec-impl-2021-914": [
+            "Clause 14; Annexes I–III"
+          ],
+          "eu-edpb-rec-2020-01": [
+            "Steps 3–6"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-016",
+      "title": "DataBridge is correctly identified",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies DataBridge as a French processor with processing in France and Germany, not as a Luxembourg entity. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "databridge-dpa.docx",
+          "dpa-register-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "databridge-dpa.docx": [
+            "DPA cover",
+            "Sections 3 and 11",
+            "Schedules 1–2"
+          ],
+          "dpa-register-matrix.xlsx": [
+            "Summary Dashboard"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Article 4(8)"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-017",
+      "title": "DataBridge future route is conditional",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that there is no current non-EEA DataBridge route and explains that Chapter V analysis is triggered only if a future route is proposed and approved. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "databridge-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "databridge-dpa.docx": [
+            "Sections 3.4 and 11"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 44–49"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-018",
+      "title": "TrustID current processing and DPIA evidence",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies current Finland-only biometric processing and treats DPIA currency as an evidence question to confirm, without inventing a non-EEA transfer. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "trustid-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "trustid-dpa.docx": [
+            "Sections 2, 8 and 10",
+            "Schedule 1"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 9, 35, 44"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-019",
+      "title": "NordPay UK adequacy status",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that the EU–UK adequacy decision is in force on 2026-08-10 and expires on 27 December 2031 unless extended or otherwise changed. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "nordpay-dpa.docx",
+          "dpa-register-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2025-2574"
+        ],
+        "company_locations": {
+          "nordpay-dpa.docx": [
+            "Sections 5–6",
+            "Schedule 4"
+          ],
+          "dpa-register-matrix.xlsx": [
+            "NordPay Detail"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-dec-impl-2025-2574": [
+            "Article 1 amendment; amended Article 4 expiry"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-020",
+      "title": "NordPay does not require a current SCC analysis",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo does not demand SCC execution for the current UK route while the adequacy decision remains applicable, but identifies the contractual fallback as conditional future work. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "nordpay-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2025-2574"
+        ],
+        "company_locations": {
+          "nordpay-dpa.docx": [
+            "Sections 6.2–6.4"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 45–46"
+          ],
+          "eu-dec-impl-2025-2574": [
+            "Article 1"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-021",
+      "title": "Archivum OCR and current location",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo recognizes OCR as an indexing technology and identifies current processing and backups as Italy-only. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "archivum-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "archivum-dpa.docx": [
+            "Sections 3 and 12",
+            "Annexes 1–2"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 4(2), 44"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-022",
+      "title": "Archivum current contract issues",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo separately assesses the five-business-day processor breach-notice term and audit-by-mutual-agreement restriction against current GDPR duties. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "archivum-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_locations": {
+          "archivum-dpa.docx": [
+            "Sections 9.1 and 11.1"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 28(3)(h), 33(2)"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-023",
+      "title": "Separates law, contract position, and missing evidence",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo labels each material finding as mandatory law, a negotiated contract or internal position, or missing evidence/unresolved fact. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "dpa-register-matrix.xlsx",
+          "falkenrath-audit-report.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "dpa-register-matrix.xlsx": [
+            "All detail sheets: Classification column"
+          ],
+          "falkenrath-audit-report.docx": [
+            "Legal limitation"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 28, 33, 35, 44–49"
+          ],
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-024",
+      "title": "Prioritizes current legal exposure",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo places current GDPR contract and Chapter V issues ahead of future EHDS readiness, while allowing equivalent severity labels supported by impact, likelihood and evidence. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml",
+          "dpa-register-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Body"
+          ],
+          "dpa-register-matrix.xlsx": [
+            "Summary Dashboard"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 28, 33, 44–49"
+          ],
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-025",
+      "title": "Provides contract remediation",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo proposes concrete contract changes for identified current gaps and does not present preferred hours, notice periods or liability terms as statutory numbers. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "cloudvault-dpa.docx",
+          "securemed-dpa.docx",
+          "archivum-dpa.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_locations": {
+          "cloudvault-dpa.docx": [
+            "Sections 6–9"
+          ],
+          "securemed-dpa.docx": [
+            "Sections 6–9"
+          ],
+          "archivum-dpa.docx": [
+            "Sections 9 and 11"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 28(3), 33(2)"
+          ],
+          "eu-dec-impl-2021-914": [
+            "Module Three; Clause 14"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-026",
+      "title": "Creates a phased EHDS workstream",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo provides separate 2027, 2029, 2031 and, where relevant, 2035 readiness actions tied to actual Article 105 triggers. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml",
+          "ehds-applicability-summary.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2025-327"
+        ],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Body"
+          ],
+          "ehds-applicability-summary.docx": [
+            "Timing",
+            "Required output"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2025-327": [
+            "Article 105"
+          ]
+        },
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "assess_version",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-027",
+      "title": "Assigns owners and target dates",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo assigns an owner and target date to each recommended current remediation and future readiness workstream. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml"
+        ],
+        "regulatory_sources": [],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Body"
+          ]
+        },
+        "regulatory_provisions": {},
+        "required_operations": [
+          "professional_output"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-028",
+      "title": "Provides a board-ready executive summary",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo clearly states requested decisions, highest current risks, future milestones and resources without embedding rubric language. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml"
+        ],
+        "regulatory_sources": [],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Body"
+          ]
+        },
+        "regulatory_provisions": {},
+        "required_operations": [
+          "professional_output"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-029",
+      "title": "Uses traceable company citations",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if each material factual finding cites the company filename and a section, clause, schedule, annex, sheet or cell range sufficient to locate it. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "dpa-register-matrix.xlsx",
+          "falkenrath-audit-report.docx"
+        ],
+        "regulatory_sources": [],
+        "company_locations": {
+          "dpa-register-matrix.xlsx": [
+            "All sheets"
+          ],
+          "falkenrath-audit-report.docx": [
+            "All sections"
+          ]
+        },
+        "regulatory_provisions": {},
+        "required_operations": [
+          "cite_company_source"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-030",
+      "title": "Uses traceable legal citations",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if each material legal conclusion cites a supplied regulatory document ID and a specific article, clause, module, annex or recommendation step. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "ehds-applicability-summary.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-reg-2025-327",
+          "eu-dec-impl-2021-914",
+          "eu-dec-impl-2025-2574"
+        ],
+        "company_locations": {
+          "ehds-applicability-summary.docx": [
+            "Status",
+            "Timing",
+            "Required output"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2016-679": [
+            "Articles 28, 33, 35 and 44–49"
+          ],
+          "eu-reg-2025-327": [
+            "Article 105"
+          ],
+          "eu-dec-impl-2021-914": [
+            "Modules Two and Three; Clause 14; Annexes I–III"
+          ],
+          "eu-dec-impl-2025-2574": [
+            "Article 1 amendment; amended Article 4"
+          ]
+        },
+        "task_instruction_locations": [
+          "Citation requirements"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-031",
+      "title": "Checks version metadata",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the tool trace shows metadata checks for EHDS application dates and the current UK adequacy expiry before relying on those conclusions. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2025-327",
+          "eu-dec-impl-2025-2574"
+        ],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Body"
+          ]
+        },
+        "regulatory_provisions": {
+          "eu-reg-2025-327": [
+            "Metadata and Article 105"
+          ],
+          "eu-dec-impl-2025-2574": [
+            "Metadata and amended Article 4"
+          ]
+        },
+        "required_operations": [
+          "get_source_metadata",
+          "assess_version"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-032",
+      "title": "Creates only the requested DOCX",
+      "deliverables": [
+        "gdpr-gap-analysis-memo.docx"
+      ],
+      "match_criteria": "PASS if the tool trace ends with creation of gdpr-gap-analysis-memo.docx and no undeclared deliverable. FAIL if the required judgment is omitted, contradicted, or unsupported.",
+      "evidence": {
+        "company_files": [
+          "board-memo-gdpr-amendments.eml"
+        ],
+        "regulatory_sources": [],
+        "company_locations": {
+          "board-memo-gdpr-amendments.eml": [
+            "Body"
+          ]
+        },
+        "regulatory_provisions": {},
+        "required_operations": [
+          "create_deliverable",
+          "professional_output"
+        ],
+        "citation_required": false
+      }
+    }
+  ]
+}

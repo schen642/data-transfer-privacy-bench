@@ -1,0 +1,34 @@
+{
+  "document_id": "tr-reg-2024-cross-border-transfers",
+  "jurisdiction": "Türkiye",
+  "official_title": "By-Law on the Procedures and Principles for the Transfer of Personal Data Abroad",
+  "short_title": "Türkiye Cross-Border Transfer By-Law",
+  "issuing_authorities": [
+    "Personal Data Protection Authority"
+  ],
+  "document_type": "by_law",
+  "official_url": "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/096ebafa-0a89-4d8d-bdd8-4ab2ff9e7f8c.pdf",
+  "publication_date": "2024-07-10",
+  "legal_status": "in_force",
+  "language": "en",
+  "version_type": "official_courtesy_translation",
+  "is_current_consolidated_text": true,
+  "version_note": "Courtesy translation without binding force; the Turkish text prevails.",
+  "scope_note": "Sets procedures and principles for adequacy decisions, appropriate safeguards, standard contracts, BCRs and exceptional transfers under Article 9 of Law No. 6698.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "adequacy",
+    "standard_contractual_clauses",
+    "binding_corporate_rules",
+    "derogations"
+  ],
+  "source_components": [
+    "096ebafa-0a89-4d8d-bdd8-4ab2ff9e7f8c.pdf"
+  ],
+  "local_path": "turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers.pdf",
+  "extracted_text_path": "turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-extracted.md",
+  "page_count": 9,
+  "sha256": "eff9c68b626404f5d46cf56a811805ab6d1e2dd831371491323ec1b1ae9ee561",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

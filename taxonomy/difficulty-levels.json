@@ -1,0 +1,14 @@
+[
+  {
+    "id": "easy",
+    "description": "Single-source or straightforward fact application"
+  },
+  {
+    "id": "medium",
+    "description": "Multiple documents with limited conflict or drafting"
+  },
+  {
+    "id": "hard",
+    "description": "Multi-document, multi-source analysis with conflicts, version issues, and professional deliverables"
+  }
+]

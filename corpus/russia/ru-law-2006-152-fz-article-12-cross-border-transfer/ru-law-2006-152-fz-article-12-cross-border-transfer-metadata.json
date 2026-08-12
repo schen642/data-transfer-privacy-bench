@@ -1,0 +1,35 @@
+{
+  "document_id": "ru-law-2006-152-fz-article-12-2026",
+  "jurisdiction": "Russia",
+  "official_title": "Article 12 of Federal Law No. 152-FZ - Cross-Border Transfer of Personal Data",
+  "short_title": "Russia Article 12 Cross-Border Transfer Rules",
+  "issuing_authorities": [
+    "Russian Federation"
+  ],
+  "source_publisher": "ConsultantPlus",
+  "document_type": "legal_database_extract_translation",
+  "document_number": "152-FZ Article 12",
+  "official_url": "",
+  "version_date": "2026-07-26",
+  "legal_status": "secondary_source_currentness_requires_verification",
+  "language": "en",
+  "version_type": "third_party_legal_database_print",
+  "is_current_consolidated_text": false,
+  "version_note": "ConsultantPlus print identifying amendments through 26 July 2026; not an official publication and must be verified against the authoritative Russian text.",
+  "scope_note": "Focused extract covering notification, adequacy and restrictions for cross-border transfers under Article 12.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "adequacy",
+    "regulatory_notification",
+    "government_restrictions"
+  ],
+  "source_components": [
+    "Article 12. Cross-border transfer of personal data _ ConsultantPlus.pdf"
+  ],
+  "local_path": "russia/ru-law-2006-152-fz-article-12-cross-border-transfer/ru-law-2006-152-fz-article-12-cross-border-transfer.pdf",
+  "extracted_text_path": "russia/ru-law-2006-152-fz-article-12-cross-border-transfer/ru-law-2006-152-fz-article-12-cross-border-transfer-extracted.md",
+  "page_count": 4,
+  "sha256": "4e421bd1e715814eb28157eeed8db611b65371c04c71667a372118d61eaaa8be",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

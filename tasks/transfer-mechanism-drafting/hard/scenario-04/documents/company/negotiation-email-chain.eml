@@ -1,0 +1,25 @@
+From: James Okwuosa <j.okwuosa@whitfieldcrane.example>
+To: Sarah Chen-Watkins <scw@redleafmorrison.example>
+Cc: Fiona Galbraith <fiona.galbraith@harwell.example>; Daniel Okafor <daniel.okafor@luminos.example>
+Date: Fri, 7 Aug 2026 10:15:00 +0100
+Subject: Harwell / Luminos — drafting instructions for EU SCCs and UK Addendum
+Message-ID: <20260807-s04@whitfieldcrane.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Please prepare `scc-addendum.docx` and `client-cover-memo.docx` by 14 August 2026.
+
+The first document should assemble the 2021 EU SCC architecture and the ICO International Data Transfer Addendum to the EU Commission Standard Contractual Clauses, version B1.0, in force 21 March 2022. Complete rather than rename the UK Addendum Tables 1–4 and preserve its Mandatory Clauses.
+
+Use Module Two for Harwell Ireland / Harwell UK controller transfers to Luminos as processor. Use separate Module Three packages for Luminos as processor/exporter to Vostok and, conditionally, Veridian as sub-processors/importers. The Harwell–Luminos Annex III should identify Vostok as current and Veridian as proposed. Do not imply Veridian has production data.
+
+For Türkiye outbound routes, identify the processor-to-processor Turkish standard contract and five-business-day Authority notification as separate requirements. Treat EU SCCs, the UK Addendum and assurance reports only according to their stated legal or evidentiary function.
+
+The cover memo should separate mandatory law, our negotiated positions and missing evidence. It should prioritise: signed instruments; Clause 14/UK risk assessments; Annex I–III and UK Tables; Vostok onward-transfer records; and Veridian’s pre-activation gates. The 36-hour incident notice, quarterly access reporting and 12-month retention are commercial safeguards, not statutory numbers.
+
+Use only the supplied corpus. Cite legal propositions as [document_id, precise provision] and company facts as [filename, section/sheet and cell range]. Do not use open-web sources.
+
+Regards,
+James Okwuosa
+Senior Associate, Whitfield & Crane LLP
+45 Chancery Lane, London WC2A 1PL, United Kingdom

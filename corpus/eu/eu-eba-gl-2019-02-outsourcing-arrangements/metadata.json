@@ -1,0 +1,33 @@
+{
+  "document_id": "eu-eba-gl-2019-02",
+  "jurisdiction": "European Union",
+  "official_title": "Final Report on EBA Guidelines on outsourcing arrangements",
+  "short_title": "EBA Guidelines on Outsourcing Arrangements",
+  "issuing_authorities": [
+    "European Banking Authority"
+  ],
+  "document_type": "regulatory_guideline",
+  "document_number": "EBA/GL/2019/02",
+  "official_url": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/internal-governance/guidelines-outsourcing-arrangements",
+  "final_report_date": "2019-02-25",
+  "publication_date": "2019-03-04",
+  "application_date": "2019-09-30",
+  "legal_status": "applicable",
+  "binding_effect": "comply_or_explain_supervisory_guideline",
+  "language": "en",
+  "version_type": "final_report",
+  "scope_note": "Covers governance, risk assessment, due diligence, contractual requirements, security, audit and access rights, termination and exit strategies for outsourcing by regulated financial institutions. The PDF also contains impact assessment and consultation feedback.",
+  "version_note": "The 2017 EBA cloud outsourcing recommendations were integrated into and repealed by these Guidelines. The Guidelines are regulatory soft law rather than an EU legislative act.",
+  "benchmark_categories": [
+    "financial_sector_rules",
+    "outsourcing",
+    "vendor_contract_review",
+    "exit_planning",
+    "cloud_risk"
+  ],
+  "local_path": "eu/eu-eba-gl-2019-02-outsourcing-arrangements/original.pdf",
+  "extracted_text_path": "eu/eu-eba-gl-2019-02-outsourcing-arrangements/extracted.md",
+  "page_count": 125,
+  "sha256": "96122d88c0a00330c12a47ace506a1d81d877cfa164f3bdbdc6daa39890d882c",
+  "checked_at": "2026-08-06"
+}

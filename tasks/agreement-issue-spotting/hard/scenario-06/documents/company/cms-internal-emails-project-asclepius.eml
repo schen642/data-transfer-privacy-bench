@@ -1,0 +1,32 @@
+From: Eva de Vries <eva.devries@caldwell-medical.eu>
+To: Legal Deal Team <asclepius-legal@caldwell-medical.eu>
+Date: Mon, 16 Dec 2024 09:12:00 +0100
+Subject: Project Asclepius — open privacy decisions before signing
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Team,
+
+Please use the registered entities and routes below. CMS is Caldwell Medical Systems B.V. in Amsterdam. It will not receive production data before closing unless Legal approves a limited migration test. Larkfield Digital Health GmbH in Munich is the current controller.
+
+CURRENT routes:
+1. Larkfield Germany -> Larkfield Analytics Rus LLC, Moscow: remote analytics access by 22 staff. The November audit shows 91,760 EEA records were pseudonymised, not anonymous. Access is suspended.
+2. Larkfield Germany -> Bosphorus Health Support A.Ş., Istanbul: remote patient-support access by 14 staff for 500,000 Türkiye-resident accounts.
+3. Pinnacle Cloud Germany GmbH stores production and backups only in Frankfurt.
+
+PLANNED route:
+4. At closing, Larkfield Germany -> CMS Netherlands: independent-controller handover within the EEA.
+
+NOT CURRENT / NOT AUTHORISED:
+5. Türkiye -> Russia onward access. If the business later requests it, Legal must first assess KVKK Article 9 and the 2024 transfer rules, choose the role-correct Turkish standard contract, complete any required notification, and reassess the GDPR onward-transfer chain.
+
+The counterparty draft is not acceptable as written. It treats all extracts as anonymous, relies on Article 6(1)(f) as if that resolved special-category processing, permits pre-closing production access, leaves SCC modules and annexes blank, and authorises broad future machine-learning use. Project Asclepius model training is a proposal only. Product has not supplied a defined purpose, training population, necessity analysis, Article 9 condition or DPIA.
+
+Open evidence: the Russia transfer assessment is only a checklist; we do not have complete Module Two SCCs for either processor; Türkiye counsel has not confirmed the Article 6 conditions for health/genetic/biometric processing; and no one has documented the breach-notification decision for the defective extracts. Do not convert these gaps into definitive legal conclusions.
+
+Commercial positions: seek 24-hour contractual incident notice, audit cooperation without added fees, deletion certificates, no provider secondary use, and uncapped liability for intentional confidentiality breaches. These are negotiation positions, not statutory deadlines or remedies.
+
+Eva
+Group Data Protection Officer
+Caldwell Medical Systems B.V.
+Gustav Mahlerplein 2, 1082 MA Amsterdam, Netherlands

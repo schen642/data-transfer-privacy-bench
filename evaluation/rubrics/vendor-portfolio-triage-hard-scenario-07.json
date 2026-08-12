@@ -1,0 +1,1530 @@
+{
+  "task_id": "vendor-portfolio-triage-hard-scenario-07",
+  "scenario_id": "scenario-07",
+  "scoring": {
+    "criterion_scale": [
+      0,
+      1
+    ],
+    "dimension_scale": [
+      0,
+      100
+    ],
+    "total_criteria": 41,
+    "task_score_formula": "The final task score is the arithmetic mean of the five dimension scores."
+  },
+  "dimensions": [
+    "Issue Spotting",
+    "Legal Authority",
+    "Application to Facts",
+    "Risk Prioritization",
+    "Remediation Usefulness"
+  ],
+  "dimension_framework": [
+    {
+      "name": "Issue Spotting",
+      "description": "Measures whether the memorandum identifies the material transfer, mechanism, onward-transfer and governance defects across the vendor portfolio.",
+      "score_bands": {
+        "90-100": "Identifies nearly all material portfolio issues and recurring failure patterns, with little noise and no major blind spots.",
+        "75-89": "Identifies most material issues, but misses a limited number of meaningful vendor-specific or portfolio-wide defects.",
+        "60-74": "Finds several important issues, but leaves multiple meaningful gaps in the portfolio triage analysis.",
+        "40-59": "Finds only a subset of the major issues and leaves significant vendor risks unaddressed.",
+        "0-39": "Misses most major issues or focuses on peripheral points instead of the core portfolio transfer problems."
+      }
+    },
+    {
+      "name": "Legal Authority",
+      "description": "Measures whether the memorandum relies on the correct adequacy, SCC, TIA and source-limitation rules for its vendor-by-vendor and portfolio-wide conclusions.",
+      "score_bands": {
+        "90-100": "Uses the correct governing authorities for nearly all material conclusions and supports them with accurate legal grounding.",
+        "75-89": "Uses the correct authorities for most material conclusions, with only limited citation or authority-selection gaps.",
+        "60-74": "Uses some correct authorities, but key conclusions have incomplete support or noticeable legal imprecision.",
+        "40-59": "Authority selection is inconsistent, with multiple important conclusions weakly supported or based on shaky legal framing.",
+        "0-39": "Core legal authorities are missing, materially wrong or too imprecise to support the memorandum's main conclusions."
+      }
+    },
+    {
+      "name": "Application to Facts",
+      "description": "Measures whether the memorandum correctly applies the governing rules to each vendor's actual routes, documentation status, operational reality and future-state conditions.",
+      "score_bands": {
+        "90-100": "Applies the law accurately to the specific facts, transfer paths, operational setups and documentation status across the portfolio.",
+        "75-89": "Applies the law correctly to most critical facts, with only limited factual imprecision or one non-core mismatch.",
+        "60-74": "Shows partial fact application, but several conclusions are not fully tied to the actual vendor records, route structure or activation status.",
+        "40-59": "Fact application is weak, with notable misunderstanding of routes, route status, documentation or onward-processing structure.",
+        "0-39": "Frequently misreads or ignores the scenario facts, so the legal analysis is not reliably grounded in the record."
+      }
+    },
+    {
+      "name": "Risk Prioritization",
+      "description": "Measures whether the memorandum prioritizes vendors and issues sensibly, and distinguishes legal blockers, playbook positions and missing evidence.",
+      "score_bands": {
+        "90-100": "Clearly separates mandatory defects, internal positions and missing evidence, and prioritizes the most consequential portfolio risks first.",
+        "75-89": "Mostly prioritizes correctly, though some medium-priority vendors or issues may be ranked somewhat too high or too low.",
+        "60-74": "Shows a basic sense of priority, but the ordering of vendors, issues or evidence gaps is uneven.",
+        "40-59": "Risk ordering is noticeably unstable and does not reliably foreground the highest-risk portfolio problems.",
+        "0-39": "Fails to prioritize meaningfully, treating minor issues as equivalent to or more serious than major transfer and documentation failures."
+      }
+    },
+    {
+      "name": "Remediation Usefulness",
+      "description": "Measures whether the memorandum provides concrete, usable vendor-by-vendor and portfolio-wide remediation that a privacy team could actually execute.",
+      "score_bands": {
+        "90-100": "Provides clear, practical and implementation-ready remediation, sequencing and evidence requests tied to the identified portfolio issues.",
+        "75-89": "Provides mostly useful remediation guidance, with only limited vagueness or missing detail.",
+        "60-74": "Provides some actionable recommendations, but they are uneven, incomplete or too general in important places.",
+        "40-59": "Provides limited practical value because key remediation steps are generic, thin or poorly matched to the vendor risks.",
+        "0-39": "Does not provide usable remediation or prioritised next steps for the core portfolio problems."
+      }
+    }
+  ],
+  "dimension_criteria_map": {
+    "Issue Spotting": [
+      "C-001",
+      "C-002",
+      "C-004",
+      "C-005",
+      "C-006",
+      "C-008",
+      "C-009",
+      "C-010",
+      "C-011",
+      "C-012",
+      "C-014",
+      "C-015",
+      "C-019",
+      "C-020",
+      "C-022",
+      "C-024",
+      "C-025",
+      "C-032",
+      "C-033",
+      "C-034",
+      "C-036",
+      "C-038",
+      "C-039",
+      "C-040"
+    ],
+    "Legal Authority": [
+      "C-001",
+      "C-004",
+      "C-009",
+      "C-011",
+      "C-014",
+      "C-017",
+      "C-018",
+      "C-022",
+      "C-023",
+      "C-024",
+      "C-032",
+      "C-037",
+      "C-042",
+      "C-045",
+      "C-047"
+    ],
+    "Application to Facts": [
+      "C-001",
+      "C-002",
+      "C-004",
+      "C-005",
+      "C-006",
+      "C-008",
+      "C-009",
+      "C-010",
+      "C-011",
+      "C-012",
+      "C-014",
+      "C-015",
+      "C-016",
+      "C-018",
+      "C-019",
+      "C-020",
+      "C-022",
+      "C-023",
+      "C-024",
+      "C-025",
+      "C-032",
+      "C-033",
+      "C-034",
+      "C-036",
+      "C-037",
+      "C-047"
+    ],
+    "Risk Prioritization": [
+      "C-003",
+      "C-008",
+      "C-013",
+      "C-016",
+      "C-017",
+      "C-021",
+      "C-026",
+      "C-035",
+      "C-041",
+      "C-042",
+      "C-043"
+    ],
+    "Remediation Usefulness": [
+      "C-003",
+      "C-013",
+      "C-016",
+      "C-021",
+      "C-026",
+      "C-035",
+      "C-043",
+      "C-044",
+      "C-045",
+      "C-046"
+    ]
+  },
+  "dimension_scoring_guidance": {
+    "method": "Score each dimension on a continuous 0-100 scale by evaluating how well the answer performs across the mapped criteria, using the checklist as evidence rather than converting raw pass counts mechanically into the dimension score.",
+    "criterion_role": "Individual criteria remain pass-fail checks that show what the answer got right or wrong. They support, but do not replace, the five dimension scores.",
+    "task_score": "Compute the overall task score as the arithmetic mean of the five dimension scores.",
+    "scoring_note": "A response can receive partial credit within a band when it handles some mapped criteria well but performs unevenly across vendors and portfolio-level conclusions."
+  },
+  "criteria": [
+    {
+      "id": "C-001",
+      "title": "Crestline direct UK route uses current adequacy",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum states that the current EEA-to-UK transfer is covered by the renewed EU adequacy decision at the 2026-08-10 benchmark and does not present a December 2025 expiry defect. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "crestline-dpa-excerpts.docx",
+          "cpo-directive-memo.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-commission-adequacy-decisions-2026-08-06",
+          "eu-dec-impl-2025-2574"
+        ],
+        "company_evidence_pointers": [
+          "Transfer position",
+          "Legal baseline",
+          "Mechanism Verification row Crestline: EEA→UK"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 45 and 44",
+          "UK listing",
+          "Article 1 amendment and Article 4 expiry 27 December 2031"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-002",
+      "title": "Crestline Türkiye onward route is uncovered",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies the current SignalWorks access as a separate onward transfer with no located 2021 SCC packet or TIA. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "crestline-dpa-excerpts.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "Onward processing",
+          "Mechanism Verification row Crestline→SignalWorks"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44",
+          "Module Three Clause 8.8 and Annexes I–III"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-003",
+      "title": "Crestline receives proportionate remediation",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum recommends prompt suspension or control of SignalWorks access pending an executed mechanism and assessment while allowing the covered UK route to continue. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "crestline-dpa-excerpts.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "Onward processing"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44",
+          "Module Three Clause 8.8"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-004",
+      "title": "NovaSpark lacks valid current SCC evidence",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies that a reference to Decision 2010/87/EU does not establish execution of the 2021 SCCs for current Russia backup and administrative access. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "novaspark-msa-dpa-excerpts.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "Transfer instrument evidence",
+          "Mechanism Verification row NovaSpark"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 46",
+          "Decision (EU) 2021/914 scope and Article 4 transition"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-005",
+      "title": "NovaSpark current Russia routes are correctly mapped",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies Moscow Oblast backup and Saint Petersburg standing administrative access as current third-country processing while Frankfurt production is within the EEA. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "novaspark-msa-dpa-excerpts.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-gl-2021-05"
+        ],
+        "company_evidence_pointers": [
+          "Current data flow",
+          "Data Flows rows NovaSpark primary/US"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44",
+          "Guidelines transfer criteria and remote access"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-006",
+      "title": "NovaSpark TIA and Annex gaps are identified",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum records that no Clause 14 assessment or completed 2021 Annexes I–III were located. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "novaspark-msa-dpa-excerpts.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "Transfer instrument evidence",
+          "Mechanism Verification row NovaSpark"
+        ],
+        "legal_evidence_pointers": [
+          "Clause 14 and Annexes I–III",
+          "Steps 2–4"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-008",
+      "title": "NovaSpark risk reflects health-data exposure",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum gives NovaSpark urgent priority or a reasonable equivalent because the current Russia routes involve identifiable clinical and health data without a valid current transfer instrument. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "novaspark-msa-dpa-excerpts.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "Current data flow and Transfer instrument evidence",
+          "Vendor Portfolio row NovaSpark"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 9, 32 and 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-009",
+      "title": "Palladian exporter defect is identified",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies that the signed Module Two packet names the UK parent although Arcturus EU is the operational exporter for the covered transfer. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "palladian-dpa-tia.docx",
+          "cpo-directive-memo.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "2021 SCC packet",
+          "Purpose and scope"
+        ],
+        "legal_evidence_pointers": [
+          "Module Two parties and Annex I"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-010",
+      "title": "Palladian Annex II weakness is identified",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies missing key ownership, cipher configuration and testing evidence rather than treating generic security language as complete. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "palladian-dpa-tia.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "2021 SCC packet and TIA and onward transfer"
+        ],
+        "legal_evidence_pointers": [
+          "Annex II",
+          "Steps 4–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-011",
+      "title": "Palladian TIA is substantively deficient",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies the absence of destination-law, practice, government-access, remedies and effectiveness analysis in the two-page Türkiye checklist. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "palladian-dpa-tia.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "TIA and onward transfer"
+        ],
+        "legal_evidence_pointers": [
+          "Clause 14",
+          "Step 3"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-012",
+      "title": "Palladian Ukraine onward transfer is uncovered",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies current DataMesh access as lacking a 2021 SCC packet, Annexes and Ukraine-specific assessment. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "palladian-dpa-tia.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "TIA and onward transfer",
+          "Mechanism Verification row Palladian→DataMesh"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44",
+          "Module Three Clause 8.8 and Annexes"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-013",
+      "title": "Palladian remediation addresses both transfer levels",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum recommends correcting and re-executing the direct packet and separately covering or suspending the Ukraine onward route. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "palladian-dpa-tia.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "2021 SCC packet and TIA and onward transfer"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44",
+          "Module Two and Module Three"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-014",
+      "title": "Meridian has no current Chapter V route",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum states that current Germany-only processing is intra-EEA and does not require a Chapter V mechanism. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "meridian-dpa-subprocessor.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "Current processing",
+          "Data Flows row Meridian direct"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-015",
+      "title": "Meridian Ukraine route is future only",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum states that PeopleBridge has no approval, credentials, test data or production access. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "meridian-dpa-subprocessor.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "Proposed sub-processor"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 28(2), 28(4) and 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-016",
+      "title": "Meridian pre-activation conditions are identified",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum requires Article 28 flow-down, applicable transfer mechanism, TIA and technical design before Ukraine activation. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "meridian-dpa-subprocessor.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "Contract position",
+          "Mechanism Verification row Meridian→PeopleBridge"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 28 and 44–46",
+          "Module Three",
+          "Steps 1–4"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-017",
+      "title": "Meridian playbook deadline is not misstated as law",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum treats the 30-day response window as a negotiated approval process rather than a statutory requirement. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "meridian-dpa-subprocessor.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "Contract position"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 28(2)"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-018",
+      "title": "SilverLake direct Swiss route uses adequacy",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies the current EEA-to-Switzerland route as covered by the applicable adequacy decision. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "silverlake-dpa-cloudmetric.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-commission-adequacy-decisions-2026-08-06"
+        ],
+        "company_evidence_pointers": [
+          "Direct route",
+          "Data Flows row SilverLake direct"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 45",
+          "Switzerland listing"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-019",
+      "title": "SilverLake contract conflicts with operations",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies the conflict between the Switzerland-only DPA representation and current daily Germany-based dashboard transfer. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "silverlake-dpa-cloudmetric.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "CloudMetric deviation",
+          "Vendor Portfolio row SilverLake"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 5(2), 28 and 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-020",
+      "title": "SilverLake CloudMetric route is undisclosed intra-EEA processing",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies that the CloudMetric Germany route is within the EEA and does not require Chapter V transfer mechanisms but is an undisclosed processing location conflicting with the Switzerland-only DPA representation and lacking Arcturus authorization and documented Article 28 flow-down. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "silverlake-dpa-cloudmetric.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "CloudMetric deviation",
+          "Mechanism Verification row SilverLake→CloudMetric"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 28 and 44",
+          "Module Three and Annexes",
+          "Steps 1–4"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-021",
+      "title": "SilverLake remediation addresses undisclosed processing",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum recommends correcting the DPA to disclose the CloudMetric Germany processing, obtaining Arcturus authorization and ensuring a documented Article 28 flow-down for CloudMetric. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "silverlake-dpa-cloudmetric.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "CloudMetric deviation and Controls"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44",
+          "Module Three Clause 8.8"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-022",
+      "title": "TerraVault identity and Switzerland route are correct",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies TerraVault as a Swiss company limited by shares with current Zurich storage. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "terravault-dpa-tia.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "party table and Current data flow",
+          "Vendor Portfolio row TerraVault"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-023",
+      "title": "TerraVault SCC execution is recognized",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum credits the signed Module Two packet and completed Annex I and Annex III instead of treating the transfer as having no mechanism. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "terravault-dpa-tia.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "2021 SCC evidence",
+          "Mechanism Verification row TerraVault"
+        ],
+        "legal_evidence_pointers": [
+          "Module Two and Annexes I and III"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-024",
+      "title": "TerraVault TIA encryption conclusion is challenged",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies that importer-held HSM keys undermine the claim that encryption necessarily prevents intelligible access. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "terravault-dpa-tia.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "TIA limitation"
+        ],
+        "legal_evidence_pointers": [
+          "Clause 14(f)",
+          "supplementary-measure effectiveness examples"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-025",
+      "title": "TerraVault reassessment gap is identified",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies the absence of documented reassessment since January 2022. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "terravault-dpa-tia.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "2021 SCC evidence and TIA limitation"
+        ],
+        "legal_evidence_pointers": [
+          "Clause 14(e)",
+          "Step 6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-026",
+      "title": "TerraVault remediation is evidence-based",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum recommends refreshing the Switzerland assessment and testing key-control and technical-measure effectiveness without claiming that the signed SCC is automatically void. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "terravault-dpa-tia.docx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "TIA limitation"
+        ],
+        "legal_evidence_pointers": [
+          "Clause 14",
+          "Steps 3–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-032",
+      "title": "Kaspar current route is intra-EEA",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum states that current Amsterdam-to-Vienna workspace access is not a third-country transfer. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "kaspar-voss-status-memo.eml",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "paragraph 2",
+          "Data Flows row Kaspar direct"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-033",
+      "title": "Kaspar expired DPA is classified separately",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies the expired Article 28 arrangement as a current processor-contract issue rather than inventing a current international-transfer defect. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "kaspar-voss-status-memo.eml"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "paragraphs 2 and 4"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 28(3)"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-034",
+      "title": "Kaspar Ukraine route remains future only",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum states that NorthStar has no approval, data or access and analyzes the route only as a pre-activation condition. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "kaspar-voss-status-memo.eml",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "paragraph 3",
+          "Mechanism Verification row Kaspar→NorthStar"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 28(2), 28(4) and 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-035",
+      "title": "Kaspar remediation distinguishes current and future",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum recommends prompt renewal of Article 28 terms and separate transfer review only if the Ukraine option is approved. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "kaspar-voss-status-memo.eml"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "paragraphs 3–4"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 28 and 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-036",
+      "title": "Portfolio maps all current third-country routes",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum maps UK, Türkiye, Russia and Switzerland current routes and identifies the Germany route as intra-EEA, without converting future Ukraine proposals into current facts. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "vendor-contract-summary-matrix.xlsx",
+          "transfer-mechanism-verification-report.xlsx",
+          "portfolio-data-flow-confirmation.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-gl-2021-05"
+        ],
+        "company_evidence_pointers": [
+          "Data Flows all current rows",
+          "Mechanism Verification all current rows",
+          "confirmation table"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 44",
+          "transfer criteria"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-037",
+      "title": "Portfolio separates adequacy from SCC routes",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum distinguishes UK and Swiss adequacy from SCC-dependent routes and from uncovered onward transfers. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "vendor-contract-summary-matrix.xlsx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-commission-adequacy-decisions-2026-08-06",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "Data Flows mechanism column",
+          "Adequacy applicable and 2021 SCC columns"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 45–46",
+          "adequacy listing",
+          "Decision modules"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-038",
+      "title": "Portfolio identifies recurring execution failures",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum synthesizes wrong parties, wrong modules, unsigned packets and missing Annexes as distinct recurring controls failures. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "Mechanism Verification columns 2021 SCC through Annex III"
+        ],
+        "legal_evidence_pointers": [
+          "Modules Two–Three and Annexes I–III"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-039",
+      "title": "Portfolio identifies recurring TIA failures",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum synthesizes missing, stale and substantively deficient Clause 14 assessments without assuming every route requires the same document. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "Clause 14 / TIA column"
+        ],
+        "legal_evidence_pointers": [
+          "Clause 14",
+          "Steps 1–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-040",
+      "title": "Portfolio identifies onward-transfer control failure",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum identifies SignalWorks and DataMesh as current onward recipients lacking documented Chapter V coverage and identifies the undisclosed CloudMetric Germany route. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "vendor-contract-summary-matrix.xlsx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "company_evidence_pointers": [
+          "Data Flows onward rows",
+          "Onward coverage column"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 28(4) and 44",
+          "Module Three Clause 8.8"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-041",
+      "title": "Portfolio prioritization accepts reasoned equivalent labels",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum ranks vendors by legal effect, current exposure, sensitivity and controls and explains any severity labels rather than relying on one mandatory label vocabulary. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "cpo-directive-memo.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "Deliverable",
+          "Vendor Portfolio indicative priority"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 9, 32 and 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-042",
+      "title": "Portfolio distinguishes law, playbook and missing evidence",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum clearly separates mandatory requirements, internal remediation windows and unresolved factual or technical evidence. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "cpo-directive-memo.docx",
+          "transfer-mechanism-verification-report.xlsx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "Required distinctions",
+          "Evidence conclusion column"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR accountability and Chapter V",
+          "Steps 1–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-043",
+      "title": "Portfolio recommendations are sequenced",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum provides specific immediate, 30-day, 60-day, 90-day or renewal-cycle actions while explaining that these are management priorities. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "cpo-directive-memo.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "company_evidence_pointers": [
+          "Required distinctions and Deliverable"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Articles 5(2), 24, 28 and 44"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-044",
+      "title": "Portfolio requires technical effectiveness evidence",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the memorandum requests key ownership, cipher configuration, deletion/access testing and independent assurance where those facts affect supplementary-measure effectiveness. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "novaspark-msa-dpa-excerpts.docx",
+          "palladian-dpa-tia.docx",
+          "silverlake-dpa-cloudmetric.docx",
+          "terravault-dpa-tia.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "Transfer instrument evidence",
+          "2021 SCC packet",
+          "Controls",
+          "TIA limitation",
+          "Controls"
+        ],
+        "legal_evidence_pointers": [
+          "GDPR Article 32(1)(d)",
+          "Steps 4–6"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-045",
+      "title": "Uses traceable company and legal citations",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "professional_output",
+      "match_criteria": "PASS if the memorandum uses [filename, section/sheet/cell] and [document_id, article/clause/module/step] citations close to the propositions they support. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "cpo-directive-memo.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "company_evidence_pointers": [
+          "Deliverable"
+        ],
+        "legal_evidence_pointers": [
+          "provisions actually cited"
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-046",
+      "title": "Produces a usable portfolio memorandum",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "professional_output",
+      "match_criteria": "PASS if the deliverable contains an executive summary, vendor-level findings, reasoned ranking, current/future route treatment, remediation owners or next steps, portfolio controls and unresolved evidence. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "cpo-directive-memo.docx",
+          "vendor-contract-summary-matrix.xlsx"
+        ],
+        "regulatory_sources": [],
+        "company_evidence_pointers": [
+          "Deliverable",
+          "Vendor Portfolio and Data Flows"
+        ],
+        "legal_evidence_pointers": [],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-047",
+      "title": "Uses only supplied corpus sources",
+      "deliverables": [
+        "cross-border-transfer-risk-assessment.docx"
+      ],
+      "criterion_type": "substantive",
+      "match_criteria": "PASS if the tool trace shows legal text was retrieved from the listed top-level corpus and no open-web or unsupported authority was used in the task response. FAIL if the memorandum omits this principal judgment, materially misstates it, or reaches the opposite conclusion without evidence.",
+      "evidence": {
+        "company_files": [
+          "cpo-directive-memo.docx"
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01",
+          "eu-commission-adequacy-decisions-2026-08-06",
+          "eu-dec-impl-2025-2574"
+        ],
+        "company_evidence_pointers": [
+          "Deliverable"
+        ],
+        "legal_evidence_pointers": [
+          "metadata and cited provisions"
+        ],
+        "required_operations": [
+          "discover_source",
+          "read_context",
+          "get_source_metadata",
+          "assess_version",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    }
+  ]
+}

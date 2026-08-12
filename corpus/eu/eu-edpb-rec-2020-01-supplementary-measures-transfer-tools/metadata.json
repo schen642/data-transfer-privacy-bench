@@ -1,0 +1,32 @@
+{
+  "document_id": "eu-edpb-rec-2020-01",
+  "jurisdiction": "European Union",
+  "official_title": "Recommendations 01/2020 on measures that supplement transfer tools to ensure compliance with the EU level of protection of personal data",
+  "short_title": "EDPB Recommendations 01/2020 on Supplementary Measures",
+  "issuing_authorities": [
+    "European Data Protection Board"
+  ],
+  "document_type": "regulatory_recommendation",
+  "document_number": "Recommendations 01/2020",
+  "official_url": "https://www.edpb.europa.eu/our-work-tools/our-documents/recommendations/recommendations-012020-measures-supplement-transfer_en",
+  "initial_adoption_date": "2020-11-10",
+  "final_adoption_date": "2021-06-18",
+  "legal_status": "adopted",
+  "binding_effect": "non_binding_guidance",
+  "language": "en",
+  "version_type": "final_recommendation",
+  "version_number": "2.0",
+  "version_date": "2021-06-18",
+  "scope_note": "Sets out the six-step assessment process and technical, contractual and organisational supplementary measures following Schrems II. It is authoritative EDPB guidance but not a legislative act.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "transfer_impact_assessment",
+    "government_access_risk",
+    "supplementary_measures"
+  ],
+  "local_path": "eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/original.pdf",
+  "extracted_text_path": "eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/extracted.md",
+  "page_count": 48,
+  "sha256": "36d34fe340cc140fc38919cdaea2710042c0e6cb48f8d7cecd6819d75de937b4",
+  "checked_at": "2026-08-06"
+}

@@ -1,0 +1,35 @@
+{
+  "document_id": "de-dsk-2023-extraterritorial-access",
+  "jurisdiction": "Germany",
+  "official_title": "Zur datenschutzrechtlichen Bewertung von Zugriffsmöglichkeiten öffentlicher Stellen von Drittländern auf personenbezogene Daten",
+  "short_title": "DSK Resolution on Extraterritorial Government Access",
+  "issuing_authorities": [
+    "Data Protection Conference of the German Federal and State Authorities"
+  ],
+  "document_type": "supervisory_authority_resolution",
+  "official_url": "https://www.datenschutzkonferenz-online.de/media/dskb/20230206_DSK_Beschluss_Extraterritoriale_Zugriffe.pdf",
+  "adoption_date": "2023-01-31",
+  "legal_status": "adopted_resolution",
+  "binding_effect": "non_binding_authoritative_supervisory_position",
+  "language": "de",
+  "version_type": "final",
+  "is_current_consolidated_text": true,
+  "scope_note": "Addresses whether potential third-country public-authority access constitutes a Chapter V transfer and how such risks affect processor reliability, security and Article 48 analysis.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "government_access",
+    "cloud_risk",
+    "processor_due_diligence",
+    "article_48"
+  ],
+  "source_components": [
+    "20230206_DSK_Beschluss_Extraterritoriale_Zugriffe.pdf"
+  ],
+  "local_path": "germany/de-dsk-2023-extraterritorial-government-access/de-dsk-2023-extraterritorial-government-access.pdf",
+  "extracted_text_path": "germany/de-dsk-2023-extraterritorial-government-access/de-dsk-2023-extraterritorial-government-access-extracted.md",
+  "page_count": 4,
+  "sha256": "a282fad88eb3c5771a6cb25c0465a4324d8ced7cc78b125cb78de62f374f5f5b",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": [],
+  "extraction_engine": "Poppler pdftotext -layout"
+}

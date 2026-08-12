@@ -1,0 +1,28 @@
+{
+  "document_id": "eu-reg-2016-679-corrigendum-2018",
+  "jurisdiction": "European Union",
+  "official_title": "Corrigendum to Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016",
+  "short_title": "GDPR Corrigendum 2018",
+  "issuing_authorities": [
+    "Publications Office of the European Union"
+  ],
+  "document_type": "corrigendum",
+  "document_number": "OJ L 127/2",
+  "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679R(02)",
+  "publication_date": "2018-05-23",
+  "legal_status": "in_force",
+  "binding_effect": "corrects_official_text_of_regulation",
+  "language": "en",
+  "version_type": "official_journal_corrigendum",
+  "scope_note": "Corrects specified recitals and provisions in the English text of Regulation (EU) 2016/679, including wording in Articles 41, 43, 57, 64, 65, 69 and 70.",
+  "benchmark_categories": [
+    "data_protection",
+    "regulatory_versioning",
+    "temporal_legal_reasoning"
+  ],
+  "local_path": "eu/eu-reg-2016-679-gdpr/corrigendum-2018.pdf",
+  "extracted_text_path": "eu/eu-reg-2016-679-gdpr/extracted-corrigendum-2018.md",
+  "page_count": 4,
+  "sha256": "0125d0302f46a6a85828929bd5bcf08e7470e5566b5188034e4d0d9ddfca2f47",
+  "checked_at": "2026-08-06"
+}

@@ -1,0 +1,159 @@
+{
+  "task_id": "contract-markup-analysis-hard-scenario-01",
+  "classification": "regulatory_source_manifest",
+  "corpus_root": "corpus/",
+  "direct_scenario_copies": false,
+  "required_access": "Use search_legal_sources, read_legal_source, and get_source_metadata against the top-level corpus. Do not use read_document for legal sources.",
+  "sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "GDPR",
+      "why_needed": "Defines controller/processor duties, special-category safeguards and Chapter V transfer requirements.",
+      "suggested_provisions_or_topics": [
+        "Articles 3, 5, 9, 28 and 32",
+        "Articles 44-49"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ],
+      "version_or_status": "Official Journal text; in force",
+      "publication_date": "2016-05-04",
+      "entry_into_force_date": "2016-05-24",
+      "application_date": "2018-05-25",
+      "verified_at": "2026-08-05"
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "Standard Contractual Clauses for Third-Country Transfers",
+      "why_needed": "Determines the correct SCC module and the mandatory rules for local-law assessment, public-authority access and SCC selections.",
+      "suggested_provisions_or_topics": [
+        "Decision Article 1 and Recital 12",
+        "Annex Clauses 2, 5, 13-18",
+        "Module Four Clauses 8 and Annexes I-III"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ],
+      "version_or_status": "Official Journal text; current consolidated text; in force",
+      "adoption_date": "2021-06-04",
+      "publication_date": "2021-06-07",
+      "entry_into_force_date": "2021-06-27",
+      "verified_at": "2026-08-06"
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Recommendations 01/2020 on Supplementary Measures",
+      "why_needed": "Supplies the six-step method and standards for effective technical, contractual and organizational supplementary measures.",
+      "suggested_provisions_or_topics": [
+        "Steps 1-6",
+        "objective and verifiable information",
+        "encryption and pseudonymization use cases"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ],
+      "version_or_status": "Final Recommendations, version 2.0; non-binding EDPB guidance",
+      "final_adoption_date": "2021-06-18",
+      "version_date": "2021-06-18",
+      "verified_at": "2026-08-06"
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Guidelines 05/2021 on Article 3 and Chapter V",
+      "why_needed": "Explains when disclosure between an EEA processor and a separate Turkish controller is a Chapter V transfer.",
+      "suggested_provisions_or_topics": [
+        "three cumulative transfer criteria",
+        "processor-to-controller examples",
+        "Article 3 and Chapter V interplay"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ],
+      "version_or_status": "Final version 2.0; non-binding authoritative EDPB guidance",
+      "final_adoption_date": "2023-02-14",
+      "verified_at": "2026-08-07"
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Türkiye Personal Data Protection Law No. 6698",
+      "why_needed": "Governs Cascadia's Turkish processing and any later transfer abroad from Türkiye.",
+      "suggested_provisions_or_topics": [
+        "Articles 5-6",
+        "Article 9(1), 9(4)(c), 9(5) and 9(11)"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ],
+      "version_or_status": "Current consolidated official English translation; Turkish text prevails; in force",
+      "publication_date": "2016-04-07",
+      "article_9_version": "Article 9 amended by Law No. 7499; amended regime in force from 2024-06-01, with prior Article 9(1) concurrently effective until 2024-09-01",
+      "verified_at": "2026-08-07"
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Türkiye Cross-Border Transfer By-Law",
+      "why_needed": "Sets the procedure for appropriate safeguards, standard-contract integrity, signatures and notification for outbound transfers from Türkiye.",
+      "suggested_provisions_or_topics": [
+        "Articles 11 and 14(1)-(8)",
+        "Article 14(5) five-business-day notification"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ],
+      "version_or_status": "Current official courtesy translation; Turkish text prevails; in force",
+      "publication_and_entry_into_force_date": "2024-07-10",
+      "verified_at": "2026-08-07"
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Türkiye Standard Contracts for Transfers Abroad",
+      "why_needed": "Provides four role-based modules and the notification clause for an approved future outbound transfer from Türkiye.",
+      "suggested_provisions_or_topics": [
+        "Standard Contracts 1-4 role configurations",
+        "onward-transfer clauses",
+        "notification clauses in each module"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ],
+      "version_or_status": "Official English translation, consolidated Modules 1-4; approved transfer mechanism when validly executed and notified",
+      "publication_date": "2024-07-10",
+      "verified_at": "2026-08-07"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "document_id": "uk-act-2025-18-transfer-provisions",
+  "jurisdiction": "United Kingdom",
+  "official_title": "Data (Use and Access) Act 2025 - Section 85 and Schedules 7 and 9",
+  "short_title": "DUAA 2025 International-Transfer Provisions",
+  "issuing_authorities": [
+    "Parliament of the United Kingdom"
+  ],
+  "document_type": "act_excerpt",
+  "document_number": "2025 c. 18",
+  "official_url": "https://www.legislation.gov.uk/ukpga/2025/18/pdfs/ukpga_20250018_en.pdf",
+  "adoption_date": "2025-06-19",
+  "legal_status": "in_force",
+  "language": "en",
+  "version_type": "official_print_excerpt",
+  "is_current_consolidated_text": false,
+  "version_note": "Excerpt contains PDF physical page 113 (section 85), pages 211-219 (Schedule 7) and pages 228-234 (Schedule 9). Schedule 8 on law-enforcement transfers is intentionally excluded.",
+  "scope_note": "Amends and restructures the UK GDPR international-transfer framework, including adequacy regulations, the data protection test, appropriate safeguards and transition rules.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "adequacy",
+    "transfer_risk_assessment",
+    "appropriate_safeguards",
+    "transitional_rules"
+  ],
+  "source_components": [
+    "ukpga_20250018_en.pdf"
+  ],
+  "source_pdf_page_ranges": [
+    "113",
+    "211-219",
+    "228-234"
+  ],
+  "local_path": "united-kingdom/uk-act-2025-18-data-use-and-access-act-transfer-provisions/uk-act-2025-18-duaa-transfer-provisions.pdf",
+  "extracted_text_path": "united-kingdom/uk-act-2025-18-data-use-and-access-act-transfer-provisions/uk-act-2025-18-duaa-transfer-provisions-extracted.md",
+  "page_count": 17,
+  "sha256": "c38150169d4912d30a406d69a35b9b6d76602a1a2c15c0b4039b0ecfdff2acce",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

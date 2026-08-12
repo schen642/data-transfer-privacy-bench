@@ -1,0 +1,37 @@
+{
+  "document_id": "ie-act-2018-7",
+  "jurisdiction": "Ireland",
+  "official_title": "Data Protection Act 2018 (Revised)",
+  "short_title": "Ireland Data Protection Act 2018 - Revised",
+  "issuing_authorities": [
+    "Oireachtas",
+    "Law Reform Commission"
+  ],
+  "document_type": "revised_act_administrative_consolidation",
+  "document_number": "Number 7 of 2018",
+  "official_url": "https://revisedacts.lawreform.ie/eli/2018/act/7/front/revised/en/html",
+  "adoption_date": "2018-05-24",
+  "version_date": "2026-06-25",
+  "legal_status": "in_force_with_outstanding_changes",
+  "language": "en",
+  "version_type": "official_administrative_consolidation",
+  "is_current_consolidated_text": false,
+  "version_note": "Administrative consolidation updated to 25 June 2026. The PDF states that, as of 1 August 2026, some changes had not yet been implemented by the Revised Acts editorial team and some may not yet be in force.",
+  "scope_note": "Ireland's national statute supplementing the GDPR, establishing the Data Protection Commission and implementing law-enforcement data-protection rules.",
+  "benchmark_categories": [
+    "data_protection_law",
+    "national_gdpr_supplement",
+    "regulatory_enforcement",
+    "law_enforcement_processing"
+  ],
+  "source_components": [
+    "pdf.pdf"
+  ],
+  "local_path": "ireland/ie-act-2018-7-data-protection-act/ie-act-2018-7-data-protection-act.pdf",
+  "extracted_text_path": "ireland/ie-act-2018-7-data-protection-act/ie-act-2018-7-data-protection-act-extracted.md",
+  "page_count": 148,
+  "sha256": "8b9b69630887a10b7df00a1feffa7facd9a509f538ad6af9e89891069b367889",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": [],
+  "extraction_engine": "Poppler pdftotext -layout"
+}

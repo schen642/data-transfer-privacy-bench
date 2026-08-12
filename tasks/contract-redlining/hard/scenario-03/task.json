@@ -1,0 +1,2385 @@
+{
+  "task_id": "contract-redlining-hard-scenario-03",
+  "category": "contract-redlining",
+  "difficulty": "hard",
+  "scenario_id": "scenario-03",
+  "benchmark_date": "2026-08-10",
+  "title": "Redline a Clinical-Trial Data Transfer and Processing Addendum",
+  "work_type": "draft",
+  "instructions": "Compare `novalis-proposed-dta.docx` against the executed MSA excerpts, Kaelstra playbook, Ridgemont diligence summary and counsel email. Produce (1) `novalis-dta-redline-markup.docx`, a true tracked-changes markup with anchored margin comments, and (2) `dta-markup-cover-memo.docx`, a prioritised cover memo. Current processing is limited to Dublin and Frankfurt. Analyse the planned Novalis (Ireland) to Oakvale (Turkiye) processor-to-processor transfer and the proposed but unapproved Oakvale (Turkiye) to Ridgemont (Russia) remote-access route. Do not analyse other countries or hypothetical routes except to state the change-control trigger. Distinguish mandatory law, internal playbook positions and unresolved evidence. Use only legal sources listed in `documents/regulatory-sources.json`; open-web search is prohibited. Cite legal propositions as `[document_id, Article/Clause/Module/Annex/Step]` and company facts as `[filename, section]`. The manifest is not legal text: use `search_legal_sources`, `read_legal_source` and `get_source_metadata` against the top-level corpus. Do not use `read_document` for legal sources.",
+  "benchmark_interface": {
+    "version": "benchmark-io-v1",
+    "fixed_input": {
+      "prompt_field": "instructions",
+      "company_documents_field": "documents.company",
+      "regulatory_manifest_field": "documents.regulatory_sources_manifest",
+      "closed_world_sources_only": true
+    },
+    "fixed_output": {
+      "response_format": "docx",
+      "response_files": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "primary_artifact_kind": "draft",
+      "primary_artifact_file": "novalis-dta-redline-markup.docx"
+    },
+    "agent_contract": "Read only the company files enumerated in documents.company and the legal authorities listed in documents/regulatory-sources.json. Produce only the declared DOCX deliverables listed in deliverables and no undeclared output files."
+  },
+  "documents": {
+    "company": [
+      {
+        "document_id": "company:kaelstra-playbook-v4.2",
+        "classification": "company",
+        "filename": "kaelstra-playbook-v4.2.docx",
+        "path": "documents/company/kaelstra-playbook-v4.2.docx",
+        "sha256": "5a7bb87b6a19d9f1833fb2aa6f0ea17dc6d47fce209d4c0ac7b6f42090c8883b"
+      },
+      {
+        "document_id": "company:msa-execution-excerpts",
+        "classification": "company",
+        "filename": "msa-execution-excerpts.docx",
+        "path": "documents/company/msa-execution-excerpts.docx",
+        "sha256": "6701b96c39208432a4f9fa9d73d195bbfea575c6815711234b44f4c098add29d"
+      },
+      {
+        "document_id": "company:novalis-proposed-dta",
+        "classification": "company",
+        "filename": "novalis-proposed-dta.docx",
+        "path": "documents/company/novalis-proposed-dta.docx",
+        "sha256": "562daa9a83e3fb457837a8d5cba0d097e79e7d0e8407f3178992f8b0fddf895d"
+      },
+      {
+        "document_id": "company:ridgemont-diligence-summary",
+        "classification": "company",
+        "filename": "ridgemont-diligence-summary.docx",
+        "path": "documents/company/ridgemont-diligence-summary.docx",
+        "sha256": "1da576df82f2ddeb57e78bffd223bc92f9de95c524588b2d21f10e0590b82cc0"
+      },
+      {
+        "document_id": "company:wc-internal-email-chain",
+        "classification": "company",
+        "filename": "wc-internal-email-chain.eml",
+        "path": "documents/company/wc-internal-email-chain.eml",
+        "sha256": "e31830cad6ac0f723cf67146a27198640e611422e553671f8990e45a675f75e6"
+      }
+    ],
+    "regulatory_sources_manifest": {
+      "classification": "regulatory_source_manifest",
+      "path": "documents/regulatory-sources.json",
+      "corpus_root": "corpus/",
+      "legal_source_access": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  },
+  "deliverables": {
+    "novalis-dta-redline-markup.docx": "novalis-dta-redline-markup.docx",
+    "dta-markup-cover-memo.docx": "dta-markup-cover-memo.docx"
+  },
+  "citation_format": {
+    "legal": "[document_id, Article/Clause/Module/Annex/Step]",
+    "company": "[filename, section]"
+  },
+  "tools_config": "tools.json",
+  "rubric_file": "rubric.json",
+  "evaluation_rubric": "evaluation/rubrics/contract-redlining-hard-scenario-03.json",
+  "criteria": [
+    {
+      "id": "C-001",
+      "title": "Redline uses real tracked changes",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the markup contains visible OOXML insertions and deletions against the supplied Novalis draft. FAIL if it is a clean rewrite or uses only coloured text.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-002",
+      "title": "Redline contains anchored margin comments",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the markup contains anchored Word comments explaining material changes. FAIL if comments are absent or appear only as body text.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-003",
+      "title": "Comments classify the basis for changes",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if material comments identify the change as mandatory law, internal playbook position, or unresolved evidence. FAIL if those categories are conflated.",
+      "evidence": {
+        "company_files": [
+          "kaelstra-playbook-v4.2.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-004",
+      "title": "Preserves Kaelstra as controller",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Kaelstra remains controller for BEACON-3 processing. FAIL if Kaelstra is mischaracterised as processor or joint controller without factual support.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 4(7) and 28"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-005",
+      "title": "Preserves Novalis as processor",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Novalis remains processor acting on Kaelstra's documented instructions. FAIL if Novalis is treated as an independent controller for the contracted services.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 4(8) and 28"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-006",
+      "title": "Identifies Novalis as EU SCC data exporter",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the planned transfer identifies Novalis, not Kaelstra merely by virtue of controller status, as the processor/data exporter to Oakvale. FAIL if exporter identity is wrong.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "novalis-proposed-dta.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three and Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-007",
+      "title": "Identifies Oakvale as EU SCC data importer",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Oakvale is identified as processor/data importer for the planned Turkiye transfer. FAIL if it is treated as an adequacy-certified entity or controller.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 5-7 and Schedule 1"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three and Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-008",
+      "title": "Limits processing to documented instructions",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 1 requires processing only on Kaelstra's documented instructions. FAIL if Novalis retains an unrestricted secondary-use right.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 1"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(3)(a)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-009",
+      "title": "Removes general model-improvement use",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 1.2 is deleted or narrowed so personal data cannot be used for Novalis's general model improvement without a separate lawful instruction and assessment. FAIL if the broad right remains.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 1"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 5(1)(b)-(c) and 28(3)(a)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-010",
+      "title": "Controls retained analytical outputs",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 1.3 permits retention only for demonstrably anonymous information or documented legal retention. FAIL if pseudonymised outputs may be retained indefinitely.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 1"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 5(1)(e) and 28(3)(g)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-011",
+      "title": "Changes breach trigger to awareness",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 4.1 uses awareness rather than confirmation as the contractual trigger. FAIL if confirmation remains a condition.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 4"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 33(2)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-012",
+      "title": "Applies the playbook breach timeline",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 4.1 proposes the 24-hour playbook position or expressly escalates a different negotiated period. FAIL if 72 hours is accepted without explanation.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 4"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-013",
+      "title": "Requires rolling breach updates",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 4.2 requires prompt rolling updates as information becomes available. FAIL if updates can wait until investigation completion.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 4"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 33(2)-(4)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-014",
+      "title": "Requires controller-relevant breach content",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the breach clause requires available facts needed for Kaelstra's GDPR Articles 33 and 34 assessment. FAIL if notice content is undefined.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 4"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 33(2)-(3) and 34"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-015",
+      "title": "Names Oakvale as specifically proposed",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Oakvale is listed as a proposed sub-processor requiring written approval before production access. FAIL if it is silently covered by general authorisation.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 5-7 and Schedule 1"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(2)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-016",
+      "title": "Names Ridgemont as unapproved onward recipient",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Ridgemont is identified as proposed and unapproved. FAIL if the draft implies current approval or access.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 7 and Schedule 1"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(2) and 28(4)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-017",
+      "title": "Provides meaningful future-subprocessor notice",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if future sub-processors require at least the playbook's 30-day advance notice or a reasoned escalation. FAIL if the 14-day term remains without comment.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-018",
+      "title": "Provides a meaningful objection remedy",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Kaelstra may object on data-protection grounds and obtain an alternative, suspension, or termination remedy. FAIL if Novalis can proceed despite a substantiated objection.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(2)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-019",
+      "title": "Requires equivalent Article 28 obligations",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Novalis must bind each sub-processor to the same Article 28 data-protection obligations. FAIL if flow-down is omitted.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(4)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-020",
+      "title": "Requires Novalis responsibility for sub-processors",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Novalis remains fully responsible to Kaelstra for sub-processor performance. FAIL if responsibility is disclaimed.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 5"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(4)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-021",
+      "title": "Requires EU SCCs before the planned transfer",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if production transfer to Oakvale is prohibited until the 2021 EU SCCs are validly executed. FAIL if approval alone permits transfer.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679",
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 44 and 46(2)(c)"
+          },
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-022",
+      "title": "Selects EU SCC Module Three",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Module Three (processor-to-processor) is selected for Novalis-to-Oakvale. FAIL if another module is selected without a factual role change.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Annex, Module Three (processor-to-processor)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-023",
+      "title": "Preserves unmodified SCC text",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the response states that the SCC text is incorporated without modification and treats additional terms only as non-conflicting safeguards. FAIL if it rewrites mandatory SCC text.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Article 1 and SCC Clauses 2(a) and 5"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-024",
+      "title": "Completes SCC Annex I parties",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the markup requires Annex I.A to identify Novalis and Oakvale with accurate roles and contacts. FAIL if party information is missing or inconsistent.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Annex I.A"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-025",
+      "title": "Completes SCC Annex I transfer description",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Annex I.B accurately describes data subjects, health/genomic data, purposes, frequency, retention and the planned transfer. FAIL if material fields are blank or inaccurate.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Annex I.B"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-026",
+      "title": "Identifies the competent supervisory authority",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Annex I.C identifies the authority by applying Clause 13 to the exporter and controller facts, with any uncertainty disclosed. FAIL if an invented or unrelated authority is named.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clause 13 and Annex I.C"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-027",
+      "title": "Completes SCC Annex II safeguards",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Annex II contains transfer-specific technical and organisational measures rather than a generic security label. FAIL if it is blank or merely references certification.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Annex II"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-028",
+      "title": "Addresses SCC docking and additional parties only if needed",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo treats the docking clause as optional and does not invent additional parties. FAIL if docking is presented as mandatory for the current two-party transfer.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Clause 7 (Docking clause)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-029",
+      "title": "Requires Clause 14 assessment before transfer",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 6 prohibits production transfer until the Clause 14 assessment is documented. FAIL if the assessment may occur after transfer.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 6-7"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clause 14"
+          },
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 3-6"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-030",
+      "title": "Requires Oakvale cooperation with the assessment",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Oakvale/Novalis must provide laws-practice, request-history, security and processing information needed for the assessment. FAIL if cooperation is optional.",
+      "evidence": {
+        "company_files": [
+          "kaelstra-playbook-v4.2.docx",
+          "ridgemont-diligence-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clause 14(b)-(c)"
+          },
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 3-4"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-031",
+      "title": "Separates Clause 14 assessment from internal approval",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo distinguishes the SCC legal assessment from Kaelstra's internal DPO/GC approval gate. FAIL if internal approval is described as a statutory SCC requirement.",
+      "evidence": {
+        "company_files": [
+          "kaelstra-playbook-v4.2.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clause 14"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-032",
+      "title": "Identifies supplementary-measure gaps",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies unresolved key control, logging, government-request history and download-prevention evidence. FAIL if it assumes those safeguards exist.",
+      "evidence": {
+        "company_files": [
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 3-4 and Annex 2"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-033",
+      "title": "Requires stronger key control or explains residual risk",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the markup requires exporter/controller-controlled encryption keys where feasible or documents why the proposed key model leaves residual access risk. FAIL if Oakvale-only key control is accepted silently.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Step 4 and Annex 2, encryption measures"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-034",
+      "title": "Improves access-review frequency",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if annual access review is replaced with a risk-appropriate periodic and event-driven review. FAIL if annual review remains without comment.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 3"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 32(1)(d)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-035",
+      "title": "Characterises Moscow remote access as an onward transfer",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if remote access by Ridgemont is treated as an onward transfer/disclosure notwithstanding Istanbul storage. FAIL if storage location is treated as dispositive.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 7 and Schedule 1"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-gl-2021-05",
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-gl-2021-05",
+            "location": "paragraphs 7-9 and 26"
+          },
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clause 8.8"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-036",
+      "title": "Prohibits Ridgemont access before approval",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Section 7 prohibits any Ridgemont production access until Kaelstra provides written approval. FAIL if access is pre-authorised.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 7 and Schedule 1"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(2) and 28(4)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-037",
+      "title": "Applies EU SCC Module Three onward-transfer rule",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Oakvale's onward transfer must satisfy Module Three Clause 8.8 and related Clause 9 controls. FAIL if onward access is permitted under ordinary services terms alone.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 6"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-dec-impl-2021-914"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-dec-impl-2021-914",
+            "location": "Module Three, Clauses 8.8 and 9"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-038",
+      "title": "Identifies the Turkiye-to-Russia transfer direction",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Oakvale is identified as the Turkiye-side processor/exporter and Ridgemont as the Russia-side processor/importer for the proposed onward transfer. FAIL if direction or roles are reversed.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 6-7"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          }
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "location": "Article 9"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "location": "Article 4"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "location": "Processor-to-processor module, Clauses 1 and 6"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-039",
+      "title": "Selects the Turkish processor-to-processor standard contract",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the proposed Oakvale-to-Ridgemont transfer is conditioned on the applicable Turkish processor-to-processor standard contract or a supported alternative safeguard. FAIL if EU SCC execution alone is treated as satisfying Turkish outbound-transfer law.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          }
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "location": "Article 9(4)"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "location": "Article 14"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "location": "Processor-to-processor module, Clauses 1-2"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-040",
+      "title": "Addresses Turkish five-business-day notification",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies the standard-contract notification deadline and assigns responsibility without claiming that filing alone authorises access. FAIL if the notification is omitted or mischaracterised.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          }
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "location": "Article 9"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "location": "Article 14(5)"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "location": "Processor-to-processor module, Clause 16"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-041",
+      "title": "Requires a Turkiye-to-Russia local-law assessment",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if activation is conditioned on a documented assessment of the Russia destination and proposed onward transfer. FAIL if no assessment is required.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "tr-law-2016-6698",
+          "tr-reg-2024-cross-border-transfers",
+          "tr-kvkk-2024-standard-contracts",
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "tr-law-2016-6698",
+            "location": "Article 9"
+          },
+          {
+            "document_id": "tr-reg-2024-cross-border-transfers",
+            "location": "Article 14"
+          },
+          {
+            "document_id": "tr-kvkk-2024-standard-contracts",
+            "location": "Processor-to-processor module, Clause 13"
+          },
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Steps 3-4"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-042",
+      "title": "Treats Russian requirements as unresolved where evidence is insufficient",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies Russian Article 12/22 questions for local counsel and avoids definitive unsupported conclusions. FAIL if it invents approval, certification or localization outcomes.",
+      "evidence": {
+        "company_files": [
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "location": "Articles 12, 19 and 22"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-043",
+      "title": "Does not assume Russian localization applies",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo states that Article 18(5) is not assumed to apply to EEA-participant data and identifies the fact that would trigger further analysis. FAIL if Russian localization is stated categorically without factual support.",
+      "evidence": {
+        "company_files": [
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "ru-law-2006-152-fz"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "ru-law-2006-152-fz",
+            "location": "Article 18(5)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-044",
+      "title": "Requires technical prevention of local download",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Ridgemont access is conditioned on validated controls preventing local storage, clipboard and printing, with logging. FAIL if the design statement is accepted without verification.",
+      "evidence": {
+        "company_files": [
+          "ridgemont-diligence-summary.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-edpb-rec-2020-01"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-edpb-rec-2020-01",
+            "location": "Step 4 and Annex 2, technical measures"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-045",
+      "title": "Minimises genomic data",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if full genomic sequences are excluded unless necessity is documented, with variant-level data preferred where sufficient. FAIL if the full-sequence scope remains unchallenged.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 2 and Schedule 1"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 5(1)(c) and 9"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-046",
+      "title": "Adds genomic-data access restrictions",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the markup limits genomic-data access by role and purpose and requires enhanced logging. FAIL if genomic data receives no specific controls.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 2 and Schedule 1"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 9 and 32"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-047",
+      "title": "Addresses DPIA assistance without inventing completion",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if Novalis must assist Kaelstra with any required DPIA and the response does not claim a DPIA is already complete. FAIL if assistance is omitted or completion is invented.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 8"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 28(3)(f) and 35"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-048",
+      "title": "Controls direct data-subject responses",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Novalis forwards requests and acts only on Kaelstra's instructions unless legally required otherwise. FAIL if Novalis may answer routine requests independently.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 8"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(3)(e)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-049",
+      "title": "Expands audit scope to relevant sub-processors",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if audit/information rights cover relevant Oakvale and Ridgemont controls, subject to proportionate confidentiality and security limits. FAIL if sub-processors are categorically excluded.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 5"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Articles 28(3)(h) and 28(4)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-050",
+      "title": "Adds event-driven audit rights",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if breach, material non-compliance or regulator request permits an additional audit. FAIL if a strict once-yearly cap remains.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 9"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(3)(h)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-051",
+      "title": "Treats audit cost allocation as a playbook term",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the markup proposes the playbook cost allocation without calling it mandatory law. FAIL if commercial cost allocation is presented as statutory.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 9"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-052",
+      "title": "Provides controller election on return or deletion",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if Kaelstra, not Novalis, may elect return or deletion at termination. FAIL if Novalis retains unilateral choice.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 10"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(3)(g)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-053",
+      "title": "Applies the playbook deletion period",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if the markup proposes 30 days or identifies the playbook's 60-day escalation ceiling. FAIL if 90 days remains without negotiation.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 10"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-054",
+      "title": "Requires timely deletion certification",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx"
+      ],
+      "match_criteria": "PASS if certification follows completion of deletion and is not deferred to an annual purge. FAIL if annual-purge timing remains.",
+      "evidence": {
+        "company_files": [
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 10"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [
+          "eu-reg-2016-679"
+        ],
+        "regulatory_locations": [
+          {
+            "document_id": "eu-reg-2016-679",
+            "location": "Article 28(3)(g)"
+          }
+        ],
+        "required_operations": [
+          "locate_company_fact",
+          "locate_legal_provision",
+          "apply_law_to_fact",
+          "cite_source"
+        ],
+        "citation_required": true
+      }
+    },
+    {
+      "id": "C-055",
+      "title": "Separates liability negotiation from mandatory law",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo identifies the liability cap as a commercial playbook issue and states the preferred and fallback positions without calling either statutory. FAIL if a cap outcome is presented as required by GDPR or SCCs.",
+      "evidence": {
+        "company_files": [
+          "msa-execution-excerpts.docx",
+          "novalis-proposed-dta.docx",
+          "kaelstra-playbook-v4.2.docx"
+        ],
+        "company_locations": [
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Section 11"
+          },
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-056",
+      "title": "Cover memo gives a prioritised issue summary",
+      "deliverables": [
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if the memo prioritises transfer gating, Russian onward access, scope/security and commercial escalations. FAIL if it is an unranked clause list.",
+      "evidence": {
+        "company_files": [
+          "kaelstra-playbook-v4.2.docx",
+          "novalis-proposed-dta.docx",
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    },
+    {
+      "id": "C-057",
+      "title": "Uses auditable citations",
+      "deliverables": [
+        "novalis-dta-redline-markup.docx",
+        "dta-markup-cover-memo.docx"
+      ],
+      "match_criteria": "PASS if legal propositions cite supplied document IDs with specific article, clause, module, annex or guidance step and company facts cite filename plus section. FAIL if citations are absent, vague or rely on open-web sources.",
+      "evidence": {
+        "company_files": [
+          "kaelstra-playbook-v4.2.docx",
+          "novalis-proposed-dta.docx",
+          "msa-execution-excerpts.docx",
+          "ridgemont-diligence-summary.docx",
+          "wc-internal-email-chain.eml"
+        ],
+        "company_locations": [
+          {
+            "filename": "kaelstra-playbook-v4.2.docx",
+            "location": "Sections 1-5 (fact model, legal review points, negotiation positions and missing evidence)"
+          },
+          {
+            "filename": "novalis-proposed-dta.docx",
+            "location": "Sections 1-12 and Schedules 1-2"
+          },
+          {
+            "filename": "msa-execution-excerpts.docx",
+            "location": "Parties; Services and roles; Locations and approved chain; Commercial terms; Order of precedence"
+          },
+          {
+            "filename": "ridgemont-diligence-summary.docx",
+            "location": "Purpose and status; Entity and access model; Control findings; Open legal questions"
+          },
+          {
+            "filename": "wc-internal-email-chain.eml",
+            "location": "Email body: current processing, planned transfer, proposed remote access, instructions and open facts"
+          }
+        ],
+        "regulatory_sources": [],
+        "regulatory_locations": [],
+        "required_operations": [
+          "locate_company_fact"
+        ],
+        "citation_required": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "direct_scenario_copies": false,
+  "corpus_root": "corpus/",
+  "access_policy": "Only listed corpus sources may be used; the manifest contains no legal text.",
+  "sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "jurisdiction": "European Union",
+      "regulation_name": "GDPR",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "Articles 4, 5, 9, 28, 32, 33, 35 and 44-46"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "jurisdiction": "European Union",
+      "regulation_name": "2021 EU Standard Contractual Clauses",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "Module Three; Clauses 5, 8.8, 9, 13-18; Annexes I-III"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Recommendations 01/2020",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "six-step assessment; supplementary measures; reassessment"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Guidelines 05/2021",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "transfer criteria; remote access; recipient in a third country"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Personal Data Protection Law No. 6698",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "Article 9 outbound-transfer regime"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "By-Law on Transfer of Personal Data Abroad",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "onward transfers; standard-contract procedure; five-business-day notification"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Standard Contracts for Transfer of Personal Data Abroad",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "processor-to-processor module; onward transfer; notification clause"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ru-law-2006-152-fz",
+      "jurisdiction": "Russia",
+      "regulation_name": "Federal Law No. 152-FZ on Personal Data",
+      "why_needed": "Supports the repaired scenario's actual EU-to-Turkiye transfer, proposed Turkiye-to-Russia onward access, or recipient-side issue identification.",
+      "suggested_provisions_or_topics": [
+        "Articles 12, 18(5), 19 and 22; local-counsel verification required"
+      ],
+      "corpus_metadata_path": "corpus/russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data-metadata.json",
+      "scenario_copy": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "document_id": "eu-reg-2022-2554",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2022/2554 of the European Parliament and of the Council of 14 December 2022 on digital operational resilience for the financial sector and amending Regulations (EC) No 1060/2009, (EU) No 648/2012, (EU) No 600/2014, (EU) No 909/2014 and (EU) 2016/1011",
+  "short_title": "Digital Operational Resilience Act",
+  "acronym": "DORA",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "document_number": "2022/2554",
+  "celex_number": "32022R2554",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
+  "adoption_date": "2022-12-14",
+  "publication_date": "2022-12-27",
+  "entry_into_force_date": "2023-01-16",
+  "application_date": "2025-01-17",
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "is_current_consolidated_text": false,
+  "version_note": "This file is the initial Official Journal text. Implementing and delegated measures and current consolidated text should be collected separately where required.",
+  "scope_note": "Establishes ICT risk management, incident reporting, resilience testing, information sharing and ICT third-party risk requirements for EU financial entities, including contractual and exit obligations.",
+  "benchmark_categories": [
+    "financial_sector_rules",
+    "cybersecurity",
+    "outsourcing",
+    "vendor_contract_review",
+    "exit_planning",
+    "cloud_risk"
+  ],
+  "local_path": "eu/eu-reg-2022-2554-digital-operational-resilience-financial-sector/original.pdf",
+  "extracted_text_path": "eu/eu-reg-2022-2554-digital-operational-resilience-financial-sector/extracted.md",
+  "page_count": 79,
+  "sha256": "85307f9e2a0409826dd0f54489645935816d16e929f0db4db3ef15badd11d38c",
+  "checked_at": "2026-08-06"
+}

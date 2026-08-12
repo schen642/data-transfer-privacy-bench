@@ -1,0 +1,145 @@
+{
+  "new_task_id": "agreement-issue-spotting-hard-scenario-06",
+  "harvey_source": {
+    "task": "identify-privacy-and-data-protection-issues-in-counterparty-transfer-agreement",
+    "path": "reference/harvey-labs/tasks/data-privacy-cybersecurity/identify-privacy-and-data-protection-issues-in-counterparty-transfer-agreement",
+    "repository_commit": "55510f0e609ffa5cf6f5df17d9a813ce4bb33d0c",
+    "reference_modified": false
+  },
+  "transformations": [
+    "Rebuilt all company materials around one Germany/Netherlands/Russia/Türkiye fact model",
+    "Removed all out-of-scope legal and factual contamination and all certification-style descriptions of SCCs",
+    "Separated current, planned and future-conditional data flows and role-specific transfer mechanisms",
+    "Rebuilt the issue-spotting rubric around five observable response components per issue",
+    "Recalculated workbook populations and marked overlapping categories as non-additive",
+    "Completed end-to-end consistency review across company materials, regulatory sources and synchronized rubrics."
+  ],
+  "company_files": [
+    {
+      "document_id": "company:baylda-warning-letter-sept2024",
+      "classification": "company",
+      "filename": "baylda-warning-letter-sept2024.docx",
+      "path": "documents/company/baylda-warning-letter-sept2024.docx",
+      "sha256": "9ab68344e521a3c91fe050f8f23a14797b6d1988b8dc5f889e44a69bfd961b87"
+    },
+    {
+      "document_id": "company:cms-internal-emails-project-asclepius",
+      "classification": "company",
+      "filename": "cms-internal-emails-project-asclepius.eml",
+      "path": "documents/company/cms-internal-emails-project-asclepius.eml",
+      "sha256": "7747ae8ae93d0a3b9056899a237654e18af766612956220ad3210b851eb1d1b8"
+    },
+    {
+      "document_id": "company:cms-transfer-mechanism-status-memo",
+      "classification": "company",
+      "filename": "cms-transfer-mechanism-status-memo.docx",
+      "path": "documents/company/cms-transfer-mechanism-status-memo.docx",
+      "sha256": "2c8c36f549306744e788f46fe724cce01ca28b93e14e18c8a392557d1ce75ee3"
+    },
+    {
+      "document_id": "company:draft-data-transfer-agreement",
+      "classification": "company",
+      "filename": "draft-data-transfer-agreement.docx",
+      "path": "documents/company/draft-data-transfer-agreement.docx",
+      "sha256": "78a7b332036ec6dcad1df0af19b08ef503c089c88d26913a4e509f25e02ab19e"
+    },
+    {
+      "document_id": "company:larkfield-anonymization-audit-nov2024",
+      "classification": "company",
+      "filename": "larkfield-anonymization-audit-nov2024.docx",
+      "path": "documents/company/larkfield-anonymization-audit-nov2024.docx",
+      "sha256": "8a55057752f8188b65be5d26daa69a6b3ea42b22c21d9eabc71d16b46f899df3"
+    },
+    {
+      "document_id": "company:pulseconnect-data-inventory",
+      "classification": "company",
+      "filename": "pulseconnect-data-inventory.xlsx",
+      "path": "documents/company/pulseconnect-data-inventory.xlsx",
+      "sha256": "bc3d9044588a58e54c24028d1d47d791a5bf0a2c36723dede82a1a4a4c578d43"
+    }
+  ],
+  "regulatory_sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "jurisdiction": "European Union",
+      "title": "GDPR",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "jurisdiction": "European Union",
+      "title": "Commission Implementing Decision (EU) 2021/914 — SCCs",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "jurisdiction": "European Union",
+      "title": "EDPB Recommendations 01/2020, version 2.0",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "jurisdiction": "European Union",
+      "title": "EDPB Guidelines 05/2021 on Article 3 / Chapter V interplay",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "de-act-2017-bdsg",
+      "jurisdiction": "Germany",
+      "title": "Bundesdatenschutzgesetz (BDSG)",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/germany/de-act-2017-federal-data-protection-act/de-act-2017-federal-data-protection-act-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "fr-law-1978-78-17",
+      "jurisdiction": "France",
+      "title": "France Data Protection Act No. 78-17",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/france/fr-law-1978-78-17-data-processing-files-liberties/fr-law-1978-78-17-data-processing-files-liberties-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "jurisdiction": "Türkiye",
+      "title": "Personal Data Protection Law No. 6698",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "jurisdiction": "Türkiye",
+      "title": "By-Law on Transfer of Personal Data Abroad",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "jurisdiction": "Türkiye",
+      "title": "Standard Contracts for Transfer of Personal Data Abroad — Modules 1-4",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "scenario_copy": false
+    },
+    {
+      "document_id": "ru-law-2006-152-fz",
+      "jurisdiction": "Russia",
+      "title": "Federal Law No. 152-FZ on Personal Data — supplied working text",
+      "classification": "regulatory",
+      "corpus_metadata_path": "corpus/russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data-metadata.json",
+      "scenario_copy": false
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

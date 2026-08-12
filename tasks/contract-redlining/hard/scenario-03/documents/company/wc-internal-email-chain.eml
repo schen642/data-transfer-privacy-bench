@@ -1,0 +1,25 @@
+From: Elena Fischer <elena.fischer@kaelstra.example>
+To: Outside Counsel <privacy.counsel@hargrove-linden.example>
+Cc: Jonas Weber <jonas.weber@kaelstra.example>; Marta Klein <marta.klein@kaelstra.example>
+Date: Thu, 6 Aug 2026 09:15:00 +0200
+Subject: Novalis DTA markup - instructions and open facts
+Message-ID: <20260806-s03@kaelstra.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Please return a tracked-changes markup of Novalis's 22 July draft and a concise cover memo.
+
+Current processing is confined to Novalis personnel in Dublin and the Frankfurt hosting environment. Oakvale in Istanbul is planned but has no production access. Ridgemont's proposed Moscow remote-access team is not approved and has never accessed Kaelstra production data.
+
+Please distinguish: (1) mandatory legal requirements, (2) our playbook positions, and (3) facts that remain unresolved. In particular, the 24-hour breach notice, audit economics, deletion period and liability position are negotiation positions, not statutory deadlines or caps.
+
+For the planned Ireland-to-Turkiye transfer, assess and paper the processor-to-processor relationship under the 2021 EU SCCs. Do not rewrite the SCC text. Identify the selections and Annex information that must be completed. For the proposed Turkiye-to-Russia remote access, explain why storage location alone does not answer the transfer question and state what must occur before access is authorised.
+
+Open facts for the memo: Oakvale key control, Russian government-request history, local-law advice, whether full genomic sequences are necessary, and confirmation of the precise Ankara backup address. Do not assume answers.
+
+Use only the supplied regulatory corpus. Cite legal propositions using document ID plus article, clause, annex or guidance step. Company facts should cite the filename and section heading. The redline comments should state whether each change is mandatory law, playbook position, or unresolved evidence.
+
+Regards,
+Elena Fischer
+Data Protection Officer
+Kaelstra Therapeutics GmbH

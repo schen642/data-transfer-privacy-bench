@@ -1,0 +1,35 @@
+{
+  "document_id": "tr-bddk-reg-2020-information-systems-electronic-banking",
+  "jurisdiction": "Türkiye",
+  "official_title": "Regulation on Information Systems and Electronic Banking Services of Banks",
+  "short_title": "Türkiye Banking Information Systems Regulation",
+  "issuing_authorities": [
+    "Banking Regulation and Supervision Agency"
+  ],
+  "document_type": "sectoral_regulation",
+  "official_url": "",
+  "publication_date": "2020-03-15",
+  "entry_into_force_date": "2020-06-20",
+  "legal_status": "version_requires_currentness_check",
+  "language": "en",
+  "version_type": "english_translation_2020_version",
+  "is_current_consolidated_text": false,
+  "version_note": "The PDF identifies 20 June 2020 as the effective date of this version. Later amendments must be checked before current-law reliance.",
+  "scope_note": "Sector-specific requirements for bank information systems, electronic banking, outsourcing, cloud services, security and data-location risks.",
+  "benchmark_categories": [
+    "financial_sector_rules",
+    "outsourcing",
+    "cloud_risk",
+    "data_localization",
+    "cybersecurity"
+  ],
+  "source_components": [
+    "Turkey-bank-2020.pdf"
+  ],
+  "local_path": "turkey/tr-bddk-reg-2020-information-systems-electronic-banking/tr-bddk-reg-2020-information-systems-electronic-banking.pdf",
+  "extracted_text_path": "turkey/tr-bddk-reg-2020-information-systems-electronic-banking/tr-bddk-reg-2020-information-systems-electronic-banking-extracted.md",
+  "page_count": 66,
+  "sha256": "2365ab76c88e2b7a76e19e3647dbbe1cc2704e97e4cbfa4f0ccade984bc8e044",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

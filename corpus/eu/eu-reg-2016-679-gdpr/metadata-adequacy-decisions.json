@@ -1,0 +1,28 @@
+{
+  "document_id": "eu-commission-adequacy-decisions-2026-08-06",
+  "jurisdiction": "European Union",
+  "official_title": "Data protection adequacy for non-EU countries",
+  "short_title": "EU Adequacy Decisions Overview",
+  "issuing_authorities": [
+    "European Commission"
+  ],
+  "document_type": "official_web_guidance",
+  "official_url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+  "legal_basis": "Article 45 of Regulation (EU) 2016/679",
+  "legal_status": "current_snapshot",
+  "binding_effect": "informational_overview_of_commission_adequacy_decisions",
+  "language": "en",
+  "version_type": "official_webpage_pdf_snapshot",
+  "snapshot_date": "2026-08-06",
+  "scope_note": "European Commission overview of the adequacy-decision process, jurisdictions recognised as adequate, periodic reviews, and current adequacy materials available as of the snapshot date.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "adequacy_decisions",
+    "transfer_mechanism_selection"
+  ],
+  "local_path": "eu/eu-reg-2016-679-gdpr/data-protection-adequacy-for-non-eu-countries.pdf",
+  "extracted_text_path": "eu/eu-reg-2016-679-gdpr/extracted-adequacy-decisions.md",
+  "page_count": 3,
+  "sha256": "7b1897af05e87b88098330dae6017859d3f2cfa334937c318b187aa33694262a",
+  "checked_at": "2026-08-06"
+}

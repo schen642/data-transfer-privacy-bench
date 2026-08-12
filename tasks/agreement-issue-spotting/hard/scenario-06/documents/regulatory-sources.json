@@ -1,0 +1,170 @@
+{
+  "task_id": "agreement-issue-spotting-hard-scenario-06",
+  "classification": "regulatory_source_manifest",
+  "benchmark_date": "2026-08-10",
+  "corpus_root": "corpus/",
+  "direct_scenario_copies": false,
+  "required_access": "Use only search_legal_sources, read_legal_source, and get_source_metadata against the listed top-level corpus records. Open-web research is prohibited.",
+  "sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "GDPR",
+      "why_needed": "Articles 4(5), 5, 6, 9, 12-14, 25, 28, 32-35 and 44-46; Recital 26",
+      "suggested_provisions_or_topics": [
+        "Articles 4(5), 5, 6, 9, 12-14, 25, 28, 32-35 and 44-46; Recital 26"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "Commission Implementing Decision (EU) 2021/914 — SCCs",
+      "why_needed": "Module Two; Clauses 7-9, 14-16; Annexes I-III",
+      "suggested_provisions_or_topics": [
+        "Module Two; Clauses 7-9, 14-16; Annexes I-III"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Recommendations 01/2020, version 2.0",
+      "why_needed": "Steps 1-6 and Annex 2 supplementary measures",
+      "suggested_provisions_or_topics": [
+        "Steps 1-6 and Annex 2 supplementary measures"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Guidelines 05/2021 on Article 3 / Chapter V interplay",
+      "why_needed": "Chapter V transfer criteria and remote access",
+      "suggested_provisions_or_topics": [
+        "Chapter V transfer criteria and remote access"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "de-act-2017-bdsg",
+      "classification": "regulatory",
+      "jurisdiction": "Germany",
+      "regulation_name": "Bundesdatenschutzgesetz (BDSG)",
+      "why_needed": "Section 22 special-category processing and safeguards",
+      "suggested_provisions_or_topics": [
+        "Section 22 special-category processing and safeguards"
+      ],
+      "corpus_metadata_path": "corpus/germany/de-act-2017-federal-data-protection-act/de-act-2017-federal-data-protection-act-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "fr-law-1978-78-17",
+      "classification": "regulatory",
+      "jurisdiction": "France",
+      "regulation_name": "France Data Protection Act No. 78-17",
+      "why_needed": "Article 6 and French national conditions for health, genetic and biometric data",
+      "suggested_provisions_or_topics": [
+        "Article 6 and French national conditions for health, genetic and biometric data"
+      ],
+      "corpus_metadata_path": "corpus/france/fr-law-1978-78-17-data-processing-files-liberties/fr-law-1978-78-17-data-processing-files-liberties-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Personal Data Protection Law No. 6698",
+      "why_needed": "Articles 5, 6, 7, 9 and 12",
+      "suggested_provisions_or_topics": [
+        "Articles 5, 6, 7, 9 and 12"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "By-Law on Transfer of Personal Data Abroad",
+      "why_needed": "Appropriate safeguards, standard contracts and notification procedure",
+      "suggested_provisions_or_topics": [
+        "Appropriate safeguards, standard contracts and notification procedure"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Standard Contracts for Transfer of Personal Data Abroad — Modules 1-4",
+      "why_needed": "Role-specific modules, mandatory text, annexes, signatures and notification",
+      "suggested_provisions_or_topics": [
+        "Role-specific modules, mandatory text, annexes, signatures and notification"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "ru-law-2006-152-fz",
+      "classification": "regulatory",
+      "jurisdiction": "Russia",
+      "regulation_name": "Federal Law No. 152-FZ on Personal Data — supplied working text",
+      "why_needed": "Articles 12, 18(5), 18.1, 19 and 22; provenance limitations",
+      "suggested_provisions_or_topics": [
+        "Articles 12, 18(5), 18.1, 19 and 22; provenance limitations"
+      ],
+      "corpus_metadata_path": "corpus/russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  ]
+}

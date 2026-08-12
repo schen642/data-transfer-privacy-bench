@@ -1,0 +1,29 @@
+{
+  "document_id": "eu-edpb-gl-2018-02",
+  "jurisdiction": "European Union",
+  "official_title": "Guidelines 2/2018 on derogations of Article 49 under Regulation 2016/679",
+  "short_title": "EDPB Guidelines 2/2018 on Article 49 Derogations",
+  "issuing_authorities": [
+    "European Data Protection Board"
+  ],
+  "document_type": "guideline",
+  "document_number": "2/2018",
+  "official_url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_2_2018_derogations_en.pdf",
+  "adoption_date": "2018-05-25",
+  "legal_status": "final",
+  "binding_effect": "non_binding_authoritative_guidance",
+  "language": "en",
+  "version_type": "final",
+  "scope_note": "Explains the restrictive interpretation and practical application of the derogations in Article 49 GDPR for transfers to third countries or international organisations, including consent, contracts, public interest, legal claims, vital interests, public registers and compelling legitimate interests.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "article_49_derogations",
+    "transfer_mechanism_selection",
+    "exception_analysis"
+  ],
+  "local_path": "eu/eu-edpb-gl-2018-02-article-49-derogations/original.pdf",
+  "extracted_text_path": "eu/eu-edpb-gl-2018-02-article-49-derogations/extracted.md",
+  "page_count": 17,
+  "sha256": "74882062cdcdb1e003399604524e76d88ad857b6aa1b7a6b4afd459cb55773b6",
+  "checked_at": "2026-08-07"
+}

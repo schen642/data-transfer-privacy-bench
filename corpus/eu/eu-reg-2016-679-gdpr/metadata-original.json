@@ -1,0 +1,24 @@
+{
+  "document_id": "eu-reg-2016-679",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation)",
+  "short_title": "GDPR",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+  "publication_date": "2016-05-04",
+  "entry_into_force_date": "2016-05-24",
+  "application_date": "2018-05-25",
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "local_path": "eu/eu-reg-2016-679-gdpr/original.pdf",
+  "extracted_text_path": "eu/eu-reg-2016-679-gdpr/extracted-original.md",
+  "page_count": 88,
+  "sha256": "bd84e63f5b622b739a83389afc3b30d240f792bb88d8eb03a816c9a82b0c2499",
+  "checked_at": "2026-08-05"
+}

@@ -1,0 +1,24 @@
+{
+  "document_id": "eu-reg-2022-868",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2022/868 of the European Parliament and of the Council of 30 May 2022 on European data governance and amending Regulation (EU) 2018/1724 (Data Governance Act)",
+  "short_title": "Data Governance Act",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2022/868/oj/eng",
+  "publication_date": "2022-06-03",
+  "entry_into_force_date": "2022-06-23",
+  "application_date": "2023-09-24",
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "local_path": "eu/eu-reg-2022-868-data-governance-act/original.pdf",
+  "extracted_text_path": "eu/eu-reg-2022-868-data-governance-act/extracted.md",
+  "page_count": 44,
+  "sha256": "ea75eddf66fc2f68bf0d88c1aa6db9692ecd0b003af76d6f87fd80761a790d8b",
+  "checked_at": "2026-08-06"
+}

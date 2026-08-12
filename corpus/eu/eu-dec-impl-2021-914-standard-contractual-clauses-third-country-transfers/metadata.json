@@ -1,0 +1,32 @@
+{
+  "document_id": "eu-dec-impl-2021-914",
+  "jurisdiction": "European Union",
+  "official_title": "Commission Implementing Decision (EU) 2021/914 of 4 June 2021 on standard contractual clauses for the transfer of personal data to third countries pursuant to Regulation (EU) 2016/679 of the European Parliament and of the Council",
+  "short_title": "Standard Contractual Clauses for Third-Country Transfers",
+  "issuing_authorities": [
+    "European Commission"
+  ],
+  "document_type": "commission_implementing_decision",
+  "document_number": "2021/914",
+  "celex_number": "32021D0914",
+  "official_url": "https://eur-lex.europa.eu/eli/dec_impl/2021/914/oj/eng",
+  "adoption_date": "2021-06-04",
+  "publication_date": "2021-06-07",
+  "entry_into_force_date": "2021-06-27",
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "is_current_consolidated_text": true,
+  "scope_note": "Provides four modular standard contractual clause sets for transfers of personal data to third countries under Articles 28(7) and 46(2)(c) GDPR, including annexes for parties, transfer descriptions, supervisory authority and security measures.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "contract_review",
+    "transfer_impact_assessment"
+  ],
+  "local_path": "eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/original.pdf",
+  "extracted_text_path": "eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/extracted.md",
+  "page_count": 31,
+  "sha256": "e79903f89a984f0414b02a154e164bd6b0cbf24d7f3bfc9b2afa511c84ac8d11",
+  "checked_at": "2026-08-06"
+}

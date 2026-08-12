@@ -1,0 +1,182 @@
+{
+  "task_id": "transfer-impact-assessment-review-hard-scenario-05",
+  "classification": "regulatory_source_manifest",
+  "corpus_root": "corpus/",
+  "direct_scenario_copies": false,
+  "required_access": "Use search_legal_sources, read_legal_source, and get_source_metadata against the top-level corpus. Do not use read_document for legal sources.",
+  "sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "GDPR",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "Articles 4(5), 9, 28, 32, 35 and 44–49",
+        "Recital 26"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "Standard Contractual Clauses for Third-Country Transfers",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "Modules Two and Three",
+        "Clauses 8.6, 8.8, 9, 14, 15, 17 and 18",
+        "Annexes I–III"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Recommendations 01/2020 on Supplementary Measures",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "six-step methodology",
+        "third-country law and practice",
+        "supplementary measures and reassessment"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Guidelines 05/2021 on Article 3 and Chapter V",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "three cumulative transfer criteria",
+        "remote access and disclosure to a separate recipient"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "fr-cnil-guide-2025-tia",
+      "classification": "regulatory",
+      "jurisdiction": "France",
+      "regulation_name": "CNIL Transfer Impact Assessment Guide",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "transfer mapping",
+        "country-law and government-access assessment",
+        "residual risk and reassessment"
+      ],
+      "corpus_metadata_path": "corpus/france/fr-cnil-2025-transfer-impact-assessment-guide/fr-cnil-2025-transfer-impact-assessment-guide-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "de-dsk-2023-extraterritorial-access",
+      "classification": "regulatory",
+      "jurisdiction": "Germany",
+      "regulation_name": "DSK Resolution on Extraterritorial Government Access",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "third-country authority access",
+        "processor reliability and Article 48 context"
+      ],
+      "corpus_metadata_path": "corpus/germany/de-dsk-2023-extraterritorial-government-access/de-dsk-2023-extraterritorial-government-access-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "tr-law-2016-6698",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Türkiye Personal Data Protection Law No. 6698",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "scope and Article 6",
+        "Article 9 for transfers from Türkiye abroad"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-law-2016-6698-personal-data-protection/tr-law-2016-6698-kvkk-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "tr-reg-2024-cross-border-transfers",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Türkiye Cross-Border Transfer By-Law",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "scope",
+        "procedures for transfers from Türkiye abroad"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-reg-2024-cross-border-personal-data-transfers/tr-reg-2024-cross-border-transfers-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "tr-kvkk-2024-standard-contracts",
+      "classification": "regulatory",
+      "jurisdiction": "Türkiye",
+      "regulation_name": "Türkiye Standard Contracts for Transfers Abroad",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "four outbound modules",
+        "execution and notification requirements"
+      ],
+      "corpus_metadata_path": "corpus/turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "ru-law-2006-152-fz",
+      "classification": "regulatory",
+      "jurisdiction": "Russia",
+      "regulation_name": "Russia Federal Law No. 152-FZ on Personal Data",
+      "why_needed": "Needed to assess the actual Russia-hosting and Türkiye-remote-access pathways, the applicable transfer instruments, or source limitations identified in the task.",
+      "suggested_provisions_or_topics": [
+        "Articles 12, 18(5), 18.1, 19 and 22",
+        "metadata limitations: commercial consolidation, Russian language, no official link"
+      ],
+      "corpus_metadata_path": "corpus/russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  ]
+}

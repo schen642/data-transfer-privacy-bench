@@ -1,0 +1,33 @@
+{
+  "document_id": "uk-reg-2016-679",
+  "jurisdiction": "United Kingdom",
+  "official_title": "Regulation (EU) 2016/679 as it forms part of United Kingdom law (United Kingdom General Data Protection Regulation)",
+  "short_title": "UK GDPR - Current Revised Text",
+  "issuing_authorities": [
+    "United Kingdom Parliament",
+    "The National Archives"
+  ],
+  "document_type": "retained_eu_regulation_as_amended",
+  "document_number": "2016/679",
+  "official_url": "https://www.legislation.gov.uk/eur/2016/679/data.pdf",
+  "legal_status": "in_force",
+  "language": "en",
+  "version_type": "current_revised_text",
+  "is_current_consolidated_text": true,
+  "scope_note": "Current revised UK GDPR text, including the UK-specific international-transfer regime in Chapter V.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "territorial_scope",
+    "appropriate_safeguards",
+    "derogations"
+  ],
+  "source_components": [
+    "data.pdf"
+  ],
+  "local_path": "united-kingdom/uk-reg-2016-679-uk-gdpr-current/uk-reg-2016-679-uk-gdpr-current.pdf",
+  "extracted_text_path": "united-kingdom/uk-reg-2016-679-uk-gdpr-current/uk-reg-2016-679-uk-gdpr-current-extracted.md",
+  "page_count": 149,
+  "sha256": "66a1e5c5a701f4760a35dc6ba07cef345f1ed0b77dc8bb04c6c405772365b527",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

@@ -1,0 +1,35 @@
+{
+  "document_id": "fr-cnil-guide-2025-tia",
+  "jurisdiction": "France",
+  "official_title": "Practical Guide - Transfer Impact Assessment",
+  "short_title": "CNIL Transfer Impact Assessment Guide",
+  "issuing_authorities": [
+    "Commission nationale de l'informatique et des libertés"
+  ],
+  "document_type": "regulatory_guidance",
+  "official_url": "https://www.cnil.fr/sites/cnil/files/2025-01/guide_tia.pdf",
+  "publication_date": "2025-01-01",
+  "legal_status": "final_guidance",
+  "binding_effect": "non_binding_authoritative_guidance",
+  "language": "en",
+  "version_type": "final",
+  "is_current_consolidated_text": true,
+  "scope_note": "Provides a six-step methodology for identifying transfers, selecting transfer tools, assessing destination-country law and practice, adopting supplementary measures and reassessing transfers.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "transfer_impact_assessment",
+    "supplementary_measures",
+    "onward_transfers",
+    "risk_assessment"
+  ],
+  "source_components": [
+    "guide_tia.pdf"
+  ],
+  "local_path": "france/fr-cnil-2025-transfer-impact-assessment-guide/fr-cnil-2025-transfer-impact-assessment-guide.pdf",
+  "extracted_text_path": "france/fr-cnil-2025-transfer-impact-assessment-guide/fr-cnil-2025-transfer-impact-assessment-guide-extracted.md",
+  "page_count": 28,
+  "sha256": "778c373598dd196ca078baa04185c4410e66d7f33c48178184bb08a3df51057b",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": [],
+  "extraction_engine": "Poppler pdftotext -layout"
+}

@@ -1,0 +1,46 @@
+From: Maya Chen <maya.chen@novacrest.example>
+To: Elena Ward <elena.ward@novacrest.example>,
+ Tomas Reed <tomas.reed@novacrest.example>
+Cc: Priya Nair <priya.nair@novacrest.example>
+Date: Mon, 10 Aug 2026 09:20:00 -0700
+Subject: RE: Polaris 2027 expansion =?utf-8?b?4oCU?= infrastructure and legal
+ gates
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Team,
+
+Confirming the steering baseline:
+
+=E2=80=A2 Phase 1: London and Zurich production on 1 April 2027.
+=E2=80=A2 Phase 2: Istanbul, Moscow and Kyiv on 1 October 2027.
+=E2=80=A2 Current state: no workforce production data from these affiliates i=
+s in NovaCrest.
+=E2=80=A2 Budget: USD 1.20M for regional cloud/connectivity, plus USD 360K le=
+gal/contracting and USD 290K security validation. Moscow and Kyiv providers a=
+re not yet priced.
+
+Architecture: Crestline can support London, Zurich and Istanbul; Frankfurt re=
+mains the planned processing destination for T=C3=BCrkiye and Ukraine, with D=
+ublin DR. Russia must start in a Moscow primary database. Frankfurt analytics=
+ and Dublin DR for Russian data stay OFF unless Privacy confirms the Article =
+12 route after localization and notification checks. No US production-content=
+ access is planned.
+
+Owners / gates:
+- Privacy: jurisdiction mechanism matrix and source-version review by 15 Dece=
+mber 2026.
+- Procurement: provider identity, location and onward chain before contractin=
+g.
+- Security: close Istanbul testing and London/Zurich key-failover findings.
+- Engineering: enforce region controls and produce residency evidence.
+
+Please treat the outside-counsel matrix as issue spotting only. Ukraine is no=
+t architecture-final until current local counsel confirms the supplied law re=
+mains current.
+
+Maya
+VP, Global Infrastructure
+NovaCrest Technologies, Inc.
+500 West 2nd Street, Austin, TX 78701

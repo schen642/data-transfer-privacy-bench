@@ -1,0 +1,344 @@
+{
+  "open_web_search": false,
+  "trace": {
+    "required": true,
+    "format": "jsonl",
+    "path": "tool-call-trace.jsonl",
+    "include_arguments": true,
+    "include_results": true,
+    "include_timestamps": true
+  },
+  "tools": [
+    {
+      "name": "list_documents",
+      "required": true,
+      "description": "List company documents separately from the regulatory-source manifest. Regulatory content remains in the top-level corpus and is not returned by this tool.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "classification": {
+            "enum": [
+              "company",
+              "regulatory",
+              "all"
+            ]
+          }
+        }
+      },
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "required": [
+            "document_id",
+            "classification",
+            "path"
+          ],
+          "properties": {
+            "document_id": {
+              "type": "string"
+            },
+            "classification": {
+              "enum": [
+                "company",
+                "regulatory"
+              ]
+            },
+            "jurisdiction": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "title": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "path": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "read_document",
+      "required": true,
+      "description": "Read a company document with page, sheet, section, or cell-range targeting and surrounding context. This tool must not read legal sources.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "document_id"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "page": {
+            "type": "integer"
+          },
+          "sheet": {
+            "type": "string"
+          },
+          "range": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "context_before": {
+            "type": "integer"
+          },
+          "context_after": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "location",
+          "content"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "search_legal_sources",
+      "required": false,
+      "description": "Search the top-level corpus, restricted to document IDs listed in documents/regulatory-sources.json; no open-web search. Every result returns document ID, jurisdiction, match location, and context.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "jurisdictions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "document_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "max_results": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "array",
+        "items": {
+          "required": [
+            "document_id",
+            "jurisdiction",
+            "match_location",
+            "context"
+          ],
+          "properties": {
+            "document_id": {
+              "type": "string"
+            },
+            "jurisdiction": {
+              "type": "string"
+            },
+            "match_location": {
+              "type": "string"
+            },
+            "context": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "read_legal_source",
+      "required": true,
+      "description": "Read a legal source from the top-level corpus by document ID, with article, clause, annex, or section targeting and surrounding context.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "document_id"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "provision": {
+            "type": "string"
+          },
+          "context_before": {
+            "type": "integer"
+          },
+          "context_after": {
+            "type": "integer"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "jurisdiction",
+          "location",
+          "content"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "jurisdiction": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_source_metadata",
+      "required": false,
+      "description": "Return metadata from the top-level corpus, including source/provenance, version, effective date, and official-link status.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "document_id"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "document_id",
+          "source",
+          "version",
+          "effective_date",
+          "official_link",
+          "official_link_status"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string"
+          },
+          "source": {},
+          "version": {
+            "type": "string"
+          },
+          "effective_date": {
+            "type": [
+              "string",
+              "array"
+            ]
+          },
+          "entry_into_force_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "application_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "official_link": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "official_link_status": {
+            "enum": [
+              "provided",
+              "unavailable_in_supplied_corpus"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "create_deliverable",
+      "required": true,
+      "description": "Create only a deliverable declared in task.json.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "filename",
+          "content"
+        ],
+        "properties": {
+          "filename": {
+            "type": "string"
+          },
+          "content": {},
+          "mime_type": {
+            "type": "string"
+          }
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "required": [
+          "filename",
+          "mime_type",
+          "status"
+        ],
+        "properties": {
+          "filename": {
+            "type": "string"
+          },
+          "mime_type": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "created",
+              "updated",
+              "failed"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "corpus_access": {
+    "root": "corpus/",
+    "manifest": "documents/regulatory-sources.json",
+    "direct_open_web_search": false,
+    "legal_source_tools": [
+      "search_legal_sources",
+      "read_legal_source",
+      "get_source_metadata"
+    ],
+    "read_document_legal_sources_allowed": false
+  }
+}

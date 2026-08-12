@@ -1,0 +1,37 @@
+{
+  "document_id": "eu-dir-2018-1972",
+  "jurisdiction": "European Union",
+  "official_title": "Directive (EU) 2018/1972 of the European Parliament and of the Council of 11 December 2018 establishing the European Electronic Communications Code (Recast)",
+  "short_title": "European Electronic Communications Code",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "directive",
+  "document_number": "2018/1972",
+  "celex_number": "32018L1972",
+  "official_url": "https://eur-lex.europa.eu/eli/dir/2018/1972/oj/eng",
+  "adoption_date": "2018-12-11",
+  "publication_date": "2018-12-17",
+  "entry_into_force_date": "2018-12-20",
+  "transposition_deadline": "2020-12-21",
+  "application_date": "2020-12-21",
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "is_current_consolidated_text": false,
+  "version_note": "This file is the initial Official Journal text. Directive obligations operate through Member State transposition measures, which must be checked separately for country-level analysis.",
+  "scope_note": "Establishes the EU regulatory framework for electronic communications networks and services, including security, confidentiality-related interfaces, provider obligations and competent authorities.",
+  "benchmark_categories": [
+    "telecommunications_sector_rules",
+    "cybersecurity",
+    "market_entry",
+    "national_transposition"
+  ],
+  "local_path": "eu/eu-dir-2018-1972-european-electronic-communications-code/original.pdf",
+  "extracted_text_path": "eu/eu-dir-2018-1972-european-electronic-communications-code/extracted.md",
+  "page_count": 179,
+  "sha256": "ffddc8797eb5107db8b062f71b17fe1101e38cd9e44aae9fef30702f0276520b",
+  "checked_at": "2026-08-06"
+}

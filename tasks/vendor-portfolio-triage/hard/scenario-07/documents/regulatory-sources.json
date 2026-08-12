@@ -1,0 +1,173 @@
+{
+  "task_id": "vendor-portfolio-triage-hard-scenario-07",
+  "classification": "regulatory_source_manifest",
+  "corpus_root": "corpus/",
+  "direct_scenario_copies": false,
+  "required_access": "Use search_legal_sources, read_legal_source and get_source_metadata against the top-level corpus; open-web research is prohibited.",
+  "sources": [
+    {
+      "document_id": "eu-reg-2016-679",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "GDPR",
+      "why_needed": "Supports transfer mapping, mechanism selection, SCC verification, TIA analysis or adequacy status for the supplied portfolio.",
+      "suggested_provisions_or_topics": [
+        "Articles 4(5), 5, 9, 28, 32, 35 and 44–49",
+        "Recital 26"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-original.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-dec-impl-2021-914",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "2021 SCCs",
+      "why_needed": "Supports transfer mapping, mechanism selection, SCC verification, TIA analysis or adequacy status for the supplied portfolio.",
+      "suggested_provisions_or_topics": [
+        "Modules One–Three",
+        "Clauses 8.8 and 14",
+        "Annexes I–III"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2021-914-standard-contractual-clauses-third-country-transfers/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-edpb-rec-2020-01",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Recommendations 01/2020",
+      "why_needed": "Supports transfer mapping, mechanism selection, SCC verification, TIA analysis or adequacy status for the supplied portfolio.",
+      "suggested_provisions_or_topics": [
+        "Steps 1–6",
+        "supplementary measures and reassessment"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-rec-2020-01-supplementary-measures-transfer-tools/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-edpb-gl-2021-05",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EDPB Guidelines 05/2021",
+      "why_needed": "Supports transfer mapping, mechanism selection, SCC verification, TIA analysis or adequacy status for the supplied portfolio.",
+      "suggested_provisions_or_topics": [
+        "transfer criteria",
+        "remote access"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-edpb-gl-2021-05-article-3-chapter-v-interplay/metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-commission-adequacy-decisions-2026-08-06",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "EU Adequacy Decisions Overview",
+      "why_needed": "Supports transfer mapping, mechanism selection, SCC verification, TIA analysis or adequacy status for the supplied portfolio.",
+      "suggested_provisions_or_topics": [
+        "current UK and Switzerland listings",
+        "scope"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-reg-2016-679-gdpr/metadata-adequacy-decisions.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "eu-dec-impl-2025-2574",
+      "classification": "regulatory",
+      "jurisdiction": "European Union",
+      "regulation_name": "UK GDPR Adequacy Renewal Decision",
+      "why_needed": "Supports transfer mapping, mechanism selection, SCC verification, TIA analysis or adequacy status for the supplied portfolio.",
+      "suggested_provisions_or_topics": [
+        "recitals 7–8 and 127–128",
+        "Article 1 amendments",
+        "Article 4 expiry 27 December 2031"
+      ],
+      "corpus_metadata_path": "corpus/eu/eu-dec-impl-2025-2574-uk-adequacy-renewal/eu-dec-impl-2025-2574-uk-adequacy-renewal-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "ch-fdpic-cross-border-transfer-materials",
+      "classification": "regulatory",
+      "jurisdiction": "Switzerland",
+      "regulation_name": "FDPIC Cross-Border Transfer Materials",
+      "why_needed": "Destination-country law for assessment of the TerraVault Switzerland route.",
+      "suggested_provisions_or_topics": [
+        "Swiss adequacy guidance and Annex 1 DPO country-list use",
+        "cross-border disclosure to non-adequate destinations",
+        "contractual guarantees and recognised SCCs as transfer safeguards",
+        "FDPIC guidance on checking third-country-law admissibility and recipient ability to comply",
+        "Swiss-specific SCC adaptations: module selection, supervisory authority, Clause 17/18 and GDPR-reference adjustments"
+      ],
+      "corpus_metadata_path": "corpus/switzerland/ch-fdpic-cross-border-transfer-materials/ch-fdpic-cross-border-transfer-materials-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "ch-act-2020-235.1",
+      "classification": "regulatory",
+      "jurisdiction": "Switzerland",
+      "regulation_name": "Swiss Federal Act on Data Protection",
+      "why_needed": "Destination-country law for assessment of the TerraVault Switzerland route.",
+      "suggested_provisions_or_topics": [
+        "Article 16 FADP: disclosure abroad only with adequacy or appropriate safeguards",
+        "Article 16(2) FADP safeguards: contractual clauses, specific guarantees, recognised standard clauses and BCRs",
+        "Article 17 FADP derogations for exceptional transfers",
+        "Article 19(4) FADP duty to inform data subjects of destination state and safeguards",
+        "Article 51 FADP power to suspend or prohibit unlawful disclosures abroad"
+      ],
+      "corpus_metadata_path": "corpus/switzerland/ch-act-2020-federal-data-protection-act/ch-act-2020-fadp-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    },
+    {
+      "document_id": "ch-ord-2022-235.11",
+      "classification": "regulatory",
+      "jurisdiction": "Switzerland",
+      "regulation_name": "Swiss Data Protection Ordinance",
+      "why_needed": "Destination-country law for assessment of the TerraVault Switzerland route.",
+      "suggested_provisions_or_topics": [
+        "Article 8 DPO adequacy assessment criteria and Annex 1 country list",
+        "Article 9 DPO minimum content for contractual clauses and specific guarantees",
+        "Article 10 DPO use of recognised standard data protection clauses",
+        "Article 11 DPO binding corporate rules minimum requirements",
+        "Article 12 DPO code-of-conduct or certification route for foreign disclosures"
+      ],
+      "corpus_metadata_path": "corpus/switzerland/ch-ord-2022-data-protection-ordinance/ch-ord-2022-data-protection-metadata.json",
+      "access_method": [
+        "search_legal_sources",
+        "read_legal_source",
+        "get_source_metadata"
+      ]
+    }
+  ]
+}

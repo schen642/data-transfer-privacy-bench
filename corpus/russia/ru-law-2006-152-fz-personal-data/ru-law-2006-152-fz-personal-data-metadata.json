@@ -1,0 +1,57 @@
+{
+  "document_id": "ru-law-2006-152-fz",
+  "jurisdiction": "Russia",
+  "official_title": "Федеральный закон от 27 июля 2006 г. N 152-ФЗ \"О персональных данных\"",
+  "english_title": "Federal Law No. 152-FZ of 27 July 2006 on Personal Data",
+  "short_title": "Russia Federal Law No. 152-FZ on Personal Data",
+  "issuing_authorities": [
+    "Russian Federation"
+  ],
+  "document_type": "federal_law_consolidated_working_text",
+  "document_number": "152-FZ",
+  "adoption_date": "2006-07-27",
+  "version_date": "2026-07-26",
+  "effective_date": "2006-07-27",
+  "legal_status": "supplied_consolidated_working_text_not_officially_verified",
+  "language": "ru",
+  "version_type": "commercial_legal_database_consolidation",
+  "is_current_consolidated_text": false,
+  "benchmark_authoritative": false,
+  "official_publication": false,
+  "source_provider": "GARANT",
+  "source_provenance": "ODT exported from the GARANT legal information system; PDF converted locally from that ODT without substantive alteration.",
+  "official_url": null,
+  "official_link_status": "unavailable_in_supplied_corpus",
+  "version_note": "The commercial database labels this Russian-language consolidation as including amendments through 26 July 2026, including an Article 12 amendment attributed to Federal Law No. 265-FZ. The supplied corpus does not contain an official government publication, certified English translation, amendment history or independent version reconciliation confirming that status.",
+  "scope_note": "May be retrieved as the supplied working text for issue spotting, but must not be treated as an official publication or as sufficient by itself for a definitive version-sensitive conclusion. Users should identify the provenance and obtain qualified translation and Russian counsel confirmation for conclusions about current law or practice.",
+  "reliability_limitations": [
+    "Commercial legal-database consolidation rather than an official government publication",
+    "Russian-language text without a certified English translation in the supplied corpus",
+    "No official URL available in the supplied corpus",
+    "The claimed consolidation date and amendment coverage have not been independently reconciled against official publications",
+    "Does not by itself establish how the provisions are interpreted or applied in practice"
+  ],
+  "benchmark_categories": [
+    "data_protection_law",
+    "current_working_law",
+    "cross_border_transfer_rules"
+  ],
+  "suggested_provisions": [
+    "Article 12 (cross-border transfer of personal data)",
+    "Article 18(5) (localization/recording requirements)",
+    "Articles 18.1 and 19 (operator duties and security measures)",
+    "Article 22 (notification of processing)"
+  ],
+  "source_components": [
+    "ru-law-2006-152-fz-personal-data.odt",
+    "ru-law-2006-152-fz-personal-data.pdf"
+  ],
+  "local_path": "russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data.pdf",
+  "source_odt_path": "russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data.odt",
+  "extracted_text_path": "russia/ru-law-2006-152-fz-personal-data/ru-law-2006-152-fz-personal-data-extracted.md",
+  "page_count": 43,
+  "sha256": "ee251880d696ba31529fe567566662de33933092a5814a9a454f1ee065214496",
+  "source_odt_sha256": "daed04810e2ce9c1d048f19bc60e23581ca9473638b3b0f9890a30a2589cbb48",
+  "checked_at": "2026-08-10",
+  "extraction_empty_pages": []
+}

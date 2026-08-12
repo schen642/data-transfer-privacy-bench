@@ -1,0 +1,24 @@
+{
+  "document_id": "eu-reg-2022-2065",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2022/2065 of the European Parliament and of the Council of 19 October 2022 on a Single Market For Digital Services and amending Directive 2000/31/EC (Digital Services Act)",
+  "short_title": "Digital Services Act",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng",
+  "publication_date": "2022-10-27",
+  "entry_into_force_date": "2022-11-16",
+  "application_date": "2024-02-17",
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "local_path": "eu/eu-reg-2022-2065-digital-services-act/original.pdf",
+  "extracted_text_path": "eu/eu-reg-2022-2065-digital-services-act/extracted.md",
+  "page_count": 102,
+  "sha256": "04b688f2ea13fc0f0e0f615b6835608405ee848b17892d26a1b69dcf1bae71a0",
+  "checked_at": "2026-08-06"
+}

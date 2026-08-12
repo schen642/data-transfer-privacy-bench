@@ -1,0 +1,30 @@
+{
+  "document_id": "eu-reg-2018-1725",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2018/1725 of the European Parliament and of the Council of 23 October 2018 on the protection of natural persons with regard to the processing of personal data by the Union institutions, bodies, offices and agencies and on the free movement of such data, and repealing Regulation (EC) No 45/2001 and Decision No 1247/2002/EC",
+  "short_title": "EU Institutions Data Protection Regulation",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2018/1725/oj/eng",
+  "publication_date": "2018-11-21",
+  "entry_into_force_date": "2018-12-11",
+  "application_date": "2018-12-11",
+  "special_application_dates": {
+    "eurojust_processing": "2019-12-12"
+  },
+  "legal_status": "in_force",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "is_current_consolidated_text": false,
+  "version_note": "This file is the initial Official Journal text. EUR-Lex lists subsequent corrigenda, including corrigenda published in 2019 and 2024; verify current wording against EUR-Lex before relying on exact text.",
+  "scope_note": "Applies to processing by European Union institutions, bodies, offices and agencies; it is not the general private-sector GDPR framework.",
+  "local_path": "eu/eu-reg-2018-1725-eu-institutions-data-protection/original.pdf",
+  "extracted_text_path": "eu/eu-reg-2018-1725-eu-institutions-data-protection/extracted.md",
+  "checked_at": "2026-08-06",
+  "page_count": 60,
+  "sha256": "dfbb50082cbe0c430324c508d40c3da73a21923b3190ae63bf4f71d48036fdcf"
+}

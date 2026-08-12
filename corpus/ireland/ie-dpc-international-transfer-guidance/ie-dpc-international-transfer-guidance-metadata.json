@@ -1,0 +1,35 @@
+{
+  "document_id": "ie-dpc-international-transfers",
+  "jurisdiction": "Ireland",
+  "official_title": "Transfers of Personal Data to Third Countries or International Organisations",
+  "short_title": "Irish DPC International Transfer Guidance",
+  "issuing_authorities": [
+    "Data Protection Commission"
+  ],
+  "document_type": "regulatory_guidance_website_print",
+  "official_url": "https://www.dataprotection.ie/en/organisations/international-transfers/transfers-personal-data-third-countries-or-international-organisations",
+  "version_date": "2026-08-07",
+  "legal_status": "regulatory_guidance",
+  "binding_effect": "non_binding_authoritative_guidance",
+  "language": "en",
+  "version_type": "official_website_print",
+  "is_current_consolidated_text": true,
+  "scope_note": "Summarises GDPR Chapter V transfer mechanisms, including adequacy, SCCs, BCRs, codes, certification and Article 49 derogations.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "adequacy",
+    "standard_contractual_clauses",
+    "binding_corporate_rules",
+    "derogations"
+  ],
+  "source_components": [
+    "Transfers of Personal Data to Third Countries or International Organisations _ Data Protection Commission.pdf"
+  ],
+  "local_path": "ireland/ie-dpc-international-transfer-guidance/ie-dpc-international-transfer-guidance.pdf",
+  "extracted_text_path": "ireland/ie-dpc-international-transfer-guidance/ie-dpc-international-transfer-guidance-extracted.md",
+  "page_count": 2,
+  "sha256": "1ebbf73325e86cf3d9b603c151b92a99076fac3256d6a9db1e4dabaae1236bc7",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": [],
+  "extraction_engine": "Poppler pdftotext -layout"
+}

@@ -1,0 +1,38 @@
+{
+  "document_id": "tr-kvkk-2024-standard-contracts",
+  "jurisdiction": "Türkiye",
+  "official_title": "Standard Contracts for the Transfer of Personal Data Abroad - Modules 1 to 4",
+  "short_title": "Türkiye Standard Contracts for Transfers Abroad",
+  "issuing_authorities": [
+    "Personal Data Protection Authority"
+  ],
+  "document_type": "consolidated_standard_contractual_clauses",
+  "official_url": "https://www.kvkk.gov.tr/Icerik/7991/Standard-Contracts",
+  "publication_date": "2024-07-10",
+  "legal_status": "approved_standard_contracts",
+  "binding_effect": "approved_transfer_mechanism_when_validly_executed_and_notified",
+  "language": "en",
+  "version_type": "official_english_translation_consolidated",
+  "is_current_consolidated_text": true,
+  "version_note": "Combined in module order: controller-controller, controller-processor, processor-processor and processor-controller.",
+  "scope_note": "Contains all four approved contractual modules for transfers of personal data abroad under Türkiye's 2024 regime.",
+  "benchmark_categories": [
+    "cross_border_transfer_rules",
+    "standard_contractual_clauses",
+    "contract_drafting",
+    "contract_review",
+    "onward_transfers"
+  ],
+  "source_components": [
+    "d4577ac6-d2cd-4ff4-839f-4218812c3cdc.pdf",
+    "e6d8e2b8-227b-4f6b-ac44-7fa53af79cc9.pdf",
+    "79643c8e-4960-4d7b-8955-e20f3bbb5926.pdf",
+    "1021771b-9af0-4976-b3eb-85b6c52743a2.pdf"
+  ],
+  "local_path": "turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts.pdf",
+  "extracted_text_path": "turkey/tr-kvkk-2024-standard-contracts/tr-kvkk-2024-standard-contracts-extracted.md",
+  "page_count": 44,
+  "sha256": "ca8326a9f015277e75fccf1b7cdbb6880d203c73d0de96885b81ffb6baee31ea",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

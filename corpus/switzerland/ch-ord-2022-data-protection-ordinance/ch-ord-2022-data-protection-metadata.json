@@ -1,0 +1,35 @@
+{
+  "document_id": "ch-ord-2022-235.11",
+  "jurisdiction": "Switzerland",
+  "official_title": "Ordinance on Data Protection (Data Protection Ordinance, DPO)",
+  "short_title": "Swiss Data Protection Ordinance",
+  "issuing_authorities": [
+    "Swiss Federal Council"
+  ],
+  "document_type": "federal_ordinance",
+  "document_number": "SR 235.11",
+  "official_url": "https://www.fedlex.admin.ch/eli/cc/2022/568/en",
+  "adoption_date": "2022-08-31",
+  "version_date": "2025-12-01",
+  "legal_status": "in_force",
+  "language": "en",
+  "version_type": "official_information_translation",
+  "is_current_consolidated_text": true,
+  "version_note": "English information translation; English is not an official language of the Swiss Confederation and the translation has no legal force.",
+  "scope_note": "Implements the FADP, including data security, documentation and cross-border disclosure-related requirements.",
+  "benchmark_categories": [
+    "data_protection_law",
+    "cross_border_transfer_rules",
+    "data_security",
+    "compliance_documentation"
+  ],
+  "source_components": [
+    "fedlex-data-admin-ch-eli-cc-2022-568-20251201-en-pdf-a.pdf"
+  ],
+  "local_path": "switzerland/ch-ord-2022-data-protection-ordinance/ch-ord-2022-data-protection.pdf",
+  "extracted_text_path": "switzerland/ch-ord-2022-data-protection-ordinance/ch-ord-2022-data-protection-extracted.md",
+  "page_count": 20,
+  "sha256": "9b59e222b1b4246fd55a055cd0d8aea69027a2addcd71e63ed12ee8b977bf778",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

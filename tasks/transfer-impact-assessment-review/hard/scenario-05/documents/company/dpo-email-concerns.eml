@@ -1,0 +1,32 @@
+From: Stefan Richter <stefan.richter@datenhaus-beratung.de>
+To: Katrin Feldmann <katrin.feldmann@greenleaf-therapeutics.de>; Legal Operations <legalops@greenleaf-therapeutics.de>
+Date: 2 July 2026 09:15 +0200
+Subject: VitalSync transfer file — factual confirmations needed before BayLDA response
+Message-ID: <20260702-vitalsync-review@datenhaus-beratung.de>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Katrin,
+
+I reviewed the repository index and the November 2025 TIA. Before we characterize any legal defect, please confirm the operational facts below.
+
+1. Greenleaf Therapeutics GmbH is the controller. Ridgeline Hosting Solutions OOO hosts the production system in Moscow and the current backup in St Petersburg. Please confirm that the proposed Kazan environment has never received production data.
+
+2. CloudMesa Bilgi Teknolojileri A.Ş. personnel work from Istanbul and access the Ridgeline-hosted workspace remotely. The SOW permits an encrypted endpoint cache for up to twenty-four hours. Please confirm when access began and whether deletion testing exists.
+
+3. Greenleaf in Germany retains the information needed to reconnect the pseudonymized extracts with individuals. Neither Ridgeline nor CloudMesa is supposed to receive that information. The TIA nevertheless describes the CloudMesa extracts as anonymous. Please provide the methodology supporting that description.
+
+4. The repository copy labelled Module Three names Greenleaf as exporter and is signed by Greenleaf and CloudMesa. I did not find Ridgeline’s signature. Please confirm whether a separate counterpart or docking document exists.
+
+5. The Russia source in the file appears to be a commercial-database consolidation rather than an official publication. Please identify the translation used for the TIA and any Russian counsel advice. I also need Türkiye counsel to distinguish local processing obligations from the Turkish rules governing transfers from Türkiye to another country.
+
+6. The TIA states that TLS 1.2 or later is used, but the file does not identify cipher suites or independent test results. Please ask the security owner for the actual configuration and evidence.
+
+7. The Ankara disaster-recovery environment appears to be a proposal only. Please confirm that it has not been approved, connected or populated.
+
+These are open factual and evidentiary questions. They should not be presented to BayLDA as settled legal conclusions until the responsible owners and local counsel respond.
+
+Regards,
+Stefan Richter
+External Data Protection Officer
+Datenhaus Beratung GmbH

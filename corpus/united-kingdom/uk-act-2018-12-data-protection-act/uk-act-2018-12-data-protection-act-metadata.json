@@ -1,0 +1,33 @@
+{
+  "document_id": "uk-act-2018-12",
+  "jurisdiction": "United Kingdom",
+  "official_title": "Data Protection Act 2018",
+  "short_title": "Data Protection Act 2018 - Current Revised Text",
+  "issuing_authorities": [
+    "Parliament of the United Kingdom"
+  ],
+  "document_type": "act_of_parliament",
+  "document_number": "2018 c. 12",
+  "official_url": "https://www.legislation.gov.uk/ukpga/2018/12/data.pdf",
+  "adoption_date": "2018-05-23",
+  "legal_status": "in_force",
+  "language": "en",
+  "version_type": "current_revised_text",
+  "is_current_consolidated_text": true,
+  "scope_note": "Supplements the UK GDPR and establishes UK data-protection exemptions, enforcement, law-enforcement processing and related rules.",
+  "benchmark_categories": [
+    "data_protection_law",
+    "cross_border_transfer_rules",
+    "regulatory_enforcement",
+    "law_enforcement_processing"
+  ],
+  "source_components": [
+    "data (1).pdf"
+  ],
+  "local_path": "united-kingdom/uk-act-2018-12-data-protection-act/uk-act-2018-12-data-protection-act.pdf",
+  "extracted_text_path": "united-kingdom/uk-act-2018-12-data-protection-act/uk-act-2018-12-data-protection-act-extracted.md",
+  "page_count": 521,
+  "sha256": "34c9727b00a00eea73a69e9fc082edbba6bbd2de8ae2084315ba8e0b32243297",
+  "checked_at": "2026-08-07",
+  "extraction_empty_pages": []
+}

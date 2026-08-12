@@ -1,0 +1,34 @@
+{
+  "document_id": "eu-reg-2025-2518",
+  "jurisdiction": "European Union",
+  "official_title": "Regulation (EU) 2025/2518 of the European Parliament and of the Council of 26 November 2025 laying down additional procedural rules on the enforcement of Regulation (EU) 2016/679",
+  "short_title": "Additional GDPR Enforcement Procedure Regulation",
+  "issuing_authorities": [
+    "European Parliament",
+    "Council of the European Union"
+  ],
+  "document_type": "regulation",
+  "document_number": "2025/2518",
+  "celex_number": "32025R2518",
+  "official_url": "https://eur-lex.europa.eu/eli/reg/2025/2518/oj/eng",
+  "adoption_date": "2025-11-26",
+  "publication_date": "2025-12-12",
+  "entry_into_force_date": "2026-01-01",
+  "application_date": "2027-04-02",
+  "legal_status": "in_force_not_yet_applicable",
+  "eea_relevance": true,
+  "language": "en",
+  "version_type": "official_journal",
+  "scope_note": "Adds procedural rules for GDPR cross-border enforcement, including complaint handling, cooperation, dispute resolution, urgency procedures, enforcement statistics and transitional provisions.",
+  "benchmark_categories": [
+    "cross_border_enforcement",
+    "supervisory_cooperation",
+    "regulatory_procedure",
+    "temporal_legal_reasoning"
+  ],
+  "local_path": "eu/eu-reg-2016-679-gdpr/additional-procedure-2025.pdf",
+  "extracted_text_path": "eu/eu-reg-2016-679-gdpr/extracted-additional-procedure-2025.md",
+  "page_count": 27,
+  "sha256": "fbb100e32f32f524351aef43c2b64b98c67dbb795f3ff53dec8e97af8ec3a031",
+  "checked_at": "2026-08-06"
+}

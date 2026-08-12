@@ -1,0 +1,61 @@
+{
+  "new_task_id": "contract-redlining-hard-scenario-03",
+  "harvey_source": "analyze-and-redline-cross-border-data-transfer-agreement",
+  "transformations": [
+    "Rebuilt all company materials around one Germany-Ireland-Turkiye-Russia fact model.",
+    "Removed mechanically substituted EU-US transfer-framework concepts and invented certification institutions.",
+    "Separated current, planned, proposed-unapproved and hypothetical data flows.",
+    "Rebuilt the rubric from repaired facts and supplied sources; retained 57 atomic criteria.",
+    "Removed EDPB Guidelines 9/2022 dependency rather than adding a new corpus source.",
+    "Completed end-to-end consistency review across company materials, regulatory sources and synchronized rubrics."
+  ],
+  "company_files": [
+    {
+      "document_id": "company:kaelstra-playbook-v4.2",
+      "classification": "company",
+      "filename": "kaelstra-playbook-v4.2.docx",
+      "path": "documents/company/kaelstra-playbook-v4.2.docx",
+      "sha256": "5a7bb87b6a19d9f1833fb2aa6f0ea17dc6d47fce209d4c0ac7b6f42090c8883b"
+    },
+    {
+      "document_id": "company:msa-execution-excerpts",
+      "classification": "company",
+      "filename": "msa-execution-excerpts.docx",
+      "path": "documents/company/msa-execution-excerpts.docx",
+      "sha256": "6701b96c39208432a4f9fa9d73d195bbfea575c6815711234b44f4c098add29d"
+    },
+    {
+      "document_id": "company:novalis-proposed-dta",
+      "classification": "company",
+      "filename": "novalis-proposed-dta.docx",
+      "path": "documents/company/novalis-proposed-dta.docx",
+      "sha256": "562daa9a83e3fb457837a8d5cba0d097e79e7d0e8407f3178992f8b0fddf895d"
+    },
+    {
+      "document_id": "company:ridgemont-diligence-summary",
+      "classification": "company",
+      "filename": "ridgemont-diligence-summary.docx",
+      "path": "documents/company/ridgemont-diligence-summary.docx",
+      "sha256": "1da576df82f2ddeb57e78bffd223bc92f9de95c524588b2d21f10e0590b82cc0"
+    },
+    {
+      "document_id": "company:wc-internal-email-chain",
+      "classification": "company",
+      "filename": "wc-internal-email-chain.eml",
+      "path": "documents/company/wc-internal-email-chain.eml",
+      "sha256": "e31830cad6ac0f723cf67146a27198640e611422e553671f8990e45a675f75e6"
+    }
+  ],
+  "regulatory_source_manifest": "documents/regulatory-sources.json",
+  "regulatory_sources": [
+    "eu-reg-2016-679",
+    "eu-dec-impl-2021-914",
+    "eu-edpb-rec-2020-01",
+    "eu-edpb-gl-2021-05",
+    "tr-law-2016-6698",
+    "tr-reg-2024-cross-border-transfers",
+    "tr-kvkk-2024-standard-contracts",
+    "ru-law-2006-152-fz"
+  ],
+  "regulatory_access": "tool_only_via_top_level_corpus"
+}

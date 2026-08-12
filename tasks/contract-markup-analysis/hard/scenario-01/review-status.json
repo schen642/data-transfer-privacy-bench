@@ -1,0 +1,11 @@
+{
+  "status": "approved",
+  "content_review": true,
+  "company_material_review": true,
+  "regulatory_source_review": true,
+  "rubric_review": true,
+  "tooling_review": true,
+  "review_notes": [
+    "Human review completed and approved."
+  ]
+}
